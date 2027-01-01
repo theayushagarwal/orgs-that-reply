@@ -115,7 +115,7 @@ const techCount = {};
 for (const o of orgs) for (const t of new Set((o.tech ?? []).map((t) => t.toLowerCase()))) techCount[t] = (techCount[t] ?? 0) + 1;
 const techs = Object.entries(techCount).filter(([, n]) => n >= 4).sort((a, b) => b[1] - a[1]);
 
-const row = (o) => `<li data-rank="${rankOf.get(o)}" data-name="${esc(o.name.toLowerCase())}" data-days="${enough(o) && o.prs.merged >= 3 ? o.prs.medianDaysToMerge : 9999}" data-years="${o.years.length}" data-field="${field(o)}" data-tech="|${esc((o.tech ?? []).join("|").toLowerCase())}|" data-text="${esc([o.name, o.tagline, ...(o.tech ?? []), ...(o.topics ?? [])].join(" ").toLowerCase())}"${enough(o) ? " data-measured" : ""}>
+const row = (o) => `<li data-rank="${rankOf.get(o)}" data-name="${esc(o.name.toLowerCase())}" data-days="${enough(o) && o.prs.merged >= 3 ? o.prs.medianDaysToMerge : 9999}" data-years="${o.years.length}" data-field="${field(o)}" data-tech="|${esc((o.tech ?? []).join("|").toLowerCase())}|" data-text="${esc([o.name, o.tagline, ...(o.tech ?? []), ...(o.topics ?? [])].join(" ").toLowerCase())}"${enough(o) ? " data-measured" : ""}${notes[o.slug]?.length ? " data-notes" : ""}>
 ${door(o)}<h2><a href="org/${esc(o.slug)}/">${esc(o.name)}</a></h2>${enough(o) ? `<p><strong>${o.prs.peopleMerged} of ${o.prs.people}</strong> people got in</p><p class="soft">${o.prs.merged ? speed(o.prs).replace(/^[a-z]/, (c) => c.toUpperCase()) : "None in this period"}</p><p class="soft when">${period(o.measured)}</p>` : `<p class="soft">${why(o)}</p>`}</li>`;
 
 const measured = orgs.filter(enough);
@@ -131,7 +131,8 @@ const home = `${head("Which GSoC organisations reply to newcomers?", `How ${orgs
 <label>Technology<select id="t"><option value="">Any</option>${techs.map(([t, n]) => `<option value="${esc(t)}">${esc(t)} (${n})</option>`).join("")}</select></label>
 <label>Order<select id="s"><option value="name">A to Z</option><option value="rank">Most open</option><option value="days">Fastest</option><option value="years">Most years</option></select></label>
 <fieldset><legend>Field</legend><label><input type="radio" name="c" value="" checked><span>All</span></label>${Object.entries(FIELDS).map(([k, v]) => `<label class="${k}"><input type="radio" name="c" value="${k}"><span>${v}</span></label>`).join("")}</fieldset>
-<label class="tick"><input id="m" type="checkbox">Measured only</label></form>
+<label class="tick"><input id="m" type="checkbox">Measured only</label>
+<label class="tick"><input id="h" type="checkbox">Has notes</label></form>
 <p id="n" aria-live="polite">${orgs.length} organisations from GSoC ${year}</p>
 <ol id="list">${byName.map(row).join("\n")}</ol><p id="empty" hidden>No organisation matches. Try a shorter search or another technology.</p>
 <section class="how" id="how"><h2>How this is measured</h2>
