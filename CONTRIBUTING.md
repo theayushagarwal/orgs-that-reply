@@ -27,7 +27,7 @@
 | `by`, `checked` | Your GitHub username and the day you checked |
 | `proof` | Link to **your own** pull request or issue in that project. It can be open, closed or merged |
 
-You need `by`, `proof`, `checked` and at least one of `setup`, `ai` or `tip`.
+You need `by`, `proof`, `checked` and at least one of `setup`, `setupNote`, `ai` or `tip`. If you don't know how long the setup took, leave `setup` out.
 
 Notes without proof, or copied from the project's README, will be closed.
 

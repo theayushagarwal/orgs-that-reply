@@ -29,7 +29,7 @@ npm run collect  # measure again (30 to 45 minutes without a GitHub token)
 
 ## How it is measured
 
-Pull requests opened between 2 and 15 weeks ago, without bots and team members. Busy projects are sampled at three points, up to 300 pull requests. The order counts people, not pull requests, and is careful with small samples. With fewer than 10 outside people, we don't judge.
+Pull requests opened between 2 and 15 weeks ago, without bots and team members. Busy projects are sampled at three points, up to 300 pull requests. The doors count people, not pull requests. The list starts from A to Z; ordering by "Most open" is careful with small samples. With fewer than 10 outside people, we don't judge.
 
 **Limits:**
 

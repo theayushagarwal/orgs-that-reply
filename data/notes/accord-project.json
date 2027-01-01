@@ -1,0 +1,9 @@
+{
+  "setupNote": "On Windows 11 with Node 25.9. The project asks for Node 22 and npm 10 or newer. Installing took about 1 minute and 1 GB. The template preview failed in my app's built-in browser, but worked in Chrome.",
+  "ai": "disclose",
+  "aiSource": "https://github.com/accordproject/governance/blob/main/policies/ai-usage.md",
+  "tip": "Run your new test file alone, from a fresh start. Mine passed for me but timed out on another person's PC.",
+  "proof": "https://github.com/accordproject/template-playground/pull/1423",
+  "by": "theayushagarwal",
+  "checked": "2027-01-01"
+}

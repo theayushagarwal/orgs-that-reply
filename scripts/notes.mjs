@@ -26,7 +26,7 @@ export function problems(slug, note, slugs) {
   if (!/^https:\/\/[^\s"<>]+\/(pull|issues|merge_requests|-\/merge_requests|-\/issues)\/\d+/.test(note.proof ?? "")) p.push("proof must link to your own pull request or issue in that project");
   if (!realDate(note.checked)) p.push("checked must be a real date like 2027-01-15, not in the future");
   for (const k of ["setupNote", "tip"]) if ((note[k] ?? "").length > 300) p.push(`${k} must be 300 characters or less`);
-  if (!note.setup && !note.ai && !note.tip) p.push("add at least one of: setup, ai, tip");
+  if (!note.setup && !note.setupNote && !note.ai && !note.tip) p.push("add at least one of: setup, setupNote, ai, tip");
   return p;
 }
 

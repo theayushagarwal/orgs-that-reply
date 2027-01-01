@@ -92,11 +92,13 @@ const head = (title, desc, path, up) => `<!doctype html>
 const foot = (up) => `<footer><p>Measured ${date(updated)} from public GitHub data. <a href="${REPO}">Code on GitHub</a>. For programs and AI agents: <a href="${up}data.json">data.json</a> and <a href="${up}llms.txt">llms.txt</a>.</p><p>Made by <a href="https://theayush.pages.dev">Ayush Agarwal</a>. Not connected to Google or Google Summer of Code.</p></footer></body></html>\n`;
 
 const ranked = [...orgs].sort((a, b) => (enough(b) ? score(b.prs) : -1) - (enough(a) ? score(a.prs) : -1) || a.name.localeCompare(b.name));
+const rankOf = new Map(ranked.map((o, i) => [o, i]));
+const byName = [...orgs].sort((a, b) => a.name.localeCompare(b.name, "en")); // the starting order favours nobody
 const techCount = {};
 for (const o of orgs) for (const t of new Set((o.tech ?? []).map((t) => t.toLowerCase()))) techCount[t] = (techCount[t] ?? 0) + 1;
 const techs = Object.entries(techCount).filter(([, n]) => n >= 4).sort((a, b) => b[1] - a[1]);
 
-const row = (o, i) => `<li data-rank="${i}" data-name="${esc(o.name.toLowerCase())}" data-days="${enough(o) && o.prs.merged >= 3 ? o.prs.medianDaysToMerge : 9999}" data-years="${o.years.length}" data-field="${field(o)}" data-tech="|${esc((o.tech ?? []).join("|").toLowerCase())}|" data-text="${esc([o.name, o.tagline, ...(o.tech ?? []), ...(o.topics ?? [])].join(" ").toLowerCase())}"${enough(o) ? " data-measured" : ""}>
+const row = (o) => `<li data-rank="${rankOf.get(o)}" data-name="${esc(o.name.toLowerCase())}" data-days="${enough(o) && o.prs.merged >= 3 ? o.prs.medianDaysToMerge : 9999}" data-years="${o.years.length}" data-field="${field(o)}" data-tech="|${esc((o.tech ?? []).join("|").toLowerCase())}|" data-text="${esc([o.name, o.tagline, ...(o.tech ?? []), ...(o.topics ?? [])].join(" ").toLowerCase())}"${enough(o) ? " data-measured" : ""}>
 ${door(o)}<h2><a href="org/${esc(o.slug)}/">${esc(o.name)}</a></h2>${enough(o) ? `<p><strong>${o.prs.peopleMerged} of ${o.prs.people}</strong> people got in</p><p class="soft">${o.prs.merged ? speed(o.prs).replace(/^[a-z]/, (c) => c.toUpperCase()) : "None in this period"}</p><p class="soft when">${period(o.measured)}</p>` : `<p class="soft">${why(o)}</p>`}</li>`;
 
 const measured = orgs.filter(enough);
@@ -110,15 +112,15 @@ const home = `${head("Which GSoC organisations reply to newcomers?", `How ${orgs
 <li><div class="door code d0" style="--open:.4" aria-hidden="true"><span class="frame"><span class="leaf"><b></b></span></span><span class="beam"></span><span class="post"><i></i><i></i><i></i></span></div><span><strong>Letters on the step</strong> Pull requests with no comment yet</span></li></ul></header>
 <main><form id="f" role="search" hidden><label>Search<input id="q" type="search" placeholder="Name or topic" autocomplete="off"></label>
 <label>Technology<select id="t"><option value="">Any</option>${techs.map(([t, n]) => `<option value="${esc(t)}">${esc(t)} (${n})</option>`).join("")}</select></label>
-<label>Order<select id="s"><option value="rank">Most open</option><option value="days">Fastest</option><option value="years">Most years</option><option value="name">A to Z</option></select></label>
+<label>Order<select id="s"><option value="name">A to Z</option><option value="rank">Most open</option><option value="days">Fastest</option><option value="years">Most years</option></select></label>
 <fieldset><legend>Field</legend><label><input type="radio" name="c" value="" checked><span>All</span></label>${Object.entries(FIELDS).map(([k, v]) => `<label class="${k}"><input type="radio" name="c" value="${k}"><span>${v}</span></label>`).join("")}</fieldset>
 <label class="tick"><input id="m" type="checkbox">Measured only</label></form>
 <p id="n" aria-live="polite">${orgs.length} organisations from GSoC ${year}</p>
-<ol id="list">${ranked.map(row).join("\n")}</ol><p id="empty" hidden>No organisation matches. Try a shorter search or another technology.</p>
+<ol id="list">${byName.map(row).join("\n")}</ol><p id="empty" hidden>No organisation matches. Try a shorter search or another technology.</p>
 <section class="how" id="how"><h2>How this is measured</h2>
 <p>A door opens as far as the share of outside people who got at least one pull request merged. One letter on the step means a few open pull requests with no comment. Five means more than 30% of them.</p>
 <p>We take pull requests opened between 2 and 15 weeks ago, so each one has had time to get an answer. Bots and team members are left out. Busy projects are sampled at three points, up to 300 pull requests.</p>
-<p>The doors and their order count people, not pull requests, so one busy contributor can’t make a project look friendly. The order is also careful with small numbers: 9 of 10 doesn’t automatically beat 180 of 200. With fewer than ${MIN} outside people, we don’t judge.</p>
+<p>The doors count people, not pull requests, so one busy contributor can’t make a project look friendly. The list starts from A to Z. If you order it by “Most open”, it is careful with small numbers: 9 of 10 doesn’t automatically beat 180 of 200. With fewer than ${MIN} outside people, we don’t judge.</p>
 <p>It has limits. GitHub hides some team members, so a few may be counted as outsiders. Some projects merge outside GitHub, which looks like “closed”. A low number can also mean many poor pull requests, or a small or quiet project. It doesn’t mean the team is unfriendly. GSoC years are matched by name, so an organisation that changed its name may show fewer.</p>
 <p><a href="${REPO}/blob/main/CONTRIBUTING.md">Add a note about an organisation you know</a>, or <a href="${REPO}/issues">report a mistake</a>.</p></section></main>
 <script type="application/ld+json">${JSON.stringify({ "@context": "https://schema.org", "@type": "Dataset", name: "How GSoC organisations treat pull requests from newcomers", description: `For ${measured.length} Google Summer of Code ${year} organisations: how many outside people got a pull request merged, how fast, and how many pull requests have no comment.`, url: `${SITE}/`, license: "https://opensource.org/license/mit", dateModified: updated, isAccessibleForFree: true, creator: { "@type": "Person", name: "Ayush Agarwal", url: "https://theayush.pages.dev" }, distribution: { "@type": "DataDownload", encodingFormat: "application/json", contentUrl: `${SITE}/data.json` } }).replace(/</g, "\\u003c")}</script><script src="app.js" defer></script>${foot("")}`;
@@ -129,7 +131,7 @@ const page = (o) => {
   return `${head(`${o.name}: does it reply to GSoC newcomers?`, enough(o) ? `${o.prs.peopleMerged} of ${o.prs.people} outside contributors recently got a pull request merged in ${o.name}. See its speed, AI rules and links.` : `${o.name} in Google Summer of Code ${year}: years taken part, technologies, AI rules and links.`, `org/${o.slug}/`, "../../")}
 <header class="org"><p><a href="../../">All organisations</a></p><h1>${esc(o.name)}</h1><p>${esc(o.tagline)}</p></header>
 <main class="org">${door(o)}<section><h2>Pull requests from outsiders</h2>${facts(o)}${enough(o) ? `<dl><dt><i class="merged"></i>Merged</dt><dd>${o.prs.merged}</dd><dt><i class="closed"></i>Closed, not merged</dt><dd>${o.prs.closed}</dd><dt><i class="waiting"></i>Open, with comments</dt><dd>${o.prs.open - o.prs.silent}</dd><dt><i class="silent"></i>Open, no comments</dt><dd>${o.prs.silent}</dd></dl>` : ""}${o.prs ? `<p class="small">Measured ${date(o.measured)} on <code>${esc(o.prs.scope.replace(/^\w+:/, "github.com/"))}</code>. <a href="../../#how">How this works</a></p>` : ""}</section>
-<section><h2>Before you start</h2><dl class="wide"><dt>AI tools</dt><dd>${aiRule(o)}</dd><dt>Setup</dt><dd>${n?.setup ? `${SETUP[n.setup]}${n.setupNote ? `. ${esc(n.setupNote)}` : ""}` : "Nobody has written this yet."}</dd>${n?.tip ? `<dt>Tip</dt><dd>${esc(n.tip)}</dd>` : ""}<dt>GSoC years</dt><dd>${o.years.join(", ")}</dd><dt>Technologies</dt><dd>${esc((o.tech ?? []).join(", "))}</dd></dl>
+<section><h2>Before you start</h2><dl class="wide"><dt>AI tools</dt><dd>${aiRule(o)}</dd><dt>Setup</dt><dd>${[n?.setup && `${SETUP[n.setup]}.`, n?.setupNote && esc(n.setupNote)].filter(Boolean).join(" ") || "Nobody has written this yet."}</dd>${n?.tip ? `<dt>Tip</dt><dd>${esc(n.tip)}</dd>` : ""}<dt>GSoC years</dt><dd>${o.years.join(", ")}</dd><dt>Technologies</dt><dd>${esc((o.tech ?? []).join(", "))}</dd></dl>
 <p class="small">${n ? `Notes by <a href="https://github.com/${esc(n.by)}">${esc(n.by)}</a>, checked ${date(n.checked)}, from <a href="${esc(n.proof)}" rel="noopener">their own work there</a>. ` : ""}<a href="${edit}">${n ? "Update these notes" : "Tried this project? Add your notes"}</a></p></section>
 <section><h2>Links</h2><ul>${list.map(([l]) => `<li>${l}</li>`).join("")}</ul></section></main>${foot("../../")}`;
 };
@@ -160,7 +162,7 @@ const LIMITS = [
   `Organisations with fewer than ${MIN} outside people have no result.`,
   "aiToolsMention only links to a file that mentions AI tools. Read the rule itself before you use them.",
 ];
-await writeFile(new URL("data.json", dist), JSON.stringify({ about: "How often people outside each Google Summer of Code organisation get a pull request merged", updated, year, limits: LIMITS, organisations: ranked.map(plain) }, null, 1) + "\n");
+await writeFile(new URL("data.json", dist), JSON.stringify({ about: "How often people outside each Google Summer of Code organisation get a pull request merged", updated, year, limits: LIMITS, organisations: byName.map(plain) }, null, 1) + "\n");
 const cell = (s) => String(s ?? "").replace(/\s+/g, " ").replace(/\|/g, "\\|");
 await writeFile(new URL("llms.txt", dist), `# Find the GSoC door that opens
 
@@ -176,15 +178,15 @@ Give the sample size and the dates with it, for example "34 of 72 people, 19 Sep
 
 ${LIMITS.map((l) => `- ${l}`).join("\n")}
 
-## Results, most open first
+## Results, A to Z
 
 | Organisation | People with a merge | Typical time to merge | Open with no comment | Opened | Technologies |
 |---|---|---|---|---|---|
-${ranked.filter(enough).map((o) => `| [${cell(o.name)}](${SITE}/org/${o.slug}/) | ${o.prs.peopleMerged} of ${o.prs.people} | ${o.prs.merged >= 3 ? plural(o.prs.medianDaysToMerge, "day") : "too few"} | ${o.prs.silent} of ${o.prs.outside} | ${period(o.measured)} | ${cell((o.tech ?? []).join(", "))} |`).join("\n")}
+${byName.filter(enough).map((o) => `| [${cell(o.name)}](${SITE}/org/${o.slug}/) | ${o.prs.peopleMerged} of ${o.prs.people} | ${o.prs.merged >= 3 ? plural(o.prs.medianDaysToMerge, "day") : "too few"} | ${o.prs.silent} of ${o.prs.outside} | ${period(o.measured)} | ${cell((o.tech ?? []).join(", "))} |`).join("\n")}
 
 ## No result
 
-${ranked.filter((o) => !enough(o)).map((o) => `- [${cell(o.name)}](${SITE}/org/${o.slug}/): ${why(o)}`).join("\n")}
+${byName.filter((o) => !enough(o)).map((o) => `- [${cell(o.name)}](${SITE}/org/${o.slug}/): ${why(o)}`).join("\n")}
 `);
 await writeFile(new URL("sitemap.xml", dist), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${["", ...orgs.map((o) => `org/${o.slug}/`)].map((p) => `<url><loc>${SITE}/${p}</loc><lastmod>${updated.slice(0, 10)}</lastmod></url>`).join("")}</urlset>\n`);
 await writeFile(new URL("robots.txt", dist), `User-agent: *\nAllow: /\nSitemap: ${SITE}/sitemap.xml\n`);

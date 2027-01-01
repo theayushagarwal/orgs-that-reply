@@ -1,0 +1,9 @@
+{
+  "setupNote": "Music Blocks on Windows 11. The project asks for Node 20, but the app and its tests also ran on my Node 25.9. Installing took under 1 minute.",
+  "ai": "allowed",
+  "aiSource": "https://github.com/sugarlabs/sugar-docs/blob/master/src/contributing.md#ai-guidelines-for-sugar-labs",
+  "tip": "For a drawing fix, try see-through colours and other unusual cases first. A tester found that bug in mine.",
+  "proof": "https://github.com/sugarlabs/musicblocks/pull/11751",
+  "by": "theayushagarwal",
+  "checked": "2027-01-01"
+}

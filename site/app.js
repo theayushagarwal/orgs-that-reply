@@ -16,7 +16,7 @@ function update() {
   $("n").textContent = `${shown} ${shown === 1 ? "organisation" : "organisations"}`;
   $("empty").hidden = shown > 0;
   const p = new URLSearchParams();
-  for (const id of ids) { const e = $(id), v = e.type === "checkbox" ? (e.checked ? "1" : "") : e.value; if (v && v !== "rank") p.set(id, v); }
+  for (const id of ids) { const e = $(id), v = e.type === "checkbox" ? (e.checked ? "1" : "") : e.value; if (v && v !== "name") p.set(id, v); }
   if (c) p.set("c", c);
   history.replaceState(null, "", (p.size ? `?${p}` : location.pathname) + location.hash);
 }
