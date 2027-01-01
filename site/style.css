@@ -99,6 +99,7 @@ dl.wide{grid-template-columns:7.5rem minmax(0,1fr)}
 dt{color:var(--soft)}dt i{display:inline-block;width:14px;height:14px;margin-right:9px;vertical-align:-1px}
 dd{margin:0;overflow-wrap:anywhere}
 main.org ul{margin:0;padding:0;list-style:none}main.org li{padding:4px 0}
+main.org .notes ul{margin-bottom:18px}main.org .notes li{padding:0 0 18px;max-width:66ch}.notes li p+p{margin-top:6px}
 code{font:inherit;font-weight:700;overflow-wrap:anywhere}
 footer{padding-top:26px;padding-bottom:48px;color:var(--soft);font-size:.95rem}
 @media(max-width:980px){header{grid-template-columns:minmax(0,1fr)}.key{grid-column:1;grid-row:auto;grid-template-columns:repeat(3,minmax(0,1fr))}.key li{grid-template-columns:1fr;gap:16px;align-content:start}.key .door{margin:0}main.org{grid-template-columns:190px minmax(0,1fr)}main.org>.door{--w:160px;grid-row:1/4}main.org section{grid-column:2}}

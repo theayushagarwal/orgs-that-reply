@@ -7,7 +7,14 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
       - run: npm run check
       - run: npm run build
+      - name: Is the proof their own work?
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          PR_AUTHOR: ${{ github.event.pull_request.user.login }}
+          BASE: ${{ github.event.pull_request.base.sha }}
+        run: git diff -z --name-only --diff-filter=AMR "$BASE"...HEAD -- data/notes | grep -z '\.json$' | xargs -0 -r node scripts/verify-proof.mjs

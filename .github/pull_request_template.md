@@ -2,4 +2,4 @@
 
 - [ ] I worked on this project myself, and `proof` links to my own pull request or issue
 - [ ] I wrote only what I did or read, in my own words
-- [ ] This pull request adds or changes one organisation
+- [ ] This pull request adds or changes my own note, for one organisation

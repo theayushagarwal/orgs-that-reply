@@ -1,11 +1,11 @@
 # Add a note about an organisation
 
-**The quick way:** open the organisation's page on [the site](https://orgs-that-reply.pages.dev), choose "Add a note", fill in the file and save. GitHub makes the pull request for you. Delete the lines you don't use.
+**The quick way:** open the organisation's page on [the site](https://orgs-that-reply.pages.dev), choose "Add a note", change the file name to your GitHub username, fill in the file and save. GitHub makes the pull request for you. Delete the lines you don't use.
 
 **By hand:**
 
 1. Find the organisation on the site and open its page. The last part of the address is its short name, for example `org/ankidroid/` is `ankidroid`.
-2. Create `data/notes/<short name>.json`:
+2. Create `data/notes/<short name>/<your GitHub username>.json`. Other people may have a note there already, and that's good:
 
 ```json
 {
@@ -41,6 +41,8 @@ Notes without proof, or copied from the project's README, will be closed.
 - Be fair. Describe the steps, not the people.
 
 One organisation per pull request, please.
+
+**How we keep notes real:** a check looks up your `proof` on GitHub. It must be opened by you, and you must be the one sending the note. Good and bad experiences are both welcome.
 
 ## Other ways to help
 

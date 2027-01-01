@@ -77,10 +77,20 @@ function facts(o) {
   return `<p class="big"><strong>${p.peopleMerged} of ${p.people}</strong> outside people got a pull request merged${p.merged ? `, ${speed(p)}` : ""}.</p><p class="small">Pull requests opened ${period(o.measured)}. ${p.outside} from outsiders${p.total > p.sampled ? `, in a sample of ${p.sampled} out of ${p.total.toLocaleString("en-GB")}` : ""}.</p>${bar(p)}`;
 }
 function aiRule(o) {
-  const n = notes[o.slug];
-  if (n?.ai) return n.ai === "no-rule" ? AI[n.ai] : `${AI[n.ai]} (${link(n.aiSource, "read the rule")})`;
+  const said = (notes[o.slug] ?? []).filter((n) => n.ai);
+  const answers = new Set(said.map((n) => n.ai));
+  const rule = said.find((n) => n.aiSource);
+  if (answers.size > 1) return `The notes don’t agree. ${rule ? link(rule.aiSource, "Read the rule") : "Read the rule"} yourself`;
+  if (answers.size === 1) return rule ? `${AI[rule.ai]} (${link(rule.aiSource, "read the rule")})` : AI[said[0].ai];
   const url = o.aiPolicy ?? mentions[o.slug]?.url;
   return url ? `${link(url, "Mentions AI tools")}: read it before you start` : "Nothing found. Ask before you use AI tools.";
+}
+function people(o) {
+  const list = notes[o.slug] ?? [];
+  const one = (n) => `<li>${n.setup || n.setupNote ? `<p><strong>Setup.</strong> ${[n.setup && `${SETUP[n.setup]}.`, n.setupNote && esc(n.setupNote)].filter(Boolean).join(" ")}</p>` : ""}${n.tip ? `<p><strong>Tip.</strong> ${esc(n.tip)}</p>` : ""}${!n.setup && !n.setupNote && !n.tip ? `<p>AI tools: ${AI[n.ai]}</p>` : ""}
+<p class="small"><a href="https://github.com/${esc(n.by)}">${esc(n.by)}</a>, ${date(n.checked)}. <a href="${esc(n.proof)}" rel="noopener">See their work there</a></p></li>`;
+  return `<section class="notes"><h2>${list.length ? `From ${plural(list.length, "person", "people")} who tried it` : "From people who tried it"}</h2>${list.length ? `<ul>${list.map(one).join("")}</ul>` : "<p>Nobody has written about this project yet.</p>"}
+<p><a href="${addNote(o)}">Tried this project? Add a note</a></p></section>`;
 }
 
 const head = (title, desc, path, up) => `<!doctype html>
@@ -123,20 +133,19 @@ const home = `${head("Which GSoC organisations reply to newcomers?", `How ${orgs
 <p>The doors count people, not pull requests, so one busy contributor can’t make a project look friendly. The list starts from A to Z. If you order it by “Most open”, it is careful with small numbers: 9 of 10 doesn’t automatically beat 180 of 200. With fewer than ${MIN} outside people, we don’t judge.</p>
 <p>It has limits. GitHub hides some team members, so a few may be counted as outsiders. Some projects merge outside GitHub, which looks like “closed”. A low number can also mean many poor pull requests, or a small or quiet project. It doesn’t mean the team is unfriendly. GSoC years are matched by name, so an organisation that changed its name may show fewer.</p>
 <p><a href="${REPO}/issues/new/choose">Report a mistake</a></p></section>
-<section class="how wanted"><h2>Notes wanted</h2><p>Numbers can’t tell you how hard the setup is or how a review feels. ${Object.keys(notes).length} of ${orgs.length} organisations have a note so far. If you have sent a pull request to one of them, open its page and choose “Add a note”. It takes a few minutes, and no code.</p><p><a href="${REPO}/blob/main/CONTRIBUTING.md">How notes work</a></p></section></main>
+<section class="how wanted"><h2>Notes wanted</h2><p>Numbers can’t tell you how hard the setup is or how a review feels. ${Object.keys(notes).length} of ${orgs.length} organisations have one so far, and each can have many, because one person’s view isn’t the whole story. If you have sent a pull request to one of them, open its page and choose “Add a note”. It takes a few minutes, and no code.</p><p><a href="${REPO}/blob/main/CONTRIBUTING.md">How notes work</a></p></section></main>
 <script type="application/ld+json">${JSON.stringify({ "@context": "https://schema.org", "@type": "Dataset", name: "How GSoC organisations treat pull requests from newcomers", description: `For ${measured.length} Google Summer of Code ${year} organisations: how many outside people got a pull request merged, how fast, and how many pull requests have no comment.`, url: `${SITE}/`, license: "https://opensource.org/license/mit", dateModified: updated, isAccessibleForFree: true, creator: { "@type": "Person", name: "Ayush Agarwal", url: "https://theayush.pages.dev" }, distribution: { "@type": "DataDownload", encodingFormat: "application/json", contentUrl: `${SITE}/data.json` } }).replace(/</g, "\\u003c")}</script><script src="app.js" defer></script>${foot("")}`;
 
 // Opens GitHub's editor with a note ready to fill in. Saving it there makes a pull request.
 const starter = JSON.stringify({ setupNote: "", ai: "no-rule", aiSource: "", tip: "", by: "your-github-username", proof: "https://github.com/OWNER/REPO/pull/123", checked: new Date(updated).toISOString().slice(0, 10) }, null, 2) + "\n";
-const addNote = (o) => `${REPO}/new/main/data/notes?filename=${o.slug}.json&value=${encodeURIComponent(starter)}`;
+const addNote = (o) => `${REPO}/new/main/data/notes?filename=${o.slug}/your-github-username.json&value=${encodeURIComponent(starter)}`;
 const page = (o) => {
-  const n = notes[o.slug], edit = n ? `${REPO}/edit/main/data/notes/${o.slug}.json` : addNote(o);
   const list = [[o.ideas, "Project ideas"], [o.guide, "Contributor guide"], [o.source, "Source code"], [o.website, "Website"]].map(([u, t]) => [dead.has(u) ? `<span class="soft">${t}: Google’s link no longer works</span>` : link(u, t)]).filter(([l]) => l);
   return `${head(`${o.name}: does it reply to GSoC newcomers?`, enough(o) ? `${o.prs.peopleMerged} of ${o.prs.people} outside contributors recently got a pull request merged in ${o.name}. See its speed, AI rules and links.` : `${o.name} in Google Summer of Code ${year}: years taken part, technologies, AI rules and links.`, `org/${o.slug}/`, "../../")}
 <header class="org"><p><a href="../../">All organisations</a></p><h1>${esc(o.name)}</h1><p>${esc(o.tagline)}</p></header>
 <main class="org">${door(o)}<section><h2>Pull requests from outsiders</h2>${facts(o)}${enough(o) ? `<dl><dt><i class="merged"></i>Merged</dt><dd>${o.prs.merged}</dd><dt><i class="closed"></i>Closed, not merged</dt><dd>${o.prs.closed}</dd><dt><i class="waiting"></i>Open, with comments</dt><dd>${o.prs.open - o.prs.silent}</dd><dt><i class="silent"></i>Open, no comments</dt><dd>${o.prs.silent}</dd></dl>` : ""}${o.prs ? `<p class="small">Measured ${date(o.measured)} on <code>${esc(o.prs.scope.replace(/^\w+:/, "github.com/"))}</code>. <a href="../../#how">How this works</a></p>` : ""}</section>
-<section><h2>Before you start</h2><dl class="wide"><dt>AI tools</dt><dd>${aiRule(o)}</dd><dt>Setup</dt><dd>${[n?.setup && `${SETUP[n.setup]}.`, n?.setupNote && esc(n.setupNote)].filter(Boolean).join(" ") || "Nobody has written this yet."}</dd>${n?.tip ? `<dt>Tip</dt><dd>${esc(n.tip)}</dd>` : ""}<dt>GSoC years</dt><dd>${o.years.join(", ")}</dd><dt>Technologies</dt><dd>${esc((o.tech ?? []).join(", "))}</dd></dl>
-<p class="small">${n ? `Notes by <a href="https://github.com/${esc(n.by)}">${esc(n.by)}</a>, checked ${date(n.checked)}, from <a href="${esc(n.proof)}" rel="noopener">their own work there</a>. ` : ""}<a href="${edit}">${n ? "Update these notes" : "Tried this project? Add a note"}</a></p></section>
+<section><h2>Before you start</h2><dl class="wide"><dt>AI tools</dt><dd>${aiRule(o)}</dd><dt>GSoC years</dt><dd>${o.years.join(", ")}</dd><dt>Technologies</dt><dd>${esc((o.tech ?? []).join(", "))}</dd></dl></section>
+${people(o)}
 <section><h2>Links</h2><ul>${list.map(([l]) => `<li>${l}</li>`).join("")}</ul></section></main>${foot("../../")}`;
 };
 
@@ -156,7 +165,7 @@ const plain = (o) => ({
     openedFrom: ago(o.measured, 104).toISOString().slice(0, 10), openedTo: ago(o.measured, 14).toISOString().slice(0, 10), measuredOn: o.prs.scope.replace(/^\w+:/, "https://github.com/"),
   } : null,
   whyNoResult: enough(o) ? null : why(o),
-  aiToolsMention: o.aiPolicy ?? mentions[o.slug]?.url ?? null, note: notes[o.slug] ?? null,
+  aiToolsMention: o.aiPolicy ?? mentions[o.slug]?.url ?? null, notes: notes[o.slug] ?? [],
 });
 const LIMITS = [
   `This is the GSoC ${year} list. The ${year + 1} organisations are not announced, and some of these may not return.`,

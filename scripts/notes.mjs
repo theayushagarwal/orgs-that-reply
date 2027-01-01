@@ -31,17 +31,26 @@ export function problems(slug, note, slugs) {
   return p;
 }
 
+/** Notes live in data/notes/<organisation>/<github username>.json, so each person has one note per organisation. */
 export async function loadNotes(slugs) {
   const dir = new URL("../data/notes/", import.meta.url);
   const notes = {}, errors = [];
-  for (const file of (await readdir(dir)).filter((f) => f.endsWith(".json"))) {
-    const slug = file.slice(0, -5);
-    try {
-      const note = JSON.parse(await readFile(new URL(file, dir), "utf8"));
-      const p = problems(slug, note, slugs);
-      if (p.length) errors.push(...p.map((x) => `data/notes/${file}: ${x}`)); else notes[slug] = note;
-    } catch (e) { errors.push(`data/notes/${file}: ${e.message}`); }
+  for (const entry of await readdir(dir, { withFileTypes: true })) {
+    if (entry.name.startsWith(".")) continue;
+    if (!entry.isDirectory()) { errors.push(`data/notes/${entry.name}: put it in a folder, like data/notes/accord-project/your-username.json`); continue; }
+    const slug = entry.name;
+    for (const file of await readdir(new URL(`${slug}/`, dir))) {
+      const where = `data/notes/${slug}/${file}`;
+      if (!file.endsWith(".json")) { errors.push(`${where}: only .json files belong here`); continue; }
+      try {
+        const note = JSON.parse(await readFile(new URL(`${slug}/${file}`, dir), "utf8"));
+        const p = problems(slug, note, slugs);
+        if (!p.length && file.toLowerCase() !== `${note.by}.json`.toLowerCase()) p.push(`name the file after you: ${note.by}.json`);
+        if (p.length) errors.push(...p.map((x) => `${where}: ${x}`)); else (notes[slug] ??= []).push(note);
+      } catch (e) { errors.push(`${where}: ${e.message}`); }
+    }
   }
+  for (const list of Object.values(notes)) list.sort((a, b) => b.checked.localeCompare(a.checked) || a.by.localeCompare(b.by));
   return { notes, errors };
 }
 
@@ -49,6 +58,6 @@ if (import.meta.url === pathToFileURL(process.argv[1] ?? "").href) {
   const { orgs } = JSON.parse(await readFile(new URL("../data/orgs.json", import.meta.url), "utf8"));
   const { notes, errors } = await loadNotes(new Set(orgs.map((o) => o.slug)));
   errors.forEach((e) => console.error(e));
-  console.log(`${Object.keys(notes).length} notes are fine, ${errors.length} problems.`);
+  console.log(`${Object.values(notes).flat().length} notes are fine, ${errors.length} problems.`);
   if (errors.length) process.exit(1);
 }
