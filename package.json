@@ -1,0 +1,13 @@
+{
+  "name": "orgs-that-reply",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "collect": "node scripts/collect.mjs && node scripts/ai-rules.mjs",
+    "check": "node --test scripts/*.test.mjs && node scripts/notes.mjs",
+    "build": "node scripts/build.mjs",
+    "start": "node scripts/build.mjs && node scripts/serve.mjs"
+  }
+}

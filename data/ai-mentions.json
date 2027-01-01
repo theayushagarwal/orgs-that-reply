@@ -1,0 +1,126 @@
+{
+ "ankidroid": {
+  "url": "https://github.com/ankidroid/Anki-Android/blob/HEAD/AI_POLICY.md",
+  "file": "AI_POLICY.md"
+ },
+ "api-dash": {
+  "url": "https://github.com/foss42/apidash/blob/HEAD/CONTRIBUTING.md",
+  "file": "CONTRIBUTING.md"
+ },
+ "criu": {
+  "url": "https://github.com/checkpoint-restore/criu/blob/HEAD/CONTRIBUTING.md",
+  "file": "CONTRIBUTING.md"
+ },
+ "freecad": {
+  "url": "https://github.com/freecad/freecad/blob/HEAD/AI_POLICY.md",
+  "file": "AI_POLICY.md"
+ },
+ "gemini-cli": {
+  "url": "https://github.com/google-gemini/gemini-cli/blob/HEAD/CONTRIBUTING.md",
+  "file": "CONTRIBUTING.md"
+ },
+ "gnu-radio": {
+  "url": "https://github.com/gnuradio/gnuradio/blob/HEAD/CONTRIBUTING.md",
+  "file": "CONTRIBUTING.md"
+ },
+ "gprmax": {
+  "url": "https://github.com/gprMax/gprMax/blob/HEAD/CONTRIBUTING.md",
+  "file": "CONTRIBUTING.md"
+ },
+ "jabref-ev": {
+  "url": "https://github.com/JabRef/jabref/blob/HEAD/CONTRIBUTING.md",
+  "file": "CONTRIBUTING.md"
+ },
+ "joomla": {
+  "url": "https://github.com/joomla/joomla-cms/blob/HEAD/.github/CONTRIBUTING.md",
+  "file": ".github/CONTRIBUTING.md"
+ },
+ "kolibrios-project-team": {
+  "url": "https://github.com/KolibriOS/KolibriOS/blob/HEAD/CONTRIBUTING.md",
+  "file": "CONTRIBUTING.md"
+ },
+ "kornia": {
+  "url": "https://github.com/kornia/kornia-rs/blob/HEAD/AI_POLICY.md",
+  "file": "AI_POLICY.md"
+ },
+ "kubevirt": {
+  "url": "https://github.com/kubevirt/kubevirt/blob/HEAD/CONTRIBUTING.md",
+  "file": "CONTRIBUTING.md"
+ },
+ "mdanalysis": {
+  "url": "https://github.com/MDAnalysis/mdanalysis/blob/HEAD/AI_POLICY.md",
+  "file": "AI_POLICY.md"
+ },
+ "metaflow": {
+  "url": "https://github.com/Netflix/metaflow/blob/HEAD/CONTRIBUTING.md",
+  "file": "CONTRIBUTING.md"
+ },
+ "metasploit": {
+  "url": "https://github.com/rapid7/metasploit-framework/blob/HEAD/CONTRIBUTING.md",
+  "file": "CONTRIBUTING.md"
+ },
+ "mit-app-inventor": {
+  "url": "https://github.com/mit-cml/appinventor-sources/blob/HEAD/AI_POLICY.md",
+  "file": "AI_POLICY.md"
+ },
+ "neovim": {
+  "url": "https://github.com/neovim/neovim/blob/HEAD/CONTRIBUTING.md",
+  "file": "CONTRIBUTING.md"
+ },
+ "nixos-foundation": {
+  "url": "https://github.com/nixos/nixpkgs/blob/HEAD/CONTRIBUTING.md",
+  "file": "CONTRIBUTING.md"
+ },
+ "omegaup": {
+  "url": "https://github.com/omegaup/omegaup/blob/HEAD/CONTRIBUTING.md",
+  "file": "CONTRIBUTING.md"
+ },
+ "openelis-global": {
+  "url": "https://github.com/I-TECH-UW/OpenELIS-Global-2/blob/HEAD/CONTRIBUTING.md",
+  "file": "CONTRIBUTING.md"
+ },
+ "openms-inc": {
+  "url": "https://github.com/OpenMS/OpenMS/blob/HEAD/CONTRIBUTING.md",
+  "file": "CONTRIBUTING.md"
+ },
+ "pharo-consortium": {
+  "url": "https://github.com/pharo-project/pharo/blob/HEAD/CONTRIBUTING.md",
+  "file": "CONTRIBUTING.md"
+ },
+ "project-mesa": {
+  "url": "https://github.com/projectmesa/mesa/blob/HEAD/CONTRIBUTING.md",
+  "file": "CONTRIBUTING.md"
+ },
+ "qc-devs": {
+  "url": "https://github.com/theochem/.github/blob/HEAD/CONTRIBUTING.md",
+  "file": "CONTRIBUTING.md"
+ },
+ "submitty": {
+  "url": "https://github.com/Submitty/Submitty/blob/HEAD/CONTRIBUTING.md",
+  "file": "CONTRIBUTING.md"
+ },
+ "the-julia-language": {
+  "url": "https://github.com/JuliaLang/julia/blob/HEAD/CONTRIBUTING.md",
+  "file": "CONTRIBUTING.md"
+ },
+ "the-openroad-initiative": {
+  "url": "https://github.com/The-OpenROAD-Project/OpenROAD/blob/HEAD/CONTRIBUTING.md",
+  "file": "CONTRIBUTING.md"
+ },
+ "the-rust-foundation": {
+  "url": "https://github.com/rust-lang/rust/blob/HEAD/CONTRIBUTING.md",
+  "file": "CONTRIBUTING.md"
+ },
+ "typelevel": {
+  "url": "https://github.com/typelevel/.github/blob/HEAD/CONTRIBUTING.md",
+  "file": "CONTRIBUTING.md"
+ },
+ "wagtail": {
+  "url": "https://github.com/wagtail/wagtail/blob/HEAD/.github/CONTRIBUTING.md",
+  "file": ".github/CONTRIBUTING.md"
+ },
+ "zulip": {
+  "url": "https://github.com/zulip/zulip/blob/HEAD/CONTRIBUTING.md",
+  "file": "CONTRIBUTING.md"
+ }
+}
