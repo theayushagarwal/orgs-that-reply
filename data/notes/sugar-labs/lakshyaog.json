@@ -1,5 +1,5 @@
 {
-  "setupNote": "My first contribution to Sugar Labs was fixing a bug in the Music Blocks Tempo widget (#11940) where increasing the BPM during playback caused the ball to move offscreen and delayed the next metronome click. I learned how animation and audio timing work together, and getting my first PR merged gave me the confidence to contribute more.",
+  "setupNote": "My first contribution was fixing a bug in the Music Blocks Tempo widget (#11940). Raising the BPM during playback moved the ball offscreen and delayed the next click. I learned how animation and audio timing work together, and getting my first PR merged gave me the confidence to contribute more.",
   "ai": "allowed",
   "aiSource": "https://github.com/sugarlabs/sugar-docs/blob/master/src/contributing.md#ai-guidelines-for-sugar-labs",
   "tip": "Start with a small issue, reproduce the bug locally and understand the existing code before making changes. For timing-related bugs, test both increasing and decreasing the tempo during playback. Don't hesitate to ask the community for help.",
