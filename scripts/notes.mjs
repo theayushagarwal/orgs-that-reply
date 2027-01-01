@@ -24,6 +24,7 @@ export function problems(slug, note, slugs) {
   if (note.ai && note.ai !== "no-rule" && !/^https:\/\/[^\s"<>]+$/.test(note.aiSource ?? "")) p.push("aiSource must be an https link to the written rule");
   if (!/^[A-Za-z0-9-]{1,39}$/.test(note.by ?? "")) p.push("by must be your GitHub username");
   if (!/^https:\/\/[^\s"<>]+\/(pull|issues|merge_requests|-\/merge_requests|-\/issues)\/\d+/.test(note.proof ?? "")) p.push("proof must link to your own pull request or issue in that project");
+  if (note.by === "your-github-username" || /OWNER\/REPO|example\/project/i.test(`${note.proof} ${note.aiSource}`)) p.push("replace the example username and links with your own");
   if (!realDate(note.checked)) p.push("checked must be a real date like 2027-01-15, not in the future");
   for (const k of ["setupNote", "tip"]) if ((note[k] ?? "").length > 300) p.push(`${k} must be 300 characters or less`);
   if (!note.setup && !note.setupNote && !note.ai && !note.tip) p.push("add at least one of: setup, setupNote, ai, tip");

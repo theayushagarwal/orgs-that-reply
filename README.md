@@ -1,5 +1,9 @@
 # Find the GSoC door that opens
 
+[![Seven doors, from wide open to almost shut](site/share.png)](https://orgs-that-reply.pages.dev)
+
+**[Open the site](https://orgs-that-reply.pages.dev)**
+
 Students pick a Google Summer of Code organisation by its name and technology, then wait weeks for an answer that never comes. This site shows each organisation as a door, opened as far as the share of newcomers who got in. It counts what happened when other outsiders sent each organisation a pull request:
 
 - how many people got one merged, and how fast
@@ -11,7 +15,7 @@ It covers the GSoC 2026 organisations. The 2027 list isn't out yet, and some of 
 
 ## Add what you know
 
-The numbers come from GitHub. The setup and AI notes come from people. If you have set up one of these projects, [add a short note](CONTRIBUTING.md). It is one small file, and you don't need to write code.
+The numbers come from GitHub. The setup and AI notes come from people. If you have set up one of these projects, [add a short note](CONTRIBUTING.md). Open the organisation's page on the site and choose "Add a note": GitHub opens with the file ready to fill in, and saving it makes your pull request. You don't need to write code.
 
 ## For programs and AI agents
 

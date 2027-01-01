@@ -1,0 +1,9 @@
+name: Something is wrong
+description: A wrong number, link or note
+body:
+  - type: input
+    attributes: { label: Which organisation? }
+    validations: { required: true }
+  - type: textarea
+    attributes: { label: What is wrong, and how do you know?, description: A link helps a lot. }
+    validations: { required: true }

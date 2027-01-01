@@ -1,5 +1,9 @@
 # Add a note about an organisation
 
+**The quick way:** open the organisation's page on [the site](https://orgs-that-reply.pages.dev), choose "Add a note", fill in the file and save. GitHub makes the pull request for you. Delete the lines you don't use.
+
+**By hand:**
+
 1. Find the organisation on the site and open its page. The last part of the address is its short name, for example `org/ankidroid/` is `ankidroid`.
 2. Create `data/notes/<short name>.json`:
 

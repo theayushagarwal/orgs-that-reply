@@ -81,6 +81,7 @@ fieldset :focus-visible+span{outline:3px solid var(--link);outline-offset:2px}
 .how{padding:64px 0 32px;max-width:66ch}
 .how h2,main.org h2{font-size:1.5rem}
 .how p{margin-top:14px}
+.wanted{padding-top:16px;padding-bottom:56px}
 
 /* One organisation */
 header.org{display:block;padding-bottom:36px}
