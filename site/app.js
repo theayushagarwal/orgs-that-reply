@@ -1,5 +1,5 @@
 const $ = (id) => document.getElementById(id);
-const list = $("list"), rows = [...list.children], f = $("f"), ids = ["q", "t", "s", "m"];
+const list = $("list"), rows = [...list.children], f = $("f"), ids = ["q", "t", "s", "m", "h"];
 const order = {
   rank: (a, b) => a.dataset.rank - b.dataset.rank,
   days: (a, b) => a.dataset.days - b.dataset.days || order.rank(a, b),
@@ -7,10 +7,10 @@ const order = {
   name: (a, b) => a.dataset.name.localeCompare(b.dataset.name),
 };
 function update() {
-  const words = $("q").value.toLowerCase().split(/\s+/).filter(Boolean), t = $("t").value, m = $("m").checked, c = f.elements.c.value;
+  const words = $("q").value.toLowerCase().split(/\s+/).filter(Boolean), t = $("t").value, m = $("m").checked, h = $("h").checked, c = f.elements.c.value;
   let shown = 0;
   for (const r of rows) {
-    const ok = words.every((w) => r.dataset.text.includes(w)) && (!t || r.dataset.tech.includes(`|${t}|`)) && (!c || r.dataset.field === c) && (!m || "measured" in r.dataset);
+    const ok = words.every((w) => r.dataset.text.includes(w)) && (!t || r.dataset.tech.includes(`|${t}|`)) && (!c || r.dataset.field === c) && (!m || "measured" in r.dataset) && (!h || "notes" in r.dataset);
     r.hidden = !ok; shown += ok;
   }
   $("n").textContent = `${shown} ${shown === 1 ? "organisation" : "organisations"}`;
