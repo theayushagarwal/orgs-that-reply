@@ -4,5 +4,8 @@
  },
  "flare": {
   "source": "https://github.com/mandiant"
+ },
+ "aossie": {
+  "ideas": "https://github.com/AOSSIE-Org/Info/blob/main/Programs/GoogleSummerOfCode/2027/Ideas.md"
  }
 }
