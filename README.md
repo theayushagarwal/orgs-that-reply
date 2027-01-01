@@ -4,7 +4,7 @@
 
 **[Open the site](https://orgs-that-reply.pages.dev)**
 
-Students pick a Google Summer of Code organisation by its name and technology, then wait weeks for an answer that never comes. This site shows each organisation as a door, opened as far as the share of newcomers who got in. It counts what happened when other outsiders sent each organisation a pull request:
+Students pick a Google Summer of Code organisation by its name and technology, then wait weeks for an answer that never comes. This site shows each organisation as a door, opened as far as the share of outside people who got a pull request merged. Outside means not on the team, so some of them had contributed before. For each organisation you can see:
 
 - how many people got one merged, and how fast
 - how many pull requests are still open with no comment
