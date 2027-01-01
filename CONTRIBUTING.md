@@ -11,6 +11,7 @@
   "aiSource": "https://github.com/example/project/blob/main/CONTRIBUTING.md",
   "tip": "Ask for the issue in a comment before you start.",
   "by": "your-github-username",
+  "proof": "https://github.com/example/project/pull/123",
   "checked": "2027-01-15"
 }
 ```
@@ -24,8 +25,11 @@
 | `ai` | `allowed`, `disclose` (allowed if you say so), `banned` or `no-rule` |
 | `aiSource` | Link to the written rule. Needed unless `ai` is `no-rule` |
 | `by`, `checked` | Your GitHub username and the day you checked |
+| `proof` | Link to **your own** pull request or issue in that project. It can be open, closed or merged |
 
-You need `by`, `checked` and at least one of `setup`, `ai` or `tip`.
+You need `by`, `proof`, `checked` and at least one of `setup`, `ai` or `tip`.
+
+Notes without proof, or copied from the project's README, will be closed.
 
 **Two rules**
 
@@ -36,5 +40,5 @@ One organisation per pull request, please.
 
 ## Other ways to help
 
-- **Wrong link:** some organisations point to a page that isn't their code. Add the right GitHub link to `data/overrides.json`, like `"short-name": { "source": "https://github.com/owner/repo" }`.
+- **Wrong link:** some organisations point to a page that isn't their code. Add the right GitHub link to `data/overrides.json`, like `"short-name": { "source": "https://github.com/owner/repo" }`. If a project takes code by email or another system, add `"elsewhere"` with one short sentence that says so.
 - **Code:** open an issue first, so we agree on the change. Run `npm run check` before you send it.

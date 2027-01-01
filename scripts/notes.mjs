@@ -4,7 +4,7 @@ import { pathToFileURL } from "node:url";
 
 export const SETUP = { easy: "Easy: under an hour", medium: "Medium: an afternoon", hard: "Hard: a day or more" };
 export const AI = { allowed: "Allowed", disclose: "Allowed if you say so", banned: "Not allowed", "no-rule": "No written rule found" };
-const KEYS = ["setup", "setupNote", "ai", "aiSource", "tip", "by", "checked"];
+const KEYS = ["setup", "setupNote", "ai", "aiSource", "tip", "by", "proof", "checked"];
 
 export function problems(slug, note, slugs) {
   const p = [];
@@ -14,6 +14,7 @@ export function problems(slug, note, slugs) {
   if (note.ai && !AI[note.ai]) p.push(`ai must be one of: ${Object.keys(AI).join(", ")}`);
   if (note.ai && note.ai !== "no-rule" && !/^https:\/\//.test(note.aiSource ?? "")) p.push("aiSource must be an https link to the written rule");
   if (!/^[A-Za-z0-9-]{1,39}$/.test(note.by ?? "")) p.push("by must be your GitHub username");
+  if (!/^https:\/\/[^\s"<>]+\/(pull|issues|merge_requests|-\/merge_requests|-\/issues)\/\d+/.test(note.proof ?? "")) p.push("proof must link to your own pull request or issue in that project");
   if (!/^\d{4}-\d{2}-\d{2}$/.test(note.checked ?? "") || Number.isNaN(Date.parse(note.checked))) p.push("checked must be a date like 2027-01-15");
   for (const k of ["setupNote", "tip"]) if ((note[k] ?? "").length > 300) p.push(`${k} must be 300 characters or less`);
   if (!note.setup && !note.ai && !note.tip) p.push("add at least one of: setup, ai, tip");

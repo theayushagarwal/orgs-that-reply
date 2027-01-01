@@ -1,1 +1,5 @@
-{}
+{
+ "git": {
+  "elsewhere": "Takes code by email, so GitHub can’t show it"
+ }
+}

@@ -1,13 +1,13 @@
-# Which GSoC organisations reply to newcomers?
+# Find the GSoC door that opens
 
-Students pick a Google Summer of Code organisation by its name and technology, then wait weeks for an answer that never comes. This site shows what happened when other outsiders sent each organisation a pull request:
+Students pick a Google Summer of Code organisation by its name and technology, then wait weeks for an answer that never comes. This site shows each organisation as a door, opened as far as the share of newcomers who got in. It counts what happened when other outsiders sent each organisation a pull request:
 
 - how many people got one merged, and how fast
 - how many pull requests are still open with no comment
 - where the organisation writes its rules about AI tools
 - how hard the project is to set up (written by people who tried it)
 
-It covers the GSoC 2026 organisations. The 2027 list isn't out yet.
+It covers the GSoC 2026 organisations. The 2027 list isn't out yet, and some of these may not return.
 
 ## Add what you know
 
@@ -32,10 +32,10 @@ Pull requests opened between 2 and 15 weeks ago, without bots and team members. 
 - GitHub hides some team members, so a few count as outsiders.
 - Projects that merge outside GitHub look like they close everything.
 - Projects that aren't on GitHub aren't measured.
-- A low number can mean many poor pull requests, not an unfriendly team.
+- A low number can mean many poor pull requests, or a small or quiet project. It doesn't mean the team is unfriendly.
 
 ## License
 
-Code: [MIT](LICENSE). Font: Familjen Grotesk, [OFL](site/fonts/LICENSE.txt). Organisation details come from Google's public GSoC list. This project isn't connected to Google.
+Code: [MIT](LICENSE). Fonts: [Familjen Grotesk](site/fonts/familjen-LICENSE.txt) and [Dela Gothic One](site/fonts/dela-LICENSE.txt), both OFL. Organisation details come from Google's public GSoC list. This project isn't connected to Google.
 
 Built with help from an AI coding assistant.
