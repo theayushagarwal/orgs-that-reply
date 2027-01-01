@@ -11,6 +11,13 @@ const MIN = 10; // fewer outside people than this is too few to judge
 
 const { orgs, updated, year } = await json("data/orgs.json");
 const overrides = await json("data/overrides.json");
+// People can replace a dead or wrong link from Google's list.
+for (const [slug, fix] of Object.entries(overrides)) {
+  const org = orgs.find((o) => o.slug === slug);
+  const unknown = Object.keys(fix).filter((k) => !["source", "ideas", "guide", "elsewhere"].includes(k));
+  if (!org || unknown.length) { console.error(`data/overrides.json: ${org ? `unknown field "${unknown[0]}" in` : "no organisation called"} "${slug}"`); process.exit(1); }
+  for (const k of ["source", "ideas", "guide"]) if (fix[k]) org[k] = fix[k];
+}
 const mentions = await json("data/ai-mentions.json").catch((e) => { if (e.code === "ENOENT") return {}; throw e; });
 const dead = new Set(await json("data/dead-links.json").catch((e) => { if (e.code === "ENOENT") return []; throw e; }));
 const { notes, errors } = await loadNotes(new Set(orgs.map((o) => o.slug)));
@@ -201,6 +208,10 @@ ${byName.filter(enough).map((o) => `| [${cell(o.name)}](${SITE}/org/${o.slug}/) 
 
 ${byName.filter((o) => !enough(o)).map((o) => `- [${cell(o.name)}](${SITE}/org/${o.slug}/): ${why(o)}`).join("\n")}
 `);
+// Without this file Cloudflare answers every wrong address with the home page. Links start with "/" because the address can be any depth.
+await writeFile(new URL("404.html", dist), `${head("Page not found", "This page doesn't exist.", "", "/").replace(/<link rel="canonical"[^>]*>/, '<meta name="robots" content="noindex">')}
+<header class="org"><h1>This door doesn’t exist</h1><p>The address may be wrong, or the organisation may have left the list.</p></header>
+<main><p class="big"><a href="/">See all organisations</a></p></main>${foot("/")}`);
 await writeFile(new URL("sitemap.xml", dist), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${["", ...orgs.map((o) => `org/${o.slug}/`)].map((p) => `<url><loc>${SITE}/${p}</loc><lastmod>${updated.slice(0, 10)}</lastmod></url>`).join("")}</urlset>\n`);
 await writeFile(new URL("robots.txt", dist), `User-agent: *\nAllow: /\nSitemap: ${SITE}/sitemap.xml\n`);
 console.log(`Built ${orgs.length + 1} pages, ${measured.length} organisations measured.`);

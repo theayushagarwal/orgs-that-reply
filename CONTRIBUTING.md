@@ -46,5 +46,5 @@ One organisation per pull request, please.
 
 ## Other ways to help
 
-- **Wrong link:** some organisations point to a page that isn't their code. Add the right GitHub link to `data/overrides.json`, like `"short-name": { "source": "https://github.com/owner/repo" }`. If a project takes code by email or another system, add `"elsewhere"` with one short sentence that says so.
+- **Dead or wrong link:** add the right one to `data/overrides.json`, like `"short-name": { "ideas": "https://example.org/ideas" }`. You can set `ideas` (project ideas), `guide` (contributor guide) and `source` (code on GitHub). If a project takes code by email or another system, add `"elsewhere"` with one short sentence that says so.
 - **Code:** open an issue first, so we agree on the change. Run `npm run check` before you send it.
