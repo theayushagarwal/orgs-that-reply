@@ -13,6 +13,10 @@ It covers the GSoC 2026 organisations. The 2027 list isn't out yet, and some of 
 
 The numbers come from GitHub. The setup and AI notes come from people. If you have set up one of these projects, [add a short note](CONTRIBUTING.md). It is one small file, and you don't need to write code.
 
+## For programs and AI agents
+
+The site also serves `data.json` (every number, date and link) and `llms.txt` (a short guide and one table). Please give the sample size and dates when you quote a number.
+
 ## Run it
 
 You need Node 22 or newer. There is nothing to install.

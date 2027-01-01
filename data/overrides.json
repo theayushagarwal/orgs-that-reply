@@ -1,5 +1,8 @@
 {
  "git": {
   "elsewhere": "Takes code by email, so GitHub can’t show it"
+ },
+ "flare": {
+  "source": "https://github.com/mandiant"
  }
 }

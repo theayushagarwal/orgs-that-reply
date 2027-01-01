@@ -1,0 +1,8504 @@
+{
+ "year": 2026,
+ "updated": "2027-01-01T05:35:49.634Z",
+ "orgs": [
+  {
+   "slug": "52north-spatial-information-research-gmbh",
+   "name": "52°North Spatial Information Research GmbH",
+   "tagline": "Innovative ideas & technologies in geoinformatics",
+   "website": "https://52north.org/",
+   "ideas": "https://52north.org/outreach-dissemination/google-summer-of-code/project-ideas/",
+   "guide": "https://52north.org/software/contribute/",
+   "aiPolicy": null,
+   "tech": [
+    "javascript",
+    "android",
+    "java",
+    "web services",
+    "ogc standards"
+   ],
+   "topics": [
+    "citizen science",
+    "spatial information infrastructures",
+    "open standards",
+    "data analytics",
+    "Geoinformation"
+   ],
+   "categories": [
+    "Science and medicine",
+    "Data"
+   ],
+   "source": "https://github.com/52North",
+   "years": [
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "measured": "2027-01-01T04:50:48.073Z",
+   "prs": {
+    "scope": "org:52North",
+    "total": 134,
+    "sampled": 134,
+    "outside": 57,
+    "people": 29,
+    "peopleMerged": 1,
+    "merged": 1,
+    "closed": 15,
+    "open": 41,
+    "silent": 14,
+    "medianDaysToMerge": 1.9
+   }
+  },
+  {
+   "slug": "aboutcode",
+   "name": "AboutCode",
+   "tagline": "Scan code for origin, license and vulnerabilities",
+   "website": "https://aboutcode.org",
+   "ideas": "https://github.com/aboutcode-org/aboutcode/wiki/GSOC-2026-project-ideas",
+   "guide": "https://github.com/aboutcode-org/aboutcode/wiki/GSOC-2026",
+   "aiPolicy": null,
+   "tech": [
+    "python",
+    "javascript",
+    "Django+PostgreSQL",
+    "C/Rust/Go"
+   ],
+   "topics": [
+    "dependencies",
+    "vulnerabilities",
+    "SoftwareCompositionAnalysis",
+    "License",
+    "SBOM"
+   ],
+   "categories": [
+    "Security",
+    "Development tools"
+   ],
+   "source": "https://github.com/aboutcode-org",
+   "years": [
+    2017,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "measured": "2027-01-01T04:51:07.722Z",
+   "prs": {
+    "scope": "org:aboutcode-org",
+    "total": 696,
+    "sampled": 300,
+    "outside": 238,
+    "people": 81,
+    "peopleMerged": 12,
+    "merged": 92,
+    "closed": 30,
+    "open": 116,
+    "silent": 77,
+    "medianDaysToMerge": 0
+   }
+  },
+  {
+   "slug": "accord-project",
+   "name": "Accord Project",
+   "tagline": "Open source software for smart legal contracts",
+   "website": "https://accordproject.org",
+   "ideas": "https://github.com/accordproject/techdocs/wiki/Google-Summer-of-Code-2026-Ideas-List",
+   "guide": "https://github.com/accordproject/techdocs/blob/master/CONTRIBUTING.md",
+   "aiPolicy": null,
+   "tech": [
+    "python",
+    "javascript",
+    "json",
+    "react",
+    "artificial intelligence"
+   ],
+   "topics": [
+    "natural language processing",
+    "data modeling",
+    "legal technology",
+    "contract management",
+    "document assembly"
+   ],
+   "categories": [
+    "Programming languages",
+    "Artificial Intelligence"
+   ],
+   "source": "https://github.com/accordproject",
+   "years": [
+    2020,
+    2021,
+    2024,
+    2025,
+    2026
+   ],
+   "measured": "2027-01-01T04:51:26.448Z",
+   "prs": {
+    "scope": "org:accordproject",
+    "total": 1194,
+    "sampled": 300,
+    "outside": 217,
+    "people": 72,
+    "peopleMerged": 34,
+    "merged": 89,
+    "closed": 46,
+    "open": 82,
+    "silent": 6,
+    "medianDaysToMerge": 2.2
+   }
+  },
+  {
+   "slug": "alaska",
+   "name": "Alaska",
+   "tagline": "Many Traditions, One Alaska",
+   "website": "https://www.uaa.alaska.edu/research",
+   "ideas": "https://github.com/uaanchorage/GSoC",
+   "guide": "https://github.com/uaanchorage/GSoC/blob/main/CONTRIBUTOR-GUIDE.md",
+   "aiPolicy": null,
+   "tech": [
+    "python",
+    "mysql",
+    "java",
+    "matlab",
+    "dicom"
+   ],
+   "topics": [
+    "deep learning",
+    "neuroscience",
+    "radiology",
+    "heathcare",
+    "Polar Science"
+   ],
+   "categories": [
+    "Science and medicine",
+    "Artificial Intelligence"
+   ],
+   "source": "https://github.com/uaanchorage/GSoC",
+   "years": [
+    2024,
+    2025,
+    2026
+   ],
+   "measured": "2027-01-01T04:51:37.307Z",
+   "prs": {
+    "scope": "repo:uaanchorage/GSoC",
+    "total": 3,
+    "sampled": 3,
+    "outside": 3,
+    "people": 1,
+    "peopleMerged": 1,
+    "merged": 3,
+    "closed": 0,
+    "open": 0,
+    "silent": 0,
+    "medianDaysToMerge": 0
+   }
+  },
+  {
+   "slug": "ankidroid",
+   "name": "AnkiDroid",
+   "tagline": "AnkiDroid makes remembering things easy",
+   "website": "https://github.com/ankidroid/Anki-Android",
+   "ideas": "https://docs.google.com/document/d/1ygIJl-Tp5_wJDKkSXrCC8h5K3WUG8D4BcJa_j70F0Zo",
+   "guide": "https://github.com/ankidroid/Anki-Android/wiki/Google-Summer-of-Code",
+   "aiPolicy": null,
+   "tech": [
+    "android",
+    "rust",
+    "kotlin",
+    "mobile"
+   ],
+   "topics": [
+    "education",
+    "mobile",
+    "android",
+    "user generated content",
+    "Flashcards"
+   ],
+   "categories": [
+    "End user applications"
+   ],
+   "source": "https://github.com/ankidroid/Anki-Android",
+   "years": [
+    2021,
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   "measured": "2027-01-01T04:51:56.876Z",
+   "prs": {
+    "scope": "repo:ankidroid/Anki-Android",
+    "total": 1077,
+    "sampled": 300,
+    "outside": 148,
+    "people": 37,
+    "peopleMerged": 12,
+    "merged": 85,
+    "closed": 16,
+    "open": 47,
+    "silent": 11,
+    "medianDaysToMerge": 0.8
+   }
+  },
+  {
+   "slug": "aossie",
+   "name": "AOSSIE",
+   "tagline": "Australian Umbrella Org for Open-Source Projects",
+   "website": "https://www.aossie.org",
+   "ideas": "https://github.com/AOSSIE-Org/Info/blob/main/GSoC-Ideas/2026/index.md",
+   "guide": "https://github.com/AOSSIE-Org/Info/blob/main/GoogleSummerOfCode.md",
+   "aiPolicy": null,
+   "tech": [
+    "python",
+    "javascript",
+    "flutter",
+    "Blockchain",
+    "Solidity"
+   ],
+   "topics": [
+    "web",
+    "artificial intelligence",
+    "communication",
+    "mobile",
+    "blockchain"
+   ],
+   "categories": [
+    "End user applications",
+    "Other"
+   ],
+   "source": "https://github.com/AOSSIE-Org",
+   "years": [
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "measured": "2027-01-01T04:52:16.270Z",
+   "prs": {
+    "scope": "org:AOSSIE-Org",
+    "total": 1717,
+    "sampled": 300,
+    "outside": 222,
+    "people": 124,
+    "peopleMerged": 49,
+    "merged": 86,
+    "closed": 42,
+    "open": 94,
+    "silent": 0,
+    "medianDaysToMerge": 5.8
+   }
+  },
+  {
+   "slug": "apache-software-foundation",
+   "name": "Apache Software Foundation",
+   "tagline": "Open source software to the public free of charge",
+   "website": "https://apache.org",
+   "ideas": "https://s.apache.org/gsoc2026ideas",
+   "guide": "https://community.apache.org/gsoc/",
+   "aiPolicy": null,
+   "tech": [
+    "c",
+    "java",
+    "c++"
+   ],
+   "topics": [
+    "big data",
+    "cloud",
+    "libraries",
+    "other"
+   ],
+   "categories": [
+    "Web",
+    "Other"
+   ],
+   "source": "https://github.com/apache",
+   "years": [
+    2016,
+    2017,
+    2018,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "measured": "2027-01-01T04:52:34.446Z",
+   "prs": {
+    "scope": "org:apache",
+    "total": 122024,
+    "sampled": 300,
+    "outside": 153,
+    "people": 109,
+    "peopleMerged": 71,
+    "merged": 97,
+    "closed": 17,
+    "open": 39,
+    "silent": 18,
+    "medianDaysToMerge": 1.3
+   }
+  },
+  {
+   "slug": "api-dash",
+   "name": "API Dash",
+   "tagline": "Next-gen AI powered Open Source API DevTool",
+   "website": "https://apidash.dev",
+   "ideas": "https://github.com/foss42/apidash/discussions/1054",
+   "guide": "https://github.com/foss42/apidash/discussions/1048",
+   "aiPolicy": null,
+   "tech": [
+    "python",
+    "react",
+    "flutter",
+    "typescript",
+    "ai"
+   ],
+   "topics": [
+    "api",
+    "developer tools",
+    "ai",
+    "Agents",
+    "MCP"
+   ],
+   "categories": [
+    "Development tools",
+    "Artificial Intelligence"
+   ],
+   "source": "https://github.com/foss42/apidash",
+   "years": [
+    2024,
+    2025,
+    2026
+   ],
+   "measured": "2027-01-01T04:52:52.050Z",
+   "prs": {
+    "scope": "repo:foss42/apidash",
+    "total": 160,
+    "sampled": 160,
+    "outside": 159,
+    "people": 73,
+    "peopleMerged": 7,
+    "merged": 7,
+    "closed": 117,
+    "open": 35,
+    "silent": 22,
+    "medianDaysToMerge": 1.8
+   }
+  },
+  {
+   "slug": "ardupilot",
+   "name": "ArduPilot",
+   "tagline": "World's most advanced autonomous vehicle software",
+   "website": "https://ardupilot.org/",
+   "ideas": "https://ardupilot.org/dev/docs/gsoc-ideas-list.html",
+   "guide": "https://ardupilot.org/dev/docs/gsoc.html",
+   "aiPolicy": null,
+   "tech": [
+    "python",
+    "lua",
+    "c++",
+    "pixhawk"
+   ],
+   "topics": [
+    "robotics",
+    "ai",
+    "Drone",
+    "autonomous vehicle",
+    "unmanned vehicle"
+   ],
+   "categories": [
+    "Science and medicine",
+    "End user applications"
+   ],
+   "source": "https://github.com/ArduPilot",
+   "years": [
+    2017,
+    2018,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "measured": "2027-01-01T04:53:11.979Z",
+   "prs": {
+    "scope": "org:ArduPilot",
+    "total": 2611,
+    "sampled": 300,
+    "outside": 245,
+    "people": 93,
+    "peopleMerged": 38,
+    "merged": 114,
+    "closed": 21,
+    "open": 110,
+    "silent": 10,
+    "medianDaysToMerge": 3.3
+   }
+  },
+  {
+   "slug": "blender-foundation",
+   "name": "Blender Foundation",
+   "tagline": "The Freedom to Create",
+   "website": "https://www.blender.org",
+   "ideas": "https://developer.blender.org/docs/programs/gsoc/ideas/",
+   "guide": "https://developer.blender.org/docs/programs/gsoc/",
+   "aiPolicy": null,
+   "tech": [
+    "c",
+    "python",
+    "opengl",
+    "c++",
+    "vulkan"
+   ],
+   "topics": [
+    "games",
+    "graphics",
+    "3d",
+    "rendering",
+    "animation"
+   ],
+   "categories": [
+    "End user applications",
+    "Media"
+   ],
+   "source": "https://projects.blender.org/blender/blender",
+   "years": [
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "measured": null,
+   "prs": null
+  },
+  {
+   "slug": "boa",
+   "name": "Boa",
+   "tagline": "An ECMAScript engine written in Rust",
+   "website": "https://boajs.dev/",
+   "ideas": "https://boajs.dev/roadmap",
+   "guide": "https://boajs.dev/docs/contributing",
+   "aiPolicy": null,
+   "tech": [
+    "javascript",
+    "rust"
+   ],
+   "topics": [
+    "compilers",
+    "web",
+    "performance",
+    "interpreters"
+   ],
+   "categories": [
+    "Programming languages",
+    "Web"
+   ],
+   "source": "https://github.com/boa-dev/boa",
+   "years": [
+    2026
+   ],
+   "measured": "2027-01-01T04:53:29.845Z",
+   "prs": {
+    "scope": "repo:boa-dev/boa",
+    "total": 179,
+    "sampled": 179,
+    "outside": 136,
+    "people": 64,
+    "peopleMerged": 38,
+    "merged": 62,
+    "closed": 46,
+    "open": 28,
+    "silent": 1,
+    "medianDaysToMerge": 25.8
+   }
+  },
+  {
+   "slug": "brl-cad",
+   "name": "BRL-CAD",
+   "tagline": "3D CAD & other computer-aided tech (CAx)",
+   "website": "https://opencax.github.io/",
+   "ideas": "https://github.com/opencax/GSoC/issues?q=is%3Aissue+is%3Aopen+label%3A%22GSoC+2026%22",
+   "guide": "https://opencax.github.io/gsoc_checklist.html",
+   "aiPolicy": null,
+   "tech": [
+    "python",
+    "c/c++",
+    "opengl",
+    "opencl",
+    "scripting"
+   ],
+   "topics": [
+    "geometry",
+    "2d/3d graphics",
+    "ray tracing",
+    "high-performance computing",
+    "deep neural net rendering"
+   ],
+   "categories": [
+    "Media",
+    "Artificial Intelligence"
+   ],
+   "source": "https://github.com/BRL-CAD/brlcad",
+   "years": [
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "measured": "2027-01-01T04:53:35.589Z",
+   "prs": {
+    "scope": "repo:BRL-CAD/brlcad",
+    "total": 31,
+    "sampled": 31,
+    "outside": 31,
+    "people": 12,
+    "peopleMerged": 2,
+    "merged": 13,
+    "closed": 3,
+    "open": 15,
+    "silent": 13,
+    "medianDaysToMerge": 0.3
+   }
+  },
+  {
+   "slug": "c2si",
+   "name": "C2SI",
+   "tagline": "C2SI develops FOSS softwares for everyone!!!",
+   "website": "https://c2si.org/",
+   "ideas": "https://c2si.org/gsoc/",
+   "guide": "https://docs.google.com/document/d/e/2PACX-1vREmzfBRMW1QmehqstK9v094j1t6IvPA5qbvj8MOV7x2wQETcn-AsnhzCaOuO12ltltwBh_cpoRj7pi/pub",
+   "aiPolicy": null,
+   "tech": [
+    "python",
+    "java",
+    "go",
+    "nodejs",
+    "tensorflow"
+   ],
+   "topics": [
+    "security",
+    "cloud",
+    "ai",
+    "mobile",
+    "software"
+   ],
+   "categories": [
+    "End user applications",
+    "Security"
+   ],
+   "source": "https://github.com/c2siorg",
+   "years": [
+    2024,
+    2026
+   ],
+   "measured": "2027-01-01T04:53:54.713Z",
+   "prs": {
+    "scope": "org:c2siorg",
+    "total": 708,
+    "sampled": 300,
+    "outside": 297,
+    "people": 50,
+    "peopleMerged": 35,
+    "merged": 229,
+    "closed": 21,
+    "open": 47,
+    "silent": 16,
+    "medianDaysToMerge": 12.3
+   }
+  },
+  {
+   "slug": "cbioportal-for-cancer-genomics",
+   "name": "cBioPortal for Cancer Genomics",
+   "tagline": "Aid discovery in complex cancer genomics data",
+   "website": "https://www.cbioportal.org/",
+   "ideas": "https://github.com/cBioPortal/GSoC/issues?q=is%3Aissue%20state%3Aopen%20label%3AGSoC-2026",
+   "guide": "https://github.com/cBioPortal/GSoC",
+   "aiPolicy": null,
+   "tech": [
+    "mysql",
+    "javascript",
+    "java",
+    "react",
+    "typescript"
+   ],
+   "topics": [
+    "genomics",
+    "cancer",
+    "bioinformatics",
+    "big data",
+    "precision medicine"
+   ],
+   "categories": [
+    "Science and medicine",
+    "Artificial Intelligence"
+   ],
+   "source": "https://github.com/cBioPortal",
+   "years": [
+    2016,
+    2017,
+    2019,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "measured": "2027-01-01T05:34:15.287Z",
+   "prs": null
+  },
+  {
+   "slug": "ccextractor-development",
+   "name": "CCExtractor Development",
+   "tagline": "TV, Rust, Flutter, Linux, VR and C. In any order.",
+   "website": "https://www.ccextractor.org",
+   "ideas": "https://ccextractor.org/docs/ideas_page_for_summer_of_code_2026/",
+   "guide": "https://ccextractor.org/docs/ideas_page_for_summer_of_code_2025/#your-proposal",
+   "aiPolicy": null,
+   "tech": [
+    "c",
+    "linux",
+    "rust",
+    "flutter"
+   ],
+   "topics": [
+    "vr",
+    "linux",
+    "video",
+    "subtitles",
+    "mobile"
+   ],
+   "categories": [
+    "End user applications",
+    "Media"
+   ],
+   "source": "https://github.com/CCExtractor",
+   "years": [
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "measured": "2027-01-01T04:54:26.252Z",
+   "prs": {
+    "scope": "org:CCExtractor",
+    "total": 316,
+    "sampled": 274,
+    "outside": 195,
+    "people": 54,
+    "peopleMerged": 28,
+    "merged": 106,
+    "closed": 15,
+    "open": 74,
+    "silent": 6,
+    "medianDaysToMerge": 13.7
+   }
+  },
+  {
+   "slug": "ceph",
+   "name": "Ceph",
+   "tagline": "The Future of Storage",
+   "website": "https://ceph.io/en/",
+   "ideas": "https://ceph.io/en/developers/google-summer-of-code/",
+   "guide": "https://docs.ceph.com/en/latest/dev/developer_guide/",
+   "aiPolicy": null,
+   "tech": [
+    "python",
+    "javascript",
+    "c++"
+   ],
+   "topics": [
+    "distributed systems",
+    "Software-Defined-Storage"
+   ],
+   "categories": [
+    "Data",
+    "Infrastructure and cloud"
+   ],
+   "source": "https://github.com/ceph",
+   "years": [
+    2016,
+    2017,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "measured": "2027-01-01T04:54:45.037Z",
+   "prs": {
+    "scope": "org:ceph",
+    "total": 4758,
+    "sampled": 300,
+    "outside": 241,
+    "people": 87,
+    "peopleMerged": 51,
+    "merged": 113,
+    "closed": 16,
+    "open": 112,
+    "silent": 17,
+    "medianDaysToMerge": 8.1
+   }
+  },
+  {
+   "slug": "cern-hsf",
+   "name": "CERN-HSF",
+   "tagline": "Umbrella for Particle Physics-related projects",
+   "website": "http://hepsoftwarefoundation.org/activities/gsoc.html",
+   "ideas": "https://hepsoftwarefoundation.org/gsoc/2026/summary.html",
+   "guide": "https://hepsoftwarefoundation.org/activities/gsoc.html#for-students",
+   "aiPolicy": null,
+   "tech": [
+    "python",
+    "c/c++",
+    "data analysis",
+    "artificial intelligence",
+    "container orchestration"
+   ],
+   "topics": [
+    "machine learning",
+    "big data",
+    "algorithmics",
+    "particle physics",
+    "Performance Optimisation"
+   ],
+   "categories": [
+    "Science and medicine",
+    "Artificial Intelligence"
+   ],
+   "source": "https://github.com/HSF",
+   "years": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "measured": "2027-01-01T04:55:02.897Z",
+   "prs": {
+    "scope": "org:HSF",
+    "total": 131,
+    "sampled": 131,
+    "outside": 92,
+    "people": 40,
+    "peopleMerged": 35,
+    "merged": 72,
+    "closed": 13,
+    "open": 7,
+    "silent": 3,
+    "medianDaysToMerge": 3.4
+   }
+  },
+  {
+   "slug": "cgal-project",
+   "name": "CGAL Project",
+   "tagline": "C++ library of computational geometry",
+   "website": "https://www.cgal.org",
+   "ideas": "https://github.com/CGAL/cgal/wiki/Project-Ideas",
+   "guide": "https://github.com/CGAL/cgal/wiki/Project-Ideas#information-candidates-should-supply",
+   "aiPolicy": null,
+   "tech": [
+    "c++",
+    "qt"
+   ],
+   "topics": [
+    "geometry",
+    "mesh processing",
+    "computation geometry",
+    "geometry processing"
+   ],
+   "categories": [
+    "Science and medicine"
+   ],
+   "source": "https://github.com/CGAL/cgal",
+   "years": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "measured": "2027-01-01T04:55:21.773Z",
+   "prs": {
+    "scope": "repo:CGAL/cgal",
+    "total": 299,
+    "sampled": 278,
+    "outside": 129,
+    "people": 49,
+    "peopleMerged": 23,
+    "merged": 49,
+    "closed": 25,
+    "open": 55,
+    "silent": 27,
+    "medianDaysToMerge": 7.3
+   }
+  },
+  {
+   "slug": "checkstyle",
+   "name": "checkstyle",
+   "tagline": "Helps to adheres of Java coding standard",
+   "website": "https://checkstyle.org",
+   "ideas": "https://github.com/checkstyle/checkstyle/wiki/Checkstyle-GSoC-2026-Project-Ideas",
+   "guide": "https://github.com/checkstyle/checkstyle/blob/master/.github/GSOC.md",
+   "aiPolicy": null,
+   "tech": [
+    "java",
+    "antlr",
+    "artificial-intelligence"
+   ],
+   "topics": [
+    "static code analysis‎",
+    "code review tool",
+    "coding standards",
+    "coding conventions",
+    "artificial-intelligence"
+   ],
+   "categories": [
+    "Programming languages",
+    "Development tools"
+   ],
+   "source": "https://github.com/checkstyle",
+   "years": [
+    2017,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "measured": "2027-01-01T04:55:40.202Z",
+   "prs": {
+    "scope": "org:checkstyle",
+    "total": 1698,
+    "sampled": 300,
+    "outside": 253,
+    "people": 66,
+    "peopleMerged": 41,
+    "merged": 155,
+    "closed": 51,
+    "open": 47,
+    "silent": 2,
+    "medianDaysToMerge": 1.5
+   }
+  },
+  {
+   "slug": "circuitverseorg",
+   "name": "CircuitVerse.org",
+   "tagline": "Build and learn logic circuits in the cloud!",
+   "website": "http://circuitverse.org/",
+   "ideas": "https://github.com/CircuitVerse/CircuitVerse/wiki/GSoC'26-Project-List",
+   "guide": "https://docs.google.com/document/d/1oeYPAuqWxeC79d-R5I9uFJywQJv4ooO4obF4pwifyTY/edit",
+   "aiPolicy": null,
+   "tech": [
+    "javascript",
+    "ruby",
+    "rails",
+    "canvas",
+    "vue"
+   ],
+   "topics": [
+    "education",
+    "web",
+    "simulation",
+    "pedagogy",
+    "digital logic design"
+   ],
+   "categories": [
+    "Science and medicine",
+    "End user applications"
+   ],
+   "source": "https://github.com/circuitverse",
+   "years": [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "measured": "2027-01-01T04:55:59.049Z",
+   "prs": {
+    "scope": "org:circuitverse",
+    "total": 516,
+    "sampled": 300,
+    "outside": 201,
+    "people": 80,
+    "peopleMerged": 9,
+    "merged": 18,
+    "closed": 24,
+    "open": 159,
+    "silent": 0,
+    "medianDaysToMerge": 3.4
+   }
+  },
+  {
+   "slug": "cncf",
+   "name": "CNCF",
+   "tagline": "Building sustainable ecosystems for cloud native",
+   "website": "https://cncf.io",
+   "ideas": "https://github.com/cncf/mentoring/blob/main/programs/summerofcode/2026.md",
+   "guide": "https://github.com/cncf/mentoring",
+   "aiPolicy": null,
+   "tech": [
+    "prometheus",
+    "kubernetes",
+    "OpenTelemetry",
+    "envoy"
+   ],
+   "topics": [
+    "cloud",
+    "cloud native",
+    "observability"
+   ],
+   "categories": [
+    "Data",
+    "Infrastructure and cloud"
+   ],
+   "source": "https://github.com/cncf/",
+   "years": [
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "measured": "2027-01-01T04:56:18.110Z",
+   "prs": {
+    "scope": "org:cncf",
+    "total": 3085,
+    "sampled": 300,
+    "outside": 112,
+    "people": 69,
+    "peopleMerged": 46,
+    "merged": 78,
+    "closed": 7,
+    "open": 27,
+    "silent": 5,
+    "medianDaysToMerge": 0.2
+   }
+  },
+  {
+   "slug": "criu",
+   "name": "CRIU",
+   "tagline": "Chekpoint/Restore for Linux tasks and containers",
+   "website": "https://criu.org",
+   "ideas": "https://criu.org/Google_Summer_of_Code_Ideas",
+   "guide": "https://github.com/checkpoint-restore/criu/blob/criu-dev/CONTRIBUTING.md",
+   "aiPolicy": null,
+   "tech": [
+    "c",
+    "python",
+    "linux",
+    "go"
+   ],
+   "topics": [
+    "cloud",
+    "containers",
+    "Checkpoint/Restore"
+   ],
+   "categories": [
+    "Operating systems",
+    "Infrastructure and cloud"
+   ],
+   "source": "https://github.com/checkpoint-restore/criu",
+   "years": [
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "measured": "2027-01-01T04:56:36.029Z",
+   "prs": {
+    "scope": "repo:checkpoint-restore/criu",
+    "total": 324,
+    "sampled": 266,
+    "outside": 232,
+    "people": 62,
+    "peopleMerged": 35,
+    "merged": 113,
+    "closed": 52,
+    "open": 67,
+    "silent": 7,
+    "medianDaysToMerge": 5.1
+   }
+  },
+  {
+   "slug": "cuneiform-digital-library-initiative-cdli",
+   "name": "Cuneiform Digital Library Initiative (CDLI)",
+   "tagline": "Curating humanity’s earliest written history",
+   "website": "https://cdli.earth",
+   "ideas": "https://gitlab.com/cdli/framework/-/wikis/Google-Summer-of-Code-GSoC-2026-Cuneiform-Digital-Library-Initiative-(CDLI)-ideas-list",
+   "guide": "https://gitlab.com/cdli/framework/-/wikis/Writing-a-GSoC-proposal-for-CDLI",
+   "aiPolicy": null,
+   "tech": [
+    "mysql",
+    "javascript",
+    "docker",
+    "php",
+    "SCSS"
+   ],
+   "topics": [
+    "data",
+    "linguistics",
+    "History",
+    "culture",
+    "assyriology"
+   ],
+   "categories": [
+    "Science and medicine",
+    "Web"
+   ],
+   "source": "https://gitlab.com/cdli/framework",
+   "years": [
+    2019,
+    2020,
+    2021,
+    2022,
+    2026
+   ],
+   "measured": null,
+   "prs": null
+  },
+  {
+   "slug": "d-language-foundation",
+   "name": "D Language Foundation",
+   "tagline": "Write fast, read fast, and run fast.",
+   "website": "https://dlang.org/",
+   "ideas": "https://dlang.github.io/GSoC/gsoc-2026/project-ideas.html",
+   "guide": "https://dlang.github.io/GSoC/#become-a-dlang-gsocc-contributor",
+   "aiPolicy": null,
+   "tech": [
+    "linux",
+    "make",
+    "d",
+    "windows",
+    "C\\C++"
+   ],
+   "topics": [
+    "operating systems",
+    "programming languages",
+    "algorithms",
+    "data structures",
+    "optimizations"
+   ],
+   "categories": [
+    "Programming languages",
+    "Development tools"
+   ],
+   "source": "https://github.com/dlang",
+   "years": [
+    2025,
+    2026
+   ],
+   "measured": "2027-01-01T04:56:55.162Z",
+   "prs": {
+    "scope": "org:dlang",
+    "total": 649,
+    "sampled": 300,
+    "outside": 201,
+    "people": 37,
+    "peopleMerged": 32,
+    "merged": 156,
+    "closed": 17,
+    "open": 28,
+    "silent": 5,
+    "medianDaysToMerge": 0.5
+   }
+  },
+  {
+   "slug": "dart",
+   "name": "Dart",
+   "tagline": "Dart is a client language for apps on any platform",
+   "website": "https://dart.dev",
+   "ideas": "https://github.com/dart-lang/sdk/blob/main/docs/gsoc/Dart-GSoC-2026-Project-Ideas.md",
+   "guide": "https://github.com/dart-lang/sdk/blob/main/docs/gsoc/Dart-GSoC-2025-Project-Ideas.md",
+   "aiPolicy": null,
+   "tech": [
+    "flutter",
+    "dart"
+   ],
+   "topics": [
+    "programming languages",
+    "mobile apps"
+   ],
+   "categories": [
+    "Programming languages"
+   ],
+   "source": "https://github.com/dart-lang/",
+   "years": [
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "measured": "2027-01-01T04:57:13.621Z",
+   "prs": {
+    "scope": "org:dart-lang",
+    "total": 2379,
+    "sampled": 300,
+    "outside": 127,
+    "people": 50,
+    "peopleMerged": 22,
+    "merged": 77,
+    "closed": 17,
+    "open": 33,
+    "silent": 15,
+    "medianDaysToMerge": 1
+   }
+  },
+  {
+   "slug": "data-for-the-common-good",
+   "name": "Data for the Common Good",
+   "tagline": "Connect. Share. Discover.",
+   "website": "https://commons.cri.uchicago.edu",
+   "ideas": "https://chicagopcdc.github.io/GSoC/ideas",
+   "guide": "https://chicagopcdc.github.io/GSoC/proposal",
+   "aiPolicy": null,
+   "tech": [
+    "python",
+    "javascript",
+    "kubernetes",
+    "reactjs",
+    "terraform"
+   ],
+   "topics": [
+    "web",
+    "health",
+    "data",
+    "infrastructure",
+    "software"
+   ],
+   "categories": [
+    "Web",
+    "Infrastructure and cloud"
+   ],
+   "source": "https://github.com/chicagopcdc",
+   "years": [
+    2024,
+    2025,
+    2026
+   ],
+   "measured": "2027-01-01T04:57:32.226Z",
+   "prs": {
+    "scope": "org:chicagopcdc",
+    "total": 238,
+    "sampled": 219,
+    "outside": 150,
+    "people": 19,
+    "peopleMerged": 8,
+    "merged": 113,
+    "closed": 9,
+    "open": 28,
+    "silent": 21,
+    "medianDaysToMerge": 0
+   }
+  },
+  {
+   "slug": "dbpedia",
+   "name": "DBpedia",
+   "tagline": "Global and Unified Access to Knowledge Graphs.",
+   "website": "https://www.dbpedia.org/",
+   "ideas": "https://forum.dbpedia.org/tag/gsoc2026-ideas",
+   "guide": "https://docs.google.com/document/d/e/2PACX-1vQA3I-8JnxH78UOyVhVy1cpDCxwWvqs8BCN9YsR8UqOBiA-OigrSFd9SvTd2AuWdko1TSPtjip6NM65/pub",
+   "aiPolicy": null,
+   "tech": [
+    "python",
+    "javascript",
+    "java",
+    "scala",
+    "rdf"
+   ],
+   "topics": [
+    "machine learning",
+    "semantic web",
+    "linked data",
+    "knowledge graph",
+    "largelanguagemodel"
+   ],
+   "categories": [
+    "Data",
+    "Web"
+   ],
+   "source": "https://github.com/dbpedia/",
+   "years": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "measured": "2027-01-01T04:57:50.145Z",
+   "prs": {
+    "scope": "org:dbpedia",
+    "total": 235,
+    "sampled": 168,
+    "outside": 154,
+    "people": 53,
+    "peopleMerged": 8,
+    "merged": 19,
+    "closed": 7,
+    "open": 128,
+    "silent": 0,
+    "medianDaysToMerge": 10.1
+   }
+  },
+  {
+   "slug": "debian",
+   "name": "Debian",
+   "tagline": "The Universal Operating System",
+   "website": "https://debian.org",
+   "ideas": "https://wiki.debian.org/SummerOfCode2026/Projects",
+   "guide": "https://wiki.debian.org/SummerOfCode2026",
+   "aiPolicy": null,
+   "tech": [
+    "python",
+    "java",
+    "perl",
+    "c++",
+    "rust"
+   ],
+   "topics": [
+    "ai",
+    "CI/CD",
+    "autopkgtest",
+    "raspberrypi_builds",
+    "mobian"
+   ],
+   "categories": [
+    "Operating systems",
+    "End user applications"
+   ],
+   "source": "https://salsa.debian.org",
+   "years": [
+    2019,
+    2020,
+    2021,
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   "measured": null,
+   "prs": null
+  },
+  {
+   "slug": "deepchem",
+   "name": "DeepChem",
+   "tagline": "Democratize AI for drug discovery.",
+   "website": "https://www.deepchem.io",
+   "ideas": "https://github.com/deepchem/deepchem/discussions/4703",
+   "guide": "https://forum.deepchem.io/t/gsoc-proposal-guidelines-2024/1102",
+   "aiPolicy": null,
+   "tech": [
+    "python",
+    "numpy",
+    "pytorch",
+    "HuggingFace"
+   ],
+   "topics": [
+    "artificial intelligence",
+    "chemistry",
+    "biology",
+    "materials science",
+    "Drug Discovery"
+   ],
+   "categories": [
+    "Science and medicine",
+    "Artificial Intelligence"
+   ],
+   "source": "https://github.com/deepchem/deepchem",
+   "years": [
+    2024,
+    2025,
+    2026
+   ],
+   "measured": "2027-01-01T04:58:08.783Z",
+   "prs": {
+    "scope": "repo:deepchem/deepchem",
+    "total": 132,
+    "sampled": 132,
+    "outside": 132,
+    "people": 86,
+    "peopleMerged": 0,
+    "merged": 0,
+    "closed": 26,
+    "open": 106,
+    "silent": 74,
+    "medianDaysToMerge": null
+   }
+  },
+  {
+   "slug": "django-software-foundation-8o",
+   "name": "Django Software Foundation",
+   "tagline": "Web framework for perfectionists with deadlines",
+   "website": "https://www.djangoproject.com",
+   "ideas": "https://code.djangoproject.com/wiki/SummerOfCode2026",
+   "guide": "https://code.djangoproject.com/wiki/SummerOfCode2026",
+   "aiPolicy": null,
+   "tech": [
+    "python",
+    "django"
+   ],
+   "topics": [
+    "web",
+    "python"
+   ],
+   "categories": [
+    "Web"
+   ],
+   "source": "https://github.com/django/django",
+   "years": [
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "measured": "2027-01-01T04:58:28.036Z",
+   "prs": {
+    "scope": "repo:django/django",
+    "total": 508,
+    "sampled": 300,
+    "outside": 260,
+    "people": 162,
+    "peopleMerged": 37,
+    "merged": 60,
+    "closed": 122,
+    "open": 78,
+    "silent": 34,
+    "medianDaysToMerge": 3.3
+   }
+  },
+  {
+   "slug": "dora-rs-tb",
+   "name": "dora-rs",
+   "tagline": "Simplify robotic apps with AI",
+   "website": "https://dora-rs.ai",
+   "ideas": "https://github.com/dora-rs/dora/wiki/GSoC_2026",
+   "guide": "https://github.com/dora-rs/dora/blob/main/CONTRIBUTING.md",
+   "aiPolicy": null,
+   "tech": [
+    "python",
+    "ros",
+    "c++",
+    "rust"
+   ],
+   "topics": [
+    "middleware",
+    "Embodied AI",
+    "Python Robotics",
+    "Autonomous Drive",
+    "Robot Dataflow"
+   ],
+   "categories": [
+    "End user applications",
+    "Programming languages"
+   ],
+   "source": "https://github.com/dora-rs",
+   "years": [
+    2025,
+    2026
+   ],
+   "measured": "2027-01-01T04:58:46.878Z",
+   "prs": {
+    "scope": "org:dora-rs",
+    "total": 849,
+    "sampled": 300,
+    "outside": 125,
+    "people": 39,
+    "peopleMerged": 26,
+    "merged": 76,
+    "closed": 15,
+    "open": 34,
+    "silent": 4,
+    "medianDaysToMerge": 2.5
+   }
+  },
+  {
+   "slug": "drupal-association",
+   "name": "Drupal Association",
+   "tagline": "Build Bold Digital Experiences on Best Open Source",
+   "website": "https://drupal.org",
+   "ideas": "https://www.drupal.org/project/issues/gsoc?text=2026&status=All&priorities=All&categories=All&version=All&component=All",
+   "guide": "https://www.drupal.org/community/contributor-guide/reference-information/google-summer-of-code/for-gsoc-students-where-to",
+   "aiPolicy": null,
+   "tech": [
+    "mysql",
+    "javascript",
+    "html",
+    "php",
+    "symfony"
+   ],
+   "topics": [
+    "web",
+    "cloud",
+    "DXP",
+    "Massive community",
+    "Inclusive"
+   ],
+   "categories": [
+    "Web",
+    "Social and communication"
+   ],
+   "source": "https://git.drupalcode.org/project/drupal.git",
+   "years": [
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "measured": null,
+   "prs": null
+  },
+  {
+   "slug": "eclipse-foundation",
+   "name": "Eclipse Foundation",
+   "tagline": "The Global Open Source Foundation",
+   "website": "https://www.eclipse.org/",
+   "ideas": "https://gitlab.eclipse.org/eclipsefdn/emo-team/gsoc-at-the-ef/-/issues/?sort=created_date&state=opened&label_name%5B%5D=GSoC%202026&first_page_size=100",
+   "guide": "https://gitlab.eclipse.org/eclipsefdn/emo-team/gsoc-at-the-ef/-/blob/main/README.md",
+   "aiPolicy": null,
+   "tech": [
+    "java",
+    "rtos",
+    "eclipsejavaide",
+    "jakartaee",
+    "softwaredefinedvehicles"
+   ],
+   "topics": [
+    "robotics",
+    "automotive",
+    "tools",
+    "cloud native java",
+    "iot & edge"
+   ],
+   "categories": [
+    "Programming languages",
+    "Infrastructure and cloud"
+   ],
+   "source": "https://github.com/eclipse",
+   "years": [
+    2016,
+    2020,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "measured": "2027-01-01T04:58:51.648Z",
+   "prs": {
+    "scope": "org:eclipse",
+    "total": 4,
+    "sampled": 4,
+    "outside": 2,
+    "people": 1,
+    "peopleMerged": 0,
+    "merged": 0,
+    "closed": 0,
+    "open": 2,
+    "silent": 2,
+    "medianDaysToMerge": null
+   }
+  },
+  {
+   "slug": "erofs-filesystem",
+   "name": "EROFS filesystem",
+   "tagline": "Modern image-based kernel filesystem for everyone",
+   "website": "https://erofs.docs.kernel.org",
+   "ideas": "https://erofs.docs.kernel.org/en/latest/gsoc.html",
+   "guide": null,
+   "aiPolicy": null,
+   "tech": [
+    "c",
+    "android",
+    "linux kernel",
+    "Containerd",
+    "gVisor"
+   ],
+   "topics": [
+    "operating system",
+    "containers",
+    "android",
+    "filesystems",
+    "agent sandbox"
+   ],
+   "categories": [
+    "Operating systems",
+    "Infrastructure and cloud"
+   ],
+   "source": "https://git.kernel.org/pub/scm/linux/kernel/git/xiang/erofs-utils.git",
+   "years": [
+    2026
+   ],
+   "measured": null,
+   "prs": null
+  },
+  {
+   "slug": "ffmpeg",
+   "name": "FFmpeg",
+   "tagline": "Record, convert and stream audio & video",
+   "website": "https://ffmpeg.org/",
+   "ideas": "https://trac.ffmpeg.org/wiki/SponsoringPrograms/GSoC/2026",
+   "guide": "https://trac.ffmpeg.org/wiki/SponsoringPrograms/GSoC/2025",
+   "aiPolicy": null,
+   "tech": [
+    "c",
+    "git",
+    "asm"
+   ],
+   "topics": [
+    "audio",
+    "video",
+    "subtitles",
+    "multimedia"
+   ],
+   "categories": [
+    "Media"
+   ],
+   "source": "https://git.ffmpeg.org/ffmpeg.git",
+   "years": [
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "measured": null,
+   "prs": null
+  },
+  {
+   "slug": "flare",
+   "name": "FLARE",
+   "tagline": "Industry leading malware analysis",
+   "website": "https://cloud.google.com/security/flare",
+   "ideas": "https://github.com/mandiant/flare-gsoc/blob/2026/doc/project-ideas.md",
+   "guide": "https://github.com/mandiant/flare-gsoc/blob/2026/doc/contributor-guidance.md",
+   "aiPolicy": null,
+   "tech": [
+    "python",
+    "Sandbox",
+    "ida-pro"
+   ],
+   "topics": [
+    "emulation",
+    "disassembly",
+    "decompilation",
+    "malware-analysis",
+    "reverse-engineering"
+   ],
+   "categories": [
+    "Security",
+    "Artificial Intelligence"
+   ],
+   "source": "https://github.com/search?q=topic%3Agsoc-2026+org%3Amandiant&type=Repositories",
+   "years": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "measured": "2027-01-01T05:34:35.115Z",
+   "prs": {
+    "scope": "org:mandiant",
+    "total": 613,
+    "sampled": 300,
+    "outside": 62,
+    "people": 32,
+    "peopleMerged": 9,
+    "merged": 10,
+    "closed": 10,
+    "open": 42,
+    "silent": 16,
+    "medianDaysToMerge": 0.7
+   }
+  },
+  {
+   "slug": "fortran-lang",
+   "name": "Fortran-lang",
+   "tagline": "High-performance parallel programming language",
+   "website": "https://fortran-lang.org",
+   "ideas": "https://github.com/fortran-lang/webpage/wiki/GSoC-2026-Project-ideas",
+   "guide": "https://github.com/fortran-lang/webpage/wiki/GSoC-2025-Contributor-Instructions",
+   "aiPolicy": null,
+   "tech": [
+    "python",
+    "c++",
+    "fortran"
+   ],
+   "topics": [
+    "compilers",
+    "programming languages",
+    "build systems",
+    "libraries",
+    "Fortran"
+   ],
+   "categories": [
+    "Programming languages"
+   ],
+   "source": "https://github.com/fortran-lang",
+   "years": [
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "measured": "2027-01-01T04:59:12.068Z",
+   "prs": {
+    "scope": "org:fortran-lang",
+    "total": 359,
+    "sampled": 286,
+    "outside": 146,
+    "people": 54,
+    "peopleMerged": 37,
+    "merged": 90,
+    "closed": 11,
+    "open": 45,
+    "silent": 8,
+    "medianDaysToMerge": 2.1
+   }
+  },
+  {
+   "slug": "fossasia-bg",
+   "name": "FOSSASIA",
+   "tagline": "Free and Open Source Software in Asia",
+   "website": "https://fossasia.org",
+   "ideas": "https://docs.google.com/document/d/1Tz1KxYefreKzBr98C4vbCv9UwnchZoyTwO8rBrz_lmg/edit?tab=t.0#heading=h.9sjk3ie7l2o2",
+   "guide": "https://fossasia.org",
+   "aiPolicy": null,
+   "tech": [
+    "c",
+    "python",
+    "javascript",
+    "django",
+    "android"
+   ],
+   "topics": [
+    "web",
+    "hardware",
+    "event solutions",
+    "android",
+    "firmware"
+   ],
+   "categories": [
+    "End user applications",
+    "Artificial Intelligence"
+   ],
+   "source": "https://github.com/fossasia",
+   "years": [
+    2016,
+    2017,
+    2018,
+    2019,
+    2024,
+    2025,
+    2026
+   ],
+   "measured": "2027-01-01T04:59:30.402Z",
+   "prs": {
+    "scope": "org:fossasia",
+    "total": 4625,
+    "sampled": 300,
+    "outside": 87,
+    "people": 50,
+    "peopleMerged": 26,
+    "merged": 38,
+    "closed": 36,
+    "open": 13,
+    "silent": 0,
+    "medianDaysToMerge": 6
+   }
+  },
+  {
+   "slug": "fossology",
+   "name": "FOSSology",
+   "tagline": "Open Source License Compliance by OSS",
+   "website": "https://fossology.org",
+   "ideas": "https://github.com/fossology/fossology/discussions/3267",
+   "guide": null,
+   "aiPolicy": null,
+   "tech": [
+    "python",
+    "postgresql",
+    "c/c++",
+    "go",
+    "php"
+   ],
+   "topics": [
+    "automation",
+    "spdx",
+    "license compliance",
+    "nlp",
+    "compliance automation"
+   ],
+   "categories": [
+    "Web",
+    "Security"
+   ],
+   "source": "https://github.com/fossology/fossology",
+   "years": [
+    2018,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "measured": "2027-01-01T04:59:48.727Z",
+   "prs": {
+    "scope": "repo:fossology/fossology",
+    "total": 212,
+    "sampled": 212,
+    "outside": 178,
+    "people": 75,
+    "peopleMerged": 18,
+    "merged": 42,
+    "closed": 76,
+    "open": 60,
+    "silent": 21,
+    "medianDaysToMerge": 9.9
+   }
+  },
+  {
+   "slug": "free-and-open-source-silicon-foundation",
+   "name": "Free and Open Source Silicon Foundation",
+   "tagline": "Working together for Free and Open Source Silicon",
+   "website": "https://www.fossi-foundation.org",
+   "ideas": "https://fossi-foundation.org/gsoc/gsoc26-ideas",
+   "guide": "https://www.fossi-foundation.org/gsoc",
+   "aiPolicy": null,
+   "tech": [
+    "verilog",
+    "vhdl",
+    "risc-v",
+    "compiler"
+   ],
+   "topics": [
+    "hardware",
+    "debug",
+    "simulation",
+    "electronic design tools"
+   ],
+   "categories": [
+    "Other",
+    "Infrastructure and cloud"
+   ],
+   "source": "https://github.com/fossi-foundation",
+   "years": [
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "measured": "2027-01-01T05:00:07.113Z",
+   "prs": {
+    "scope": "org:fossi-foundation",
+    "total": 136,
+    "sampled": 136,
+    "outside": 98,
+    "people": 28,
+    "peopleMerged": 18,
+    "merged": 65,
+    "closed": 10,
+    "open": 23,
+    "silent": 15,
+    "medianDaysToMerge": 0.5
+   }
+  },
+  {
+   "slug": "freecad",
+   "name": "FreeCAD",
+   "tagline": "Cross-platform 3D parametric modeler",
+   "website": "https://freecad.org",
+   "ideas": "https://wiki.freecad.org/Google_Summer_of_Code_2026",
+   "guide": "https://wiki.freecad.org/GSoC_Checklist",
+   "aiPolicy": null,
+   "tech": [
+    "python",
+    "c++",
+    "qt",
+    "OpenCASCADE",
+    "OpenInventor"
+   ],
+   "topics": [
+    "engineering",
+    "graphics",
+    "cad",
+    "3d",
+    "architecture",
+    "BIM",
+    "CAM"
+   ],
+   "categories": [
+    "End user applications",
+    "Media"
+   ],
+   "source": "https://github.com/freecad/freecad",
+   "years": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "measured": "2027-01-01T05:00:26.268Z",
+   "prs": {
+    "scope": "repo:freecad/freecad",
+    "total": 1388,
+    "sampled": 300,
+    "outside": 165,
+    "people": 62,
+    "peopleMerged": 29,
+    "merged": 66,
+    "closed": 51,
+    "open": 48,
+    "silent": 26,
+    "medianDaysToMerge": 6.7
+   }
+  },
+  {
+   "slug": "gambit-the-package-for-computation-in-game-theory",
+   "name": "Gambit: The package for computation in game theory",
+   "tagline": "The package for computation in game theory",
+   "website": "https://www.gambit-project.org",
+   "ideas": "https://www.gambit-project.org/gsoc_2026/",
+   "guide": "https://www.gambit-project.org/gsoc_2026/",
+   "aiPolicy": null,
+   "tech": [
+    "python",
+    "c++",
+    "wxwidgets",
+    "visualization"
+   ],
+   "topics": [
+    "algorithms",
+    "game theory",
+    "mathematical optimizaton"
+   ],
+   "categories": [
+    "Science and medicine",
+    "Artificial Intelligence"
+   ],
+   "source": "https://github.com/gambitproject/gambit/",
+   "years": [
+    2026
+   ],
+   "measured": "2027-01-01T05:00:50.264Z",
+   "prs": {
+    "scope": "org:gambitproject",
+    "total": 113,
+    "sampled": 113,
+    "outside": 4,
+    "people": 4,
+    "peopleMerged": 0,
+    "merged": 0,
+    "closed": 2,
+    "open": 2,
+    "silent": 1,
+    "medianDaysToMerge": null
+   }
+  },
+  {
+   "slug": "gemini-cli",
+   "name": "Gemini CLI",
+   "tagline": "Gemini CLI brings the power of Gemini directly into your terminal",
+   "website": "https://geminicli.com",
+   "ideas": "https://docs.google.com/document/d/1iaMZliqwUn-ACyZAbgzdXmDiQZ7l5gp8UQIIY2BnPO8/edit?usp=sharing",
+   "guide": "https://github.com/google-gemini/gemini-cli/blob/main/CONTRIBUTING.md",
+   "aiPolicy": null,
+   "tech": [
+    "typescript",
+    "GenAI",
+    "MCP",
+    "Software Agent",
+    "A2A"
+   ],
+   "topics": [
+    "developer tools",
+    "GenAI"
+   ],
+   "categories": [
+    "Development tools",
+    "Artificial Intelligence"
+   ],
+   "source": "https://github.com/google-gemini/gemini-cli/",
+   "years": [
+    2026
+   ],
+   "measured": "2027-01-01T05:01:09.935Z",
+   "prs": {
+    "scope": "repo:google-gemini/gemini-cli",
+    "total": 952,
+    "sampled": 300,
+    "outside": 250,
+    "people": 117,
+    "peopleMerged": 14,
+    "merged": 77,
+    "closed": 153,
+    "open": 20,
+    "silent": 0,
+    "medianDaysToMerge": 0.8
+   }
+  },
+  {
+   "slug": "genome-assembly-and-annotation",
+   "name": "Genome Assembly and Annotation",
+   "tagline": "Unleashing the potential of big data in biology",
+   "website": "https://www.ebi.ac.uk/",
+   "ideas": "https://www.ebi.ac.uk/about/events/events/public-event/2025/2026-google-summer-of-code/",
+   "guide": "https://www.ebi.ac.uk/about/events/events/public-event/2025/2026-google-summer-of-code/#contributor-guide",
+   "aiPolicy": null,
+   "tech": [
+    "python",
+    "mysql",
+    "docker",
+    "pytorch",
+    "nextflow"
+   ],
+   "topics": [
+    "machine learning",
+    "genomics",
+    "big data",
+    "cloud",
+    "hpc"
+   ],
+   "categories": [
+    "Science and medicine",
+    "Data"
+   ],
+   "source": "https://github.com/Ensembl",
+   "years": [
+    2021,
+    2022,
+    2023,
+    2026
+   ],
+   "measured": "2027-01-01T05:01:28.160Z",
+   "prs": {
+    "scope": "org:Ensembl",
+    "total": 573,
+    "sampled": 300,
+    "outside": 207,
+    "people": 40,
+    "peopleMerged": 33,
+    "merged": 110,
+    "closed": 27,
+    "open": 70,
+    "silent": 27,
+    "medianDaysToMerge": 0.7
+   }
+  },
+  {
+   "slug": "geomscale",
+   "name": "GeomScale",
+   "tagline": "Scalable geometric and statistical software",
+   "website": "https://geomscale.github.io",
+   "ideas": "https://github.com/GeomScale/gsoc26/wiki/table-of-proposed-coding-projects",
+   "guide": "https://github.com/GeomScale/gsoc26/wiki",
+   "aiPolicy": null,
+   "tech": [
+    "python",
+    "c++",
+    "r",
+    "jupyter",
+    "github-actions"
+   ],
+   "topics": [
+    "mathematics",
+    "data science",
+    "computational biology",
+    "computational geometry",
+    "statistics"
+   ],
+   "categories": [
+    "Science and medicine",
+    "Artificial Intelligence"
+   ],
+   "source": "https://github.com/GeomScale",
+   "years": [
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "measured": "2027-01-01T05:01:33.730Z",
+   "prs": {
+    "scope": "org:GeomScale",
+    "total": 46,
+    "sampled": 46,
+    "outside": 29,
+    "people": 15,
+    "peopleMerged": 1,
+    "merged": 2,
+    "closed": 12,
+    "open": 15,
+    "silent": 14,
+    "medianDaysToMerge": 30.8
+   }
+  },
+  {
+   "slug": "german-center-for-open-source-ai",
+   "name": "German Center for Open Source AI",
+   "tagline": "Democratically governed AI for society",
+   "website": "https://gcos.ai/",
+   "ideas": "https://github.com/gc-os-ai/mentoring-projects/blob/main/2026/ideas_list.md",
+   "guide": "https://github.com/gc-os-ai/mentoring-projects/blob/main/README.md#contributor-guides",
+   "aiPolicy": null,
+   "tech": [
+    "python",
+    "pytorch",
+    "scikit-learn"
+   ],
+   "topics": [
+    "machine learning",
+    "time-series",
+    "Causal Inference"
+   ],
+   "categories": [
+    "Data",
+    "Artificial Intelligence"
+   ],
+   "source": "https://github.com/gc-os-ai/.github/blob/main/profile/README.md",
+   "years": [
+    2026
+   ],
+   "measured": "2027-01-01T05:01:46.590Z",
+   "prs": {
+    "scope": "org:gc-os-ai",
+    "total": 60,
+    "sampled": 60,
+    "outside": 26,
+    "people": 9,
+    "peopleMerged": 2,
+    "merged": 4,
+    "closed": 13,
+    "open": 9,
+    "silent": 6,
+    "medianDaysToMerge": 13.5
+   }
+  },
+  {
+   "slug": "git",
+   "name": "Git",
+   "tagline": "Fast,Scalable,Distributed revision control system",
+   "website": "https://git-scm.com/",
+   "ideas": "https://git.github.io/SoC-2026-Ideas/",
+   "guide": "https://git.github.io/General-Application-Information/",
+   "aiPolicy": null,
+   "tech": [
+    "shell script",
+    "git",
+    "c language"
+   ],
+   "topics": [
+    "version control",
+    "dvcs"
+   ],
+   "categories": [
+    "Programming languages",
+    "Development tools"
+   ],
+   "source": "https://github.com/git/git",
+   "years": [
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "measured": "2027-01-01T05:02:04.871Z",
+   "prs": {
+    "scope": "repo:git/git",
+    "total": 116,
+    "sampled": 116,
+    "outside": 115,
+    "people": 48,
+    "peopleMerged": 0,
+    "merged": 0,
+    "closed": 65,
+    "open": 50,
+    "silent": 1,
+    "medianDaysToMerge": null
+   }
+  },
+  {
+   "slug": "global-alliance-for-genomics-and-health",
+   "name": "Global Alliance for Genomics and Health",
+   "tagline": "We develop genomics tools to benefit human health",
+   "website": "https://ga4gh.org",
+   "ideas": "https://docs.google.com/document/d/1SeDP5Ny7Gt42g5oY9jdN15Wx6RXtJ9dDcaPeYBvKBcE/edit?tab=t.0#heading=h.qflicizcqlm",
+   "guide": "https://docs.google.com/document/d/1Sje_91qcUMkRK9d_BS_8Y-c2r7cCa8h4Csy6d0-xKlQ/edit?usp=sharing",
+   "aiPolicy": null,
+   "tech": [
+    "python",
+    "postgresql",
+    "java",
+    "react",
+    "rust"
+   ],
+   "topics": [
+    "security",
+    "genomics",
+    "bioinformatics",
+    "genetics",
+    "standards"
+   ],
+   "categories": [
+    "Science and medicine",
+    "Web"
+   ],
+   "source": "https://github.com/ga4gh",
+   "years": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2026
+   ],
+   "measured": "2027-01-01T05:02:23.862Z",
+   "prs": {
+    "scope": "org:ga4gh",
+    "total": 582,
+    "sampled": 300,
+    "outside": 92,
+    "people": 22,
+    "peopleMerged": 10,
+    "merged": 54,
+    "closed": 7,
+    "open": 31,
+    "silent": 24,
+    "medianDaysToMerge": 0.5
+   }
+  },
+  {
+   "slug": "gnome-foundation",
+   "name": "GNOME Foundation",
+   "tagline": "A diverse and sustainable free software desktop.",
+   "website": "https://gnome.org",
+   "ideas": "https://gsoc.gnome.org/2026/",
+   "guide": "https://gsoc.gnome.org",
+   "aiPolicy": null,
+   "tech": [
+    "c",
+    "linux",
+    "rust",
+    "gtk",
+    "Flatpak"
+   ],
+   "topics": [
+    "operating systems",
+    "desktop",
+    "graphics",
+    "open source",
+    "apps"
+   ],
+   "categories": [
+    "Operating systems",
+    "Development tools"
+   ],
+   "source": "https://gitlab.gnome.org/",
+   "years": [
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "measured": null,
+   "prs": null
+  },
+  {
+   "slug": "gnu-compiler-collection-gcc",
+   "name": "GNU Compiler Collection (GCC)",
+   "tagline": "GNU compilers",
+   "website": "https://gcc.gnu.org/",
+   "ideas": "https://gcc.gnu.org/wiki/SummerOfCode",
+   "guide": "https://gcc.gnu.org/wiki/SummerOfCode",
+   "aiPolicy": null,
+   "tech": [
+    "c/c++",
+    "gnu make",
+    "gnu autotools"
+   ],
+   "topics": [
+    "compilers",
+    "developer tools",
+    "toolchain",
+    "openmp",
+    "link time optimization"
+   ],
+   "categories": [
+    "Programming languages",
+    "Development tools"
+   ],
+   "source": "https://gcc.gnu.org/git.html",
+   "years": [
+    2018,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "measured": null,
+   "prs": null
+  },
+  {
+   "slug": "gnu-image-manipulation-program",
+   "name": "GNU Image Manipulation Program",
+   "tagline": "GIMP is a cross-platform image editor",
+   "website": "https://www.gimp.org/",
+   "ideas": "https://developer.gimp.org/core/internship/ideas/",
+   "guide": "https://developer.gimp.org/core/internship/",
+   "aiPolicy": null,
+   "tech": [
+    "c",
+    "GEGL"
+   ],
+   "topics": [
+    "graphics",
+    "design",
+    "photography",
+    "illustration"
+   ],
+   "categories": [
+    "End user applications",
+    "Media"
+   ],
+   "source": "https://gitlab.gnome.org/GNOME/gimp/",
+   "years": [
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "measured": null,
+   "prs": null
+  },
+  {
+   "slug": "gnu-mailman",
+   "name": "GNU Mailman",
+   "tagline": "GNU Mailman manages your mailing lists.",
+   "website": "https://www.list.org",
+   "ideas": "https://wiki.list.org/DEV/Google%20Summer%20of%20Code%202026",
+   "guide": "https://wiki.list.org/DEV/Google%20Summer%20of%20Code%202022",
+   "aiPolicy": null,
+   "tech": [
+    "python",
+    "django",
+    "rest",
+    "sqlalchemy",
+    "zope"
+   ],
+   "topics": [
+    "email",
+    "archives",
+    "list management"
+   ],
+   "categories": [
+    "Social and communication"
+   ],
+   "source": "https://gitlab.com/mailman",
+   "years": [
+    2016,
+    2019,
+    2026
+   ],
+   "measured": null,
+   "prs": null
+  },
+  {
+   "slug": "gnu-octave",
+   "name": "GNU Octave",
+   "tagline": "Free Your Numbers",
+   "website": "https://www.octave.org",
+   "ideas": "https://wiki.octave.org/wiki/index.php?title=Summer_of_Code_-_Getting_Started#Suggested_projects",
+   "guide": "https://wiki.octave.org/Summer_of_Code_-_Getting_Started",
+   "aiPolicy": null,
+   "tech": [
+    "c++",
+    "hg"
+   ],
+   "topics": [
+    "mathematics",
+    "scientific computing",
+    "numerical computation",
+    "numerical methods",
+    "matlab"
+   ],
+   "categories": [
+    "Science and medicine",
+    "Programming languages"
+   ],
+   "source": "https://hg.savannah.gnu.org/hgweb/octave",
+   "years": [
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "measured": null,
+   "prs": null
+  },
+  {
+   "slug": "gnu-project-av",
+   "name": "GNU Project",
+   "tagline": "Development of the GNU Operating System",
+   "website": "https://www.gnu.org",
+   "ideas": "https://www.gnu.org/s/soc-projects/ideas.html",
+   "guide": "https://www.gnu.org/software/soc-projects/guidelines.html",
+   "aiPolicy": null,
+   "tech": [
+    "c",
+    "c++",
+    "gcc",
+    "autotools",
+    "GNU"
+   ],
+   "topics": [
+    "compilers",
+    "operating system",
+    "toolchain",
+    "command line",
+    "OS"
+   ],
+   "categories": [
+    "Operating systems",
+    "Development tools"
+   ],
+   "source": "https://savannah.gnu.org",
+   "years": [
+    2016,
+    2018,
+    2023,
+    2024,
+    2026
+   ],
+   "measured": null,
+   "prs": null
+  },
+  {
+   "slug": "gnu-radio",
+   "name": "GNU Radio",
+   "tagline": "The free & open software radio ecosystem",
+   "website": "https://www.gnuradio.org",
+   "ideas": "https://wiki.gnuradio.org/index.php/GSoCIdeas",
+   "guide": "https://www.gnuradio.org/gsoc/",
+   "aiPolicy": null,
+   "tech": [
+    "python",
+    "c++",
+    "qt",
+    "simd"
+   ],
+   "topics": [
+    "real-time",
+    "dsp",
+    "communications engineering",
+    "cybersecurity",
+    "Software-Defined Radio"
+   ],
+   "categories": [
+    "Science and medicine"
+   ],
+   "source": "https://github.com/gnuradio/gnuradio",
+   "years": [
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "measured": "2027-01-01T05:02:41.880Z",
+   "prs": {
+    "scope": "repo:gnuradio/gnuradio",
+    "total": 113,
+    "sampled": 113,
+    "outside": 89,
+    "people": 42,
+    "peopleMerged": 13,
+    "merged": 17,
+    "closed": 31,
+    "open": 41,
+    "silent": 18,
+    "medianDaysToMerge": 11.2
+   }
+  },
+  {
+   "slug": "gprmax",
+   "name": "gprMax",
+   "tagline": "Simulating electromagnetic wave propagation",
+   "website": "https://www.gprmax.com",
+   "ideas": "https://github.com/gprMax/GSoC/blob/main/project-ideas-2026.md",
+   "guide": "https://github.com/gprMax/GSoC/blob/main/project-template.md",
+   "aiPolicy": null,
+   "tech": [
+    "python",
+    "cuda",
+    "openmp",
+    "mpi",
+    "opencl"
+   ],
+   "topics": [
+    "science",
+    "engineering",
+    "geophysics",
+    "electromagnetics",
+    "ground penetrating radar"
+   ],
+   "categories": [
+    "Science and medicine",
+    "Artificial Intelligence"
+   ],
+   "source": "https://github.com/gprMax/gprMax",
+   "years": [
+    2019,
+    2021,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "measured": "2027-01-01T05:03:00.908Z",
+   "prs": {
+    "scope": "repo:gprMax/gprMax",
+    "total": 214,
+    "sampled": 214,
+    "outside": 181,
+    "people": 30,
+    "peopleMerged": 21,
+    "merged": 123,
+    "closed": 20,
+    "open": 38,
+    "silent": 12,
+    "medianDaysToMerge": 1.3
+   }
+  },
+  {
+   "slug": "grame",
+   "name": "GRAME",
+   "tagline": "Domain specific language for audio",
+   "website": "https://faust.grame.fr",
+   "ideas": "https://github.com/grame-cncm/faustideas/blob/master/GSOC.md",
+   "guide": "https://github.com/grame-cncm/faustideas",
+   "aiPolicy": null,
+   "tech": [
+    "c",
+    "javascript",
+    "c++",
+    "rust",
+    "typescript"
+   ],
+   "topics": [
+    "audio",
+    "compiler",
+    "digital signal processing",
+    "function programming language"
+   ],
+   "categories": [
+    "Programming languages",
+    "Media"
+   ],
+   "source": "https://github.com/grame-cncm/faust",
+   "years": [
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "measured": "2027-01-01T05:03:19.005Z",
+   "prs": {
+    "scope": "repo:grame-cncm/faust",
+    "total": 120,
+    "sampled": 120,
+    "outside": 112,
+    "people": 24,
+    "peopleMerged": 12,
+    "merged": 39,
+    "closed": 60,
+    "open": 13,
+    "silent": 9,
+    "medianDaysToMerge": 0.1
+   }
+  },
+  {
+   "slug": "graphite",
+   "name": "Graphite",
+   "tagline": "Multimedia art/design editor and graphics engine",
+   "website": "https://graphite.art",
+   "ideas": "https://graphite.art/volunteer/guide/student-projects/",
+   "guide": "https://graphite.art/volunteer/guide/student-projects/",
+   "aiPolicy": null,
+   "tech": [
+    "rust",
+    "vulkan",
+    "webgpu"
+   ],
+   "topics": [
+    "compilers",
+    "programming languages",
+    "graphics",
+    "computational geometry",
+    "fonts"
+   ],
+   "categories": [
+    "End user applications",
+    "Media"
+   ],
+   "source": "https://github.com/GraphiteEditor/Graphite",
+   "years": [
+    2024,
+    2025,
+    2026
+   ],
+   "measured": "2027-01-01T05:03:38.917Z",
+   "prs": {
+    "scope": "repo:GraphiteEditor/Graphite",
+    "total": 530,
+    "sampled": 300,
+    "outside": 28,
+    "people": 18,
+    "peopleMerged": 7,
+    "merged": 7,
+    "closed": 12,
+    "open": 9,
+    "silent": 4,
+    "medianDaysToMerge": 6.7
+   }
+  },
+  {
+   "slug": "haiku",
+   "name": "Haiku",
+   "tagline": "Operating system that targets personal computing.",
+   "website": "https://www.haiku-os.org",
+   "ideas": "https://www.haiku-os.org/community/gsoc/2026/ideas",
+   "guide": "https://www.haiku-os.org/community/gsoc/2026/contributors",
+   "aiPolicy": null,
+   "tech": [
+    "c++",
+    "posix",
+    "unix"
+   ],
+   "topics": [
+    "desktop",
+    "kernel",
+    "network",
+    "media",
+    "gui"
+   ],
+   "categories": [
+    "Operating systems",
+    "End user applications"
+   ],
+   "source": "https://www.haiku-os.org/guides/building/get-source-git",
+   "years": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2026
+   ],
+   "measured": null,
+   "prs": null
+  },
+  {
+   "slug": "haskellorg",
+   "name": "Haskell.org",
+   "tagline": "Purely functional programming language",
+   "website": "https://haskell.org/",
+   "ideas": "https://summer.haskell.org/ideas.html",
+   "guide": "https://summer.haskell.org/tips.html",
+   "aiPolicy": null,
+   "tech": [
+    "haskell",
+    "ghc"
+   ],
+   "topics": [
+    "compilers",
+    "programming languages",
+    "functional programming",
+    "programming tools"
+   ],
+   "categories": [
+    "Programming languages",
+    "Development tools"
+   ],
+   "source": "https://github.com/haskell/",
+   "years": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   "measured": "2027-01-01T05:03:57.455Z",
+   "prs": {
+    "scope": "org:haskell",
+    "total": 674,
+    "sampled": 300,
+    "outside": 111,
+    "people": 62,
+    "peopleMerged": 41,
+    "merged": 66,
+    "closed": 8,
+    "open": 37,
+    "silent": 18,
+    "medianDaysToMerge": 2
+   }
+  },
+  {
+   "slug": "humanai",
+   "name": "HumanAI",
+   "tagline": "AI for the Arts and the Humanities",
+   "website": "http://humanai.foundation",
+   "ideas": "https://humanai.foundation/activities/gsoc2026.html",
+   "guide": null,
+   "aiPolicy": null,
+   "tech": [
+    "python",
+    "machine learning",
+    "c++",
+    "data analysis",
+    "artificial intelligence"
+   ],
+   "topics": [
+    "machine learning",
+    "artificial intelligence",
+    "ai",
+    "Arts",
+    "Humanities"
+   ],
+   "categories": [
+    "Media",
+    "Artificial Intelligence"
+   ],
+   "source": "https://github.com/humanai-foundation",
+   "years": [
+    2024,
+    2025,
+    2026
+   ],
+   "measured": "2027-01-01T05:04:02.366Z",
+   "prs": {
+    "scope": "org:humanai-foundation",
+    "total": 15,
+    "sampled": 15,
+    "outside": 15,
+    "people": 13,
+    "peopleMerged": 1,
+    "merged": 1,
+    "closed": 2,
+    "open": 12,
+    "silent": 12,
+    "medianDaysToMerge": 2.9
+   }
+  },
+  {
+   "slug": "incf",
+   "name": "INCF",
+   "tagline": "An open & FAIR neuroscience standards organization",
+   "website": "https://www.incf.org",
+   "ideas": "https://docs.google.com/document/d/1XkelmTUV8zMtg99GsZhbYvPoyUG5uzEIWji7IXj0M4k/edit?tab=t.0",
+   "guide": "https://docs.google.com/document/d/16H8MlUl_0EbhL1IC4ddRZKYeMAd9JtAHCuxY5piZOGc/",
+   "aiPolicy": null,
+   "tech": [
+    "python",
+    "javascript",
+    "java",
+    "c++",
+    "gpu"
+   ],
+   "topics": [
+    "machine learning",
+    "data visualization",
+    "neuroscience",
+    "brain modelling",
+    "neuroimage processing"
+   ],
+   "categories": [
+    "Science and medicine",
+    "Artificial Intelligence"
+   ],
+   "source": "https://github.com/INCF",
+   "years": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "measured": "2027-01-01T05:04:08.813Z",
+   "prs": {
+    "scope": "org:INCF",
+    "total": 20,
+    "sampled": 20,
+    "outside": 20,
+    "people": 12,
+    "peopleMerged": 0,
+    "merged": 0,
+    "closed": 3,
+    "open": 17,
+    "silent": 8,
+    "medianDaysToMerge": null
+   }
+  },
+  {
+   "slug": "international-catrobat-association",
+   "name": "International Catrobat Association",
+   "tagline": "Free visual coding apps for computational thinking",
+   "website": "https://www.catrobat.org",
+   "ideas": "https://developer.catrobat.org/pages/development/google-summer-of-code/2026/",
+   "guide": "https://docs.google.com/document/d/1vOGY2C80raXLV6RVRHXoqiAhcnBJFeZdU8wqMm-Rgo0/edit?usp=sharing",
+   "aiPolicy": null,
+   "tech": [
+    "python",
+    "javascript",
+    "swift",
+    "kotlin",
+    "flutter"
+   ],
+   "topics": [
+    "education",
+    "visual programming",
+    "mobile programming",
+    "game engines",
+    "creativity tools"
+   ],
+   "categories": [
+    "Programming languages",
+    "Artificial Intelligence"
+   ],
+   "source": "https://github.com/Catrobat/",
+   "years": [
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "measured": "2027-01-01T05:04:28.096Z",
+   "prs": {
+    "scope": "org:Catrobat",
+    "total": 971,
+    "sampled": 300,
+    "outside": 75,
+    "people": 17,
+    "peopleMerged": 10,
+    "merged": 64,
+    "closed": 3,
+    "open": 8,
+    "silent": 2,
+    "medianDaysToMerge": 0.5
+   }
+  },
+  {
+   "slug": "internet-archive",
+   "name": "Internet Archive",
+   "tagline": "Universal Access to All Knowledge",
+   "website": "http://archive.org",
+   "ideas": "https://docs.google.com/document/d/1EjzrHVapOZuzdI_Qqd_ravaTgiDWnxlMRbjjbzfd_-I/edit?tab=t.0",
+   "guide": null,
+   "aiPolicy": null,
+   "tech": [
+    "python",
+    "javascript",
+    "go",
+    "elasticsearch",
+    "hadoop"
+   ],
+   "topics": [
+    "library",
+    "media",
+    "archiving"
+   ],
+   "categories": [
+    "Science and medicine",
+    "Media"
+   ],
+   "source": "https://github.com/internetarchive",
+   "years": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "measured": "2027-01-01T05:04:46.884Z",
+   "prs": {
+    "scope": "org:internetarchive",
+    "total": 2248,
+    "sampled": 300,
+    "outside": 74,
+    "people": 33,
+    "peopleMerged": 27,
+    "merged": 60,
+    "closed": 5,
+    "open": 9,
+    "silent": 2,
+    "medianDaysToMerge": 3.1
+   }
+  },
+  {
+   "slug": "invesalius",
+   "name": "Invesalius",
+   "tagline": "3D Medical visualization and neuronavigation tool",
+   "website": "https://invesalius.github.io/",
+   "ideas": "https://github.com/invesalius/gsoc/blob/main/gsoc_2026_ideas.md",
+   "guide": "https://github.com/invesalius/gsoc/blob/main/gsoc_application.md",
+   "aiPolicy": null,
+   "tech": [
+    "python",
+    "cython",
+    "numpy",
+    "dicom",
+    "Vtk"
+   ],
+   "topics": [
+    "ehealth",
+    "medical imaging",
+    "3D Reconstruction",
+    "3d printing",
+    "Neuronavigation"
+   ],
+   "categories": [
+    "Science and medicine",
+    "End user applications"
+   ],
+   "source": "https://github.com/invesalius/invesalius3",
+   "years": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "measured": "2027-01-01T05:05:04.456Z",
+   "prs": {
+    "scope": "repo:invesalius/invesalius3",
+    "total": 108,
+    "sampled": 108,
+    "outside": 92,
+    "people": 30,
+    "peopleMerged": 8,
+    "merged": 41,
+    "closed": 8,
+    "open": 43,
+    "silent": 25,
+    "medianDaysToMerge": 2
+   }
+  },
+  {
+   "slug": "ioos",
+   "name": "IOOS",
+   "tagline": "Our eyes on the ocean, coasts, and Great Lakes",
+   "website": "https://ioos.noaa.gov/",
+   "ideas": "https://github.com/ioos/gsoc/blob/main/2026/ideas-list.md",
+   "guide": "https://github.com/ioos/gsoc/blob/main/contributor-guidance.md",
+   "aiPolicy": null,
+   "tech": [
+    "python",
+    "java",
+    "r",
+    "Zarr",
+    "NetCDF"
+   ],
+   "topics": [
+    "open data",
+    "open science",
+    "data management",
+    "Oceanography",
+    "Marine Biodiversity"
+   ],
+   "categories": [
+    "Science and medicine",
+    "Data"
+   ],
+   "source": "https://github.com/ioos",
+   "years": [
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   "measured": "2027-01-01T05:05:24.186Z",
+   "prs": {
+    "scope": "org:ioos",
+    "total": 688,
+    "sampled": 300,
+    "outside": 89,
+    "people": 32,
+    "peopleMerged": 13,
+    "merged": 40,
+    "closed": 29,
+    "open": 20,
+    "silent": 5,
+    "medianDaysToMerge": 0.1
+   }
+  },
+  {
+   "slug": "jabref-ev",
+   "name": "JabRef e.V.",
+   "tagline": "Stay on top of your Literature",
+   "website": "https://www.jabref.org/",
+   "ideas": "https://jabref.github.io/GSoC/projects/",
+   "guide": "https://github.com/JabRef/jabref/wiki/GSOC-Application",
+   "aiPolicy": null,
+   "tech": [
+    "java",
+    "javafx",
+    "ai",
+    "bibtex"
+   ],
+   "topics": [
+    "science",
+    "library",
+    "literature",
+    "latex",
+    "bibliography"
+   ],
+   "categories": [
+    "Science and medicine",
+    "Artificial Intelligence"
+   ],
+   "source": "https://github.com/JabRef/jabref",
+   "years": [
+    2021,
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   "measured": "2027-01-01T05:05:42.826Z",
+   "prs": {
+    "scope": "repo:JabRef/jabref",
+    "total": 841,
+    "sampled": 300,
+    "outside": 69,
+    "people": 44,
+    "peopleMerged": 30,
+    "merged": 45,
+    "closed": 17,
+    "open": 7,
+    "silent": 0,
+    "medianDaysToMerge": 8.5
+   }
+  },
+  {
+   "slug": "jboss-community",
+   "name": "JBoss Community",
+   "tagline": "Community of projects around JBoss Middleware",
+   "website": "http://www.jboss.org/",
+   "ideas": "https://redhat.atlassian.net/wiki/spaces/GSOC/pages/183304705/Google+Summer+of+Code+2026+Ideas",
+   "guide": "https://spaces.redhat.com/display/GSOC/Google+Summer+of+Code+-+contributor+guide",
+   "aiPolicy": null,
+   "tech": [
+    "java",
+    "react",
+    "golang",
+    "cloud"
+   ],
+   "topics": [
+    "artificial intelligence",
+    "iot",
+    "cloud",
+    "microservices",
+    "kubernetes"
+   ],
+   "categories": [
+    "Web",
+    "Infrastructure and cloud"
+   ],
+   "source": "https://github.com/jbossas",
+   "years": [
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2026
+   ],
+   "measured": "2027-01-01T05:05:47.744Z",
+   "prs": {
+    "scope": "org:jbossas",
+    "total": 14,
+    "sampled": 14,
+    "outside": 13,
+    "people": 2,
+    "peopleMerged": 2,
+    "merged": 13,
+    "closed": 0,
+    "open": 0,
+    "silent": 0,
+    "medianDaysToMerge": 0
+   }
+  },
+  {
+   "slug": "jderobot",
+   "name": "JdeRobot",
+   "tagline": "Toolkit for developing Robotics applications",
+   "website": "http://jderobot.github.io",
+   "ideas": "https://jderobot.github.io/activities/gsoc/2026#ideas-list",
+   "guide": "https://jderobot.github.io/activities/gsoc/2026#application-instructions-for-gsoc-2026",
+   "aiPolicy": null,
+   "tech": [
+    "python",
+    "ros",
+    "gazebo",
+    "opencv",
+    "tensorflow"
+   ],
+   "topics": [
+    "education",
+    "artificial intelligence",
+    "robotics",
+    "computer vision",
+    "developer tools"
+   ],
+   "categories": [
+    "Other",
+    "Artificial Intelligence"
+   ],
+   "source": "https://github.com/jderobot",
+   "years": [
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "measured": "2027-01-01T05:06:07.706Z",
+   "prs": {
+    "scope": "org:jderobot",
+    "total": 348,
+    "sampled": 299,
+    "outside": 118,
+    "people": 49,
+    "peopleMerged": 20,
+    "merged": 33,
+    "closed": 42,
+    "open": 43,
+    "silent": 26,
+    "medianDaysToMerge": 3.5
+   }
+  },
+  {
+   "slug": "jenkins-wp",
+   "name": "Jenkins",
+   "tagline": "Jenkins, build great things at any scale",
+   "website": "https://jenkins.io",
+   "ideas": "https://www.jenkins.io/projects/gsoc/2026/project-ideas/",
+   "guide": "https://www.jenkins.io/projects/gsoc/contributors",
+   "aiPolicy": null,
+   "tech": [
+    "javascript",
+    "java",
+    "go",
+    "docker",
+    "kubernetes"
+   ],
+   "topics": [
+    "developer tools",
+    "automation",
+    "continuous integration",
+    "continuous delivery",
+    "devops"
+   ],
+   "categories": [
+    "Programming languages",
+    "Development tools"
+   ],
+   "source": "https://github.com/jenkinsci/",
+   "years": [
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "measured": "2027-01-01T05:06:26.655Z",
+   "prs": {
+    "scope": "org:jenkinsci",
+    "total": 9647,
+    "sampled": 300,
+    "outside": 122,
+    "people": 59,
+    "peopleMerged": 35,
+    "merged": 81,
+    "closed": 12,
+    "open": 29,
+    "silent": 17,
+    "medianDaysToMerge": 0.3
+   }
+  },
+  {
+   "slug": "jitsi",
+   "name": "Jitsi",
+   "tagline": "State-of-the-art video conferencing",
+   "website": "https://jitsi.org",
+   "ideas": "https://github.com/jitsi/gsoc-ideas/blob/master/2026/README.md",
+   "guide": "https://jitsi.github.io/handbook/docs/dev-guide/dev-guide-contributing",
+   "aiPolicy": null,
+   "tech": [
+    "javascript",
+    "java",
+    "react",
+    "kotlin",
+    "webrtc"
+   ],
+   "topics": [
+    "video",
+    "multimedia",
+    "video conferencing",
+    "WebRTC"
+   ],
+   "categories": [
+    "Media",
+    "Web"
+   ],
+   "source": "https://github.com/jitsi/",
+   "years": [
+    2017,
+    2018,
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   "measured": "2027-01-01T05:06:45.226Z",
+   "prs": {
+    "scope": "org:jitsi",
+    "total": 1737,
+    "sampled": 300,
+    "outside": 120,
+    "people": 35,
+    "peopleMerged": 28,
+    "merged": 95,
+    "closed": 12,
+    "open": 13,
+    "silent": 7,
+    "medianDaysToMerge": 1.2
+   }
+  },
+  {
+   "slug": "joomla",
+   "name": "Joomla!",
+   "tagline": "The flexible platform empowering website creators.",
+   "website": "https://www.joomla.org/",
+   "ideas": "https://community.joomla.org/gsoc/projects-2026.html",
+   "guide": "https://community.joomla.org/gsoc",
+   "aiPolicy": null,
+   "tech": [
+    "mysql",
+    "javascript",
+    "html",
+    "php",
+    "ai"
+   ],
+   "topics": [
+    "web",
+    "programming languages",
+    "web development",
+    "web applications",
+    "cms"
+   ],
+   "categories": [
+    "End user applications",
+    "Web"
+   ],
+   "source": "https://github.com/joomla/joomla-cms",
+   "years": [
+    2016,
+    2018,
+    2021,
+    2022,
+    2025,
+    2026
+   ],
+   "measured": "2027-01-01T05:07:03.008Z",
+   "prs": {
+    "scope": "repo:joomla/joomla-cms",
+    "total": 500,
+    "sampled": 300,
+    "outside": 240,
+    "people": 56,
+    "peopleMerged": 21,
+    "merged": 91,
+    "closed": 36,
+    "open": 113,
+    "silent": 14,
+    "medianDaysToMerge": 9.5
+   }
+  },
+  {
+   "slug": "joplin",
+   "name": "Joplin",
+   "tagline": "The secure note taking application",
+   "website": "https://github.com/laurent22/joplin",
+   "ideas": "https://github.com/joplin/gsoc/blob/master/ideas.md",
+   "guide": "https://github.com/joplin/gsoc/?tab=readme-ov-file#google-summer-of-code-2025",
+   "aiPolicy": null,
+   "tech": [
+    "javascript",
+    "react",
+    "typescript",
+    "electron",
+    "React-Native"
+   ],
+   "topics": [
+    "security",
+    "search",
+    "synchronisation",
+    "note-taking",
+    "AI/ML"
+   ],
+   "categories": [
+    "End user applications",
+    "Security"
+   ],
+   "source": "https://github.com/laurent22/joplin/",
+   "years": [
+    2020,
+    2021,
+    2022,
+    2024,
+    2026
+   ],
+   "measured": "2027-01-01T05:07:21.625Z",
+   "prs": {
+    "scope": "repo:laurent22/joplin",
+    "total": 538,
+    "sampled": 300,
+    "outside": 95,
+    "people": 71,
+    "peopleMerged": 18,
+    "merged": 23,
+    "closed": 70,
+    "open": 2,
+    "silent": 0,
+    "medianDaysToMerge": 4
+   }
+  },
+  {
+   "slug": "json-schema",
+   "name": "JSON Schema",
+   "tagline": "We enable the reliable use of JSON data format.",
+   "website": "https://json-schema.org/",
+   "ideas": "https://github.com/json-schema-org/community/blob/main/programs/mentoring/gsoc/gsoc-2026.md",
+   "guide": "https://github.com/json-schema-org/community/blob/main/programs/mentoring/gsoc/CONTRIBUTOR-GUIDANCE.md",
+   "aiPolicy": null,
+   "tech": [
+    "python",
+    "javascript",
+    "typescript",
+    ".net",
+    "JSON Schema"
+   ],
+   "topics": [
+    "web",
+    "apis",
+    "standards",
+    "data validation",
+    "developer tooling"
+   ],
+   "categories": [
+    "Data",
+    "Programming languages"
+   ],
+   "source": "https://github.com/json-schema-org",
+   "years": [
+    2024,
+    2025,
+    2026
+   ],
+   "measured": "2027-01-01T05:07:40.659Z",
+   "prs": {
+    "scope": "org:json-schema-org",
+    "total": 316,
+    "sampled": 269,
+    "outside": 241,
+    "people": 108,
+    "peopleMerged": 54,
+    "merged": 118,
+    "closed": 63,
+    "open": 60,
+    "silent": 7,
+    "medianDaysToMerge": 8.5
+   }
+  },
+  {
+   "slug": "kde-community",
+   "name": "KDE Community",
+   "tagline": "Control your digital life",
+   "website": "https://kde.org/",
+   "ideas": "https://community.kde.org/GSoC/2026/Ideas",
+   "guide": "https://community.kde.org/GSoC",
+   "aiPolicy": null,
+   "tech": [
+    "c++",
+    "qt",
+    "qml",
+    "data structures"
+   ],
+   "topics": [
+    "education",
+    "science",
+    "applications",
+    "desktop environment"
+   ],
+   "categories": [
+    "End user applications"
+   ],
+   "source": "https://invent.kde.org",
+   "years": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "measured": null,
+   "prs": null
+  },
+  {
+   "slug": "kiwix",
+   "name": "Kiwix",
+   "tagline": "Internet content available offline.",
+   "website": "https://www.kiwix.org",
+   "ideas": "https://kiwix.org/en/google-summer-of-code/",
+   "guide": "https://kiwix.org/en/writing-your-google-summer-of-code-application/",
+   "aiPolicy": null,
+   "tech": [
+    "python",
+    "c++",
+    "nodejs",
+    "kotlin",
+    "vue.js"
+   ],
+   "topics": [
+    "offline",
+    "browser",
+    "compression"
+   ],
+   "categories": [
+    "End user applications",
+    "Other"
+   ],
+   "source": "https://www.github.com/kiwix",
+   "years": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "measured": "2027-01-01T05:07:59.319Z",
+   "prs": {
+    "scope": "org:kiwix",
+    "total": 577,
+    "sampled": 300,
+    "outside": 149,
+    "people": 75,
+    "peopleMerged": 51,
+    "merged": 99,
+    "closed": 16,
+    "open": 34,
+    "silent": 5,
+    "medianDaysToMerge": 6
+   }
+  },
+  {
+   "slug": "kolibrios-project-team",
+   "name": "KolibriOS Project Team",
+   "tagline": "A tiny and fast operating system in fasm",
+   "website": "https://kolibrios.org",
+   "ideas": "https://wiki.kolibrios.org/wiki/Ideas_Page",
+   "guide": "https://wiki.kolibrios.org/wiki/Ideas_Page#Google_Summer_of_Code'26_Contributor_Requirements",
+   "aiPolicy": null,
+   "tech": [
+    "c",
+    "assembly",
+    "asm",
+    "fasm",
+    "pci"
+   ],
+   "topics": [
+    "kernel",
+    "operating system",
+    "drivers",
+    "OS",
+    "low-level"
+   ],
+   "categories": [
+    "Operating systems"
+   ],
+   "source": "https://github.com/KolibriOS",
+   "years": [
+    2024,
+    2026
+   ],
+   "measured": "2027-01-01T05:08:04.035Z",
+   "prs": {
+    "scope": "org:KolibriOS",
+    "total": 0,
+    "sampled": 0,
+    "outside": 0,
+    "people": 0,
+    "peopleMerged": 0,
+    "merged": 0,
+    "closed": 0,
+    "open": 0,
+    "silent": 0,
+    "medianDaysToMerge": null
+   }
+  },
+  {
+   "slug": "konflux",
+   "name": "Konflux",
+   "tagline": "Secure software pipelines, the K8s way",
+   "website": "https://konflux-ci.dev/",
+   "ideas": "https://github.com/konflux-ci/community/wiki/Google-Summer-of-Code-&-Outreachy-Project-Ideas-%E2%80%90-2026",
+   "guide": null,
+   "aiPolicy": null,
+   "tech": [
+    "python",
+    "go",
+    "docker",
+    "kubernetes",
+    "tekton"
+   ],
+   "topics": [
+    "cloud-native",
+    "CI/CD",
+    "Tekton",
+    "SLSA",
+    "supplychain"
+   ],
+   "categories": [
+    "Infrastructure and cloud",
+    "Development tools"
+   ],
+   "source": "https://github.com/konflux-ci",
+   "years": [
+    2026
+   ],
+   "measured": "2027-01-01T05:08:24.215Z",
+   "prs": {
+    "scope": "org:konflux-ci",
+    "total": 20185,
+    "sampled": 300,
+    "outside": 47,
+    "people": 26,
+    "peopleMerged": 22,
+    "merged": 38,
+    "closed": 3,
+    "open": 6,
+    "silent": 1,
+    "medianDaysToMerge": 1.4
+   }
+  },
+  {
+   "slug": "kornia",
+   "name": "Kornia",
+   "tagline": "Advancing Computer Vision & Spatial AI, Openly",
+   "website": "https://docs.rs/kornia",
+   "ideas": "https://github.com/kornia/kornia-rs/wiki/%5B2026%5D-Google-Sumer-of-Code-Application",
+   "guide": "https://github.com/kornia/kornia-rs/wiki/Google-Sumer-of-Code-Application",
+   "aiPolicy": null,
+   "tech": [
+    "cuda",
+    "rust",
+    "deep learning",
+    "data science",
+    "Spatial AI"
+   ],
+   "topics": [
+    "machine learning",
+    "artificial intelligence",
+    "robotics",
+    "computer vision",
+    "3D Geometry"
+   ],
+   "categories": [
+    "Programming languages",
+    "Artificial Intelligence"
+   ],
+   "source": "https://github.com/kornia/kornia-rs",
+   "years": [
+    2025,
+    2026
+   ],
+   "measured": "2027-01-01T05:08:42.904Z",
+   "prs": {
+    "scope": "repo:kornia/kornia-rs",
+    "total": 390,
+    "sampled": 242,
+    "outside": 85,
+    "people": 39,
+    "peopleMerged": 30,
+    "merged": 65,
+    "closed": 20,
+    "open": 0,
+    "silent": 0,
+    "medianDaysToMerge": 5.3
+   }
+  },
+  {
+   "slug": "kotlin-foundation",
+   "name": "Kotlin Foundation",
+   "tagline": "Advance the Kotlin programming language",
+   "website": "https://kotlinfoundation.org/",
+   "ideas": "https://kotlinlang.org/docs/gsoc-2026.html",
+   "guide": "https://kotlinlang.org/docs/gsoc-overview.html",
+   "aiPolicy": null,
+   "tech": [
+    "kotlin",
+    "jvm",
+    "ai",
+    "Parsers & Compilers",
+    "Multiplatform"
+   ],
+   "topics": [
+    "compilers",
+    "programming languages",
+    "software development",
+    "libraries",
+    "Programming & Build Tools"
+   ],
+   "categories": [
+    "Programming languages",
+    "Development tools"
+   ],
+   "source": "https://github.com/jetbrains/kotlin",
+   "years": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "measured": "2027-01-01T05:09:01.165Z",
+   "prs": {
+    "scope": "repo:jetbrains/kotlin",
+    "total": 2474,
+    "sampled": 300,
+    "outside": 217,
+    "people": 68,
+    "peopleMerged": 54,
+    "merged": 148,
+    "closed": 20,
+    "open": 49,
+    "silent": 0,
+    "medianDaysToMerge": 2.1
+   }
+  },
+  {
+   "slug": "kubeflow",
+   "name": "Kubeflow",
+   "tagline": "The Machine Learning Toolkit for Kubernetes (AI)",
+   "website": "https://kubeflow.org",
+   "ideas": "https://www.kubeflow.org/events/upcoming-events/gsoc-2026/",
+   "guide": null,
+   "aiPolicy": null,
+   "tech": [
+    "python",
+    "go",
+    "kubernetes",
+    "typescript",
+    "YAML"
+   ],
+   "topics": [
+    "machine learning",
+    "kubernetes",
+    "AI/ML",
+    "generative AI"
+   ],
+   "categories": [
+    "Infrastructure and cloud",
+    "Artificial Intelligence"
+   ],
+   "source": "https://github.com/kubeflow",
+   "years": [
+    2020,
+    2024,
+    2025,
+    2026
+   ],
+   "measured": "2027-01-01T05:09:20.729Z",
+   "prs": {
+    "scope": "org:kubeflow",
+    "total": 4156,
+    "sampled": 300,
+    "outside": 144,
+    "people": 84,
+    "peopleMerged": 33,
+    "merged": 46,
+    "closed": 20,
+    "open": 78,
+    "silent": 0,
+    "medianDaysToMerge": 1.7
+   }
+  },
+  {
+   "slug": "kubevirt",
+   "name": "KubeVirt",
+   "tagline": "Building a virtualization API for Kubernetes",
+   "website": "https://kubevirt.io",
+   "ideas": "https://github.com/kubevirt/community/wiki/Google-Summer-of-Code-2026",
+   "guide": "https://github.com/kubevirt/community/wiki/Google-Summer-of-Code-2026#how-and-where-to-find-help",
+   "aiPolicy": null,
+   "tech": [
+    "golang",
+    "grpc"
+   ],
+   "topics": [
+    "virtualization",
+    "containers",
+    "kubernetes"
+   ],
+   "categories": [
+    "Infrastructure and cloud"
+   ],
+   "source": "https://github.com/kubevirt",
+   "years": [
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "measured": "2027-01-01T05:09:38.752Z",
+   "prs": {
+    "scope": "org:kubevirt",
+    "total": 3043,
+    "sampled": 300,
+    "outside": 121,
+    "people": 62,
+    "peopleMerged": 33,
+    "merged": 71,
+    "closed": 16,
+    "open": 34,
+    "silent": 1,
+    "medianDaysToMerge": 2.7
+   }
+  },
+  {
+   "slug": "lablua",
+   "name": "LabLua",
+   "tagline": "Programming Language Research with emphasis on Lua",
+   "website": "http://www.lua.inf.puc-rio.br",
+   "ideas": "https://github.com/labluapucrio/gsoc",
+   "guide": "https://github.com/labluapucrio/gsoc/blob/main/apply.md",
+   "aiPolicy": null,
+   "tech": [
+    "lua",
+    "luarocks",
+    "kernel",
+    "lunatik",
+    "pallene"
+   ],
+   "topics": [
+    "compilers",
+    "scripting languages",
+    "kernel scripting",
+    "statically-typed languages"
+   ],
+   "categories": [
+    "Operating systems",
+    "Programming languages"
+   ],
+   "source": "http://www.lua.inf.puc-rio.br/projects.html",
+   "years": [
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2024,
+    2025,
+    2026
+   ],
+   "measured": null,
+   "prs": null
+  },
+  {
+   "slug": "learning-equality",
+   "name": "Learning Equality",
+   "tagline": "Building equity in education to transform lives",
+   "website": "https://learningequality.org/",
+   "ideas": "https://docs.google.com/document/d/e/2PACX-1vShAAywLDbBu5WH-Wv44rxetISCOQmHxBwxDw63Nt_OcpPVIZW2jjT8sd_GLTpeNvspze8W-_c9JUdl/pub",
+   "guide": "https://learningequality.org/r/gsoc-contributor-guidelines",
+   "aiPolicy": null,
+   "tech": [
+    "python",
+    "javascript",
+    "django",
+    "vue.js"
+   ],
+   "topics": [
+    "education",
+    "distributed databases",
+    "offline",
+    "learning"
+   ],
+   "categories": [
+    "End user applications",
+    "Other"
+   ],
+   "source": "https://github.com/learningequality/kolibri",
+   "years": [
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "measured": "2027-01-01T05:09:57.498Z",
+   "prs": {
+    "scope": "repo:learningequality/kolibri",
+    "total": 513,
+    "sampled": 300,
+    "outside": 215,
+    "people": 65,
+    "peopleMerged": 44,
+    "merged": 169,
+    "closed": 31,
+    "open": 15,
+    "silent": 0,
+    "medianDaysToMerge": 2.2
+   }
+  },
+  {
+   "slug": "learning-unlimited",
+   "name": "Learning Unlimited",
+   "tagline": "Building excitement for teaching and learning",
+   "website": "https://www.learningu.org/",
+   "ideas": "https://docs.google.com/document/d/e/2PACX-1vQHE4OyXDdhDPkP2X7OWdSjauW_rQi1Fhr3RwEgTrSjDbrHO3nePDCdJkCheeocMrRTdqbHqnmb9WcG/pub",
+   "guide": "https://docs.google.com/document/d/e/2PACX-1vSQrzex-1PlqTGwOiFmiFnGlm1_3ajsf-Wo2z-9hUzJybZQOBD4EraIH_iW7Qn87TPB2SR5O_JX1T6C/pub",
+   "aiPolicy": null,
+   "tech": [
+    "python",
+    "javascript",
+    "django",
+    "html",
+    "css"
+   ],
+   "topics": [
+    "education",
+    "web",
+    "full stack",
+    "Outreach"
+   ],
+   "categories": [
+    "End user applications",
+    "Web"
+   ],
+   "source": "https://github.com/learning-unlimited",
+   "years": [
+    2026
+   ],
+   "measured": "2027-01-01T05:10:15.310Z",
+   "prs": {
+    "scope": "org:learning-unlimited",
+    "total": 224,
+    "sampled": 224,
+    "outside": 118,
+    "people": 23,
+    "peopleMerged": 16,
+    "merged": 87,
+    "closed": 18,
+    "open": 13,
+    "silent": 0,
+    "medianDaysToMerge": 2.7
+   }
+  },
+  {
+   "slug": "librecube-initiative",
+   "name": "LibreCube Initiative",
+   "tagline": "Open Source Space Exploration",
+   "website": "https://librecube.org",
+   "ideas": "https://librecube.org/google-summer-of-code/",
+   "guide": "https://librecube.org/google-summer-of-code-proposal/",
+   "aiPolicy": null,
+   "tech": [
+    "python",
+    "rust",
+    "docker",
+    "raspberry pi",
+    "micropython"
+   ],
+   "topics": [
+    "robotics",
+    "automation",
+    "space"
+   ],
+   "categories": [
+    "Science and medicine"
+   ],
+   "source": "https://gitlab.com/librecube",
+   "years": [
+    2021,
+    2022,
+    2024,
+    2026
+   ],
+   "measured": null,
+   "prs": null
+  },
+  {
+   "slug": "librehealth",
+   "name": "LibreHealth",
+   "tagline": "Healthcare for Humanity",
+   "website": "https://librehealth.io",
+   "ideas": "https://forums.librehealth.io/ideas",
+   "guide": "https://forums.librehealth.io/t/readme-making-a-successful-gsoc-proposal/4359",
+   "aiPolicy": null,
+   "tech": [
+    "python",
+    "javascript",
+    "android",
+    "java",
+    "dart/flutter"
+   ],
+   "topics": [
+    "web",
+    "deep learning",
+    "hfoss",
+    "radiology",
+    "mobile apps"
+   ],
+   "categories": [
+    "Science and medicine",
+    "Artificial Intelligence"
+   ],
+   "source": "https://gitlab.com/librehealth",
+   "years": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2026
+   ],
+   "measured": null,
+   "prs": null
+  },
+  {
+   "slug": "libreoffice",
+   "name": "LibreOffice",
+   "tagline": "LibreOffice is a free and open source office suite",
+   "website": "https://www.libreoffice.org/",
+   "ideas": "https://wiki.documentfoundation.org/Development/GSoC/Ideas",
+   "guide": "https://wiki.documentfoundation.org/Development/GSoC/2026#How_to_apply",
+   "aiPolicy": null,
+   "tech": [
+    "python",
+    "java",
+    "c++"
+   ],
+   "topics": [
+    "office suite",
+    "desktop application",
+    "end user application"
+   ],
+   "categories": [
+    "End user applications"
+   ],
+   "source": "https://www.libreoffice.org/about-us/source-code/",
+   "years": [
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "measured": null,
+   "prs": null
+  },
+  {
+   "slug": "libssh",
+   "name": "libssh",
+   "tagline": "The SSH library",
+   "website": "https://www.libssh.org/",
+   "ideas": "https://www.libssh.org/development/google-summer-of-code/",
+   "guide": "https://www.libssh.org/development/google-summer-of-code/",
+   "aiPolicy": null,
+   "tech": [
+    "c",
+    "git",
+    "ci",
+    "ssh",
+    "sftp"
+   ],
+   "topics": [
+    "security",
+    "cryptography"
+   ],
+   "categories": [
+    "Programming languages",
+    "Security"
+   ],
+   "source": "https://git.libssh.org/projects/libssh.git",
+   "years": [
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "measured": null,
+   "prs": null
+  },
+  {
+   "slug": "liquid-galaxy-project",
+   "name": "Liquid Galaxy project",
+   "tagline": "We code immersive and interactive apps with GEarth",
+   "website": "https://www.liquidgalaxy.eu",
+   "ideas": "https://www.liquidgalaxy.eu/2026/01/gsoc-2026-project-ideas.html",
+   "guide": "https://www.liquidgalaxy.eu/2025/11/GSoC2026.html",
+   "aiPolicy": null,
+   "tech": [
+    "linux",
+    "android",
+    "nodejs",
+    "flutter",
+    "Google Earth"
+   ],
+   "topics": [
+    "visualization",
+    "artificial intelligence",
+    "networking",
+    "maps",
+    "ux"
+   ],
+   "categories": [
+    "Data"
+   ],
+   "source": "https://github.com/LiquidGalaxyLAB/",
+   "years": [
+    2016,
+    2017,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "measured": "2027-01-01T05:10:21.034Z",
+   "prs": {
+    "scope": "org:LiquidGalaxyLAB",
+    "total": 7,
+    "sampled": 7,
+    "outside": 7,
+    "people": 4,
+    "peopleMerged": 1,
+    "merged": 2,
+    "closed": 2,
+    "open": 3,
+    "silent": 3,
+    "medianDaysToMerge": 9.6
+   }
+  },
+  {
+   "slug": "llvm-compiler-infrastructure",
+   "name": "LLVM Compiler Infrastructure",
+   "tagline": "LLVM Compiler Infrastructure",
+   "website": "http://www.llvm.org",
+   "ideas": "https://llvm.org/OpenProjects.html",
+   "guide": "https://discourse.llvm.org/t/gsoc-2026-projects-proposals-and-other-information/89967",
+   "aiPolicy": null,
+   "tech": [
+    "llvm",
+    "c++",
+    "clang",
+    "mlir"
+   ],
+   "topics": [
+    "compilers",
+    "development tools",
+    "libraries"
+   ],
+   "categories": [
+    "Programming languages",
+    "Development tools"
+   ],
+   "source": "https://github.com/llvm/llvm-project/",
+   "years": [
+    2017,
+    2018,
+    2019,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "measured": "2027-01-01T05:10:40.494Z",
+   "prs": {
+    "scope": "repo:llvm/llvm-project",
+    "total": 23422,
+    "sampled": 300,
+    "outside": 248,
+    "people": 155,
+    "peopleMerged": 106,
+    "merged": 168,
+    "closed": 8,
+    "open": 72,
+    "silent": 4,
+    "medianDaysToMerge": 1.1
+   }
+  },
+  {
+   "slug": "machine-learning-for-science-ml4sci",
+   "name": "Machine Learning for Science (ML4SCI)",
+   "tagline": "Machine learning applications in science",
+   "website": "https://ml4sci.org/",
+   "ideas": "https://ml4sci.org/activities/gsoc2026.html",
+   "guide": null,
+   "aiPolicy": null,
+   "tech": [
+    "python",
+    "machine learning",
+    "c++",
+    "data analysis",
+    "artificial intelligence"
+   ],
+   "topics": [
+    "machine learning",
+    "science and medicine",
+    "algorithms",
+    "physics",
+    "astronomy"
+   ],
+   "categories": [
+    "Science and medicine",
+    "Data"
+   ],
+   "source": "https://github.com/ML4SCI",
+   "years": [
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "measured": "2027-01-01T05:10:58.618Z",
+   "prs": {
+    "scope": "org:ML4SCI",
+    "total": 414,
+    "sampled": 172,
+    "outside": 163,
+    "people": 90,
+    "peopleMerged": 68,
+    "merged": 120,
+    "closed": 17,
+    "open": 26,
+    "silent": 14,
+    "medianDaysToMerge": 0.4
+   }
+  },
+  {
+   "slug": "malariagen",
+   "name": "MalariaGEN",
+   "tagline": "The Malaria Genomic Epidemiology Network",
+   "website": "https://www.malariagen.net/",
+   "ideas": "https://docs.google.com/document/d/178LEZEsC0xbknHDId83k5XzIDRtnyVw243Ta0fhlvPM/edit?tab=t.0",
+   "guide": "https://docs.google.com/document/d/178LEZEsC0xbknHDId83k5XzIDRtnyVw243Ta0fhlvPM/edit?usp=sharing",
+   "aiPolicy": null,
+   "tech": [
+    "python",
+    "GCS"
+   ],
+   "topics": [
+    "machine learning",
+    "genomics",
+    "big data",
+    "cloud",
+    "analytics"
+   ],
+   "categories": [
+    "Science and medicine",
+    "Data"
+   ],
+   "source": "https://github.com/malariagen/",
+   "years": [
+    2026
+   ],
+   "measured": "2027-01-01T05:11:04.809Z",
+   "prs": {
+    "scope": "org:malariagen",
+    "total": 41,
+    "sampled": 41,
+    "outside": 6,
+    "people": 6,
+    "peopleMerged": 1,
+    "merged": 1,
+    "closed": 0,
+    "open": 5,
+    "silent": 4,
+    "medianDaysToMerge": 1.2
+   }
+  },
+  {
+   "slug": "mariadb",
+   "name": "MariaDB",
+   "tagline": "The fastest growing Open Source Database",
+   "website": "https://mariadb.org",
+   "ideas": "https://mariadb.com/docs/general-resources/community/contributing-participating/google-summers-of-code/google-summer-of-code-2026",
+   "guide": null,
+   "aiPolicy": null,
+   "tech": [
+    "python",
+    "c/c++",
+    "perl",
+    "databases"
+   ],
+   "topics": [
+    "Database Engines",
+    "SQL Features"
+   ],
+   "categories": [
+    "Data"
+   ],
+   "source": "https://github.com/MariaDB/server",
+   "years": [
+    2016,
+    2017,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "measured": "2027-01-01T05:11:23.844Z",
+   "prs": {
+    "scope": "repo:MariaDB/server",
+    "total": 801,
+    "sampled": 300,
+    "outside": 240,
+    "people": 80,
+    "peopleMerged": 35,
+    "merged": 97,
+    "closed": 30,
+    "open": 113,
+    "silent": 36,
+    "medianDaysToMerge": 2.2
+   }
+  },
+  {
+   "slug": "mdanalysis",
+   "name": "MDAnalysis",
+   "tagline": "Analysis of molecular simulations data with Python",
+   "website": "https://www.mdanalysis.org",
+   "ideas": "https://github.com/MDAnalysis/mdanalysis/wiki/GSoC-2026-Project-Ideas",
+   "guide": "https://github.com/MDAnalysis/mdanalysis/wiki/Google-Summer-Of-Code",
+   "aiPolicy": null,
+   "tech": [
+    "python",
+    "cython",
+    "c/c++"
+   ],
+   "topics": [
+    "science",
+    "computational-chemistry",
+    "high-performance-computing",
+    "molecular-simulation",
+    "machine-learning"
+   ],
+   "categories": [
+    "Science and medicine",
+    "Data"
+   ],
+   "source": "https://github.com/MDAnalysis/mdanalysis",
+   "years": [
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "measured": "2027-01-01T05:11:29.805Z",
+   "prs": {
+    "scope": "repo:MDAnalysis/mdanalysis",
+    "total": 91,
+    "sampled": 91,
+    "outside": 62,
+    "people": 42,
+    "peopleMerged": 11,
+    "merged": 15,
+    "closed": 20,
+    "open": 27,
+    "silent": 0,
+    "medianDaysToMerge": 5.7
+   }
+  },
+  {
+   "slug": "meshery",
+   "name": "Meshery",
+   "tagline": "the extensible, collaborative, Kubernetes manager",
+   "website": "https://meshery.io",
+   "ideas": "https://meshery.io/programs/gsoc/2026",
+   "guide": "https://docs.meshery.io/project/contributing",
+   "aiPolicy": null,
+   "tech": [
+    "javascript",
+    "golang",
+    "kubernetes",
+    "ai",
+    "visual design"
+   ],
+   "topics": [
+    "collaboration",
+    "devops",
+    "Platform Engineering",
+    "cloud native infrastructure",
+    "infrastructure as design"
+   ],
+   "categories": [
+    "Infrastructure and cloud",
+    "Development tools"
+   ],
+   "source": "https://github.com/meshery",
+   "years": [
+    2025,
+    2026
+   ],
+   "measured": "2027-01-01T05:11:49.043Z",
+   "prs": {
+    "scope": "org:meshery",
+    "total": 3372,
+    "sampled": 300,
+    "outside": 257,
+    "people": 129,
+    "peopleMerged": 84,
+    "merged": 160,
+    "closed": 35,
+    "open": 62,
+    "silent": 0,
+    "medianDaysToMerge": 0.1
+   }
+  },
+  {
+   "slug": "metabrainz-foundation-inc",
+   "name": "MetaBrainz Foundation Inc",
+   "tagline": "Open music / book metadata, music recommendations",
+   "website": "https://metabrainz.org",
+   "ideas": "https://wiki.musicbrainz.org/Development/Summer_of_Code/2026",
+   "guide": "https://wiki.musicbrainz.org/Development/Summer_of_Code/2026",
+   "aiPolicy": null,
+   "tech": [
+    "python",
+    "machine learning",
+    "perl",
+    "postgres",
+    "spark"
+   ],
+   "topics": [
+    "machine learning",
+    "open data",
+    "music",
+    "books",
+    "music social network"
+   ],
+   "categories": [
+    "Data",
+    "Media"
+   ],
+   "source": "https://github.com/metabrainz",
+   "years": [
+    2019,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "measured": "2027-01-01T05:12:08.121Z",
+   "prs": {
+    "scope": "org:metabrainz",
+    "total": 1059,
+    "sampled": 300,
+    "outside": 107,
+    "people": 65,
+    "peopleMerged": 29,
+    "merged": 46,
+    "closed": 14,
+    "open": 47,
+    "silent": 21,
+    "medianDaysToMerge": 2.1
+   }
+  },
+  {
+   "slug": "metacall",
+   "name": "MetaCall",
+   "tagline": "Simplifying the embedding of programming languages",
+   "website": "https://metacall.io",
+   "ideas": "https://github.com/metacall/gsoc-2026",
+   "guide": "https://github.com/metacall/gsoc-2026",
+   "aiPolicy": null,
+   "tech": [
+    "python",
+    "c++",
+    "rust",
+    "nodejs",
+    "docker"
+   ],
+   "topics": [
+    "cloud",
+    "polyglot",
+    "faas",
+    "languages",
+    "ffi"
+   ],
+   "categories": [
+    "Programming languages",
+    "Infrastructure and cloud"
+   ],
+   "source": "https://github.com/metacall",
+   "years": [
+    2021,
+    2022,
+    2023,
+    2024,
+    2026
+   ],
+   "measured": "2027-01-01T05:12:25.852Z",
+   "prs": {
+    "scope": "org:metacall",
+    "total": 281,
+    "sampled": 259,
+    "outside": 194,
+    "people": 54,
+    "peopleMerged": 40,
+    "merged": 111,
+    "closed": 39,
+    "open": 44,
+    "silent": 28,
+    "medianDaysToMerge": 3.2
+   }
+  },
+  {
+   "slug": "metaflow",
+   "name": "Metaflow",
+   "tagline": "A human centric machine learning framework",
+   "website": "https://metaflow.org/",
+   "ideas": "https://github.com/Netflix/metaflow/blob/master/GSOC_2026_PROPOSALS.md",
+   "guide": "https://github.com/Netflix/metaflow/blob/master/GSOC_CONTRIBUTOR_GUIDANCE.md",
+   "aiPolicy": null,
+   "tech": [
+    "python",
+    "javascript",
+    "kubernetes"
+   ],
+   "topics": [
+    "machine learning",
+    "data science",
+    "ML Ops",
+    "Orchestrator"
+   ],
+   "categories": [
+    "Infrastructure and cloud",
+    "Artificial Intelligence"
+   ],
+   "source": "https://github.com/Netflix/metaflow",
+   "years": [
+    2026
+   ],
+   "measured": "2027-01-01T05:12:32.518Z",
+   "prs": {
+    "scope": "repo:Netflix/metaflow",
+    "total": 100,
+    "sampled": 100,
+    "outside": 83,
+    "people": 47,
+    "peopleMerged": 7,
+    "merged": 7,
+    "closed": 8,
+    "open": 68,
+    "silent": 7,
+    "medianDaysToMerge": 21.8
+   }
+  },
+  {
+   "slug": "metasploit",
+   "name": "Metasploit",
+   "tagline": "World’s most used penetration testing framework",
+   "website": "https://metasploit.com",
+   "ideas": "https://github.com/rapid7/metasploit-framework/blob/master/docs/metasploit-framework.wiki/GSoC-2026-Project-Ideas.md",
+   "guide": "https://github.com/rapid7/metasploit-framework/wiki/How-to-Apply-to-GSoC",
+   "aiPolicy": null,
+   "tech": [
+    "c",
+    "python",
+    "postgresql",
+    "ruby",
+    "assembly"
+   ],
+   "topics": [
+    "security",
+    "penetration testing",
+    "offensive security",
+    "exploitation"
+   ],
+   "categories": [
+    "Security"
+   ],
+   "source": "https://github.com/rapid7/metasploit-framework",
+   "years": [
+    2017,
+    2018,
+    2020,
+    2021,
+    2022,
+    2023,
+    2026
+   ],
+   "measured": "2027-01-01T05:12:51.158Z",
+   "prs": {
+    "scope": "repo:rapid7/metasploit-framework",
+    "total": 402,
+    "sampled": 287,
+    "outside": 287,
+    "people": 82,
+    "peopleMerged": 46,
+    "merged": 180,
+    "closed": 23,
+    "open": 84,
+    "silent": 2,
+    "medianDaysToMerge": 6.8
+   }
+  },
+  {
+   "slug": "mit-app-inventor",
+   "name": "MIT App Inventor",
+   "tagline": "Anyone can build apps with global impact",
+   "website": "http://appinventor.mit.edu",
+   "ideas": "https://github.com/mit-cml/appinventor-sources/wiki/Google-Summer-of-Code-2026",
+   "guide": "https://community.appinventor.mit.edu/t/google-summer-of-code-gsoc-2026/163196",
+   "aiPolicy": null,
+   "tech": [
+    "javascript",
+    "java",
+    "gwt",
+    "swift"
+   ],
+   "topics": [
+    "education",
+    "development tools",
+    "android",
+    "ios"
+   ],
+   "categories": [
+    "Development tools",
+    "Artificial Intelligence"
+   ],
+   "source": "https://github.com/mit-cml/appinventor-sources",
+   "years": [
+    2017,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "measured": "2027-01-01T05:13:09.074Z",
+   "prs": {
+    "scope": "repo:mit-cml/appinventor-sources",
+    "total": 158,
+    "sampled": 158,
+    "outside": 107,
+    "people": 33,
+    "peopleMerged": 12,
+    "merged": 31,
+    "closed": 34,
+    "open": 42,
+    "silent": 1,
+    "medianDaysToMerge": 11
+   }
+  },
+  {
+   "slug": "mixxx",
+   "name": "Mixxx",
+   "tagline": "DJ Mixing App With Powerful Features For All DJs",
+   "website": "https://mixxx.org",
+   "ideas": "https://github.com/mixxxdj/mixxx/wiki/GSOC-2026-Ideas",
+   "guide": "https://github.com/mixxxdj/mixxx/wiki/Gsocadvice",
+   "aiPolicy": null,
+   "tech": [
+    "javascript",
+    "c++",
+    "qt",
+    "pytorch",
+    "onnx"
+   ],
+   "topics": [
+    "music",
+    "dj",
+    "streaming"
+   ],
+   "categories": [
+    "End user applications"
+   ],
+   "source": "https://github.com/mixxxdj/mixxx",
+   "years": [
+    2020,
+    2022,
+    2024,
+    2025,
+    2026
+   ],
+   "measured": "2027-01-01T05:13:28.543Z",
+   "prs": {
+    "scope": "repo:mixxxdj/mixxx",
+    "total": 502,
+    "sampled": 300,
+    "outside": 168,
+    "people": 64,
+    "peopleMerged": 20,
+    "merged": 69,
+    "closed": 26,
+    "open": 73,
+    "silent": 24,
+    "medianDaysToMerge": 2.2
+   }
+  },
+  {
+   "slug": "mllam",
+   "name": "MLLAM",
+   "tagline": "Research software for AI weather forecasting",
+   "website": "https://github.com/mllam",
+   "ideas": "https://github.com/mllam/neural-lam/wiki/GSoC-ideas",
+   "guide": "https://github.com/mllam/neural-lam/wiki/GSoC-ideas",
+   "aiPolicy": null,
+   "tech": [
+    "python",
+    "numpy",
+    "pytorch",
+    "xarray",
+    "Zarr"
+   ],
+   "topics": [
+    "machine learning",
+    "ai",
+    "deep learning",
+    "earth science",
+    "Weather Forecasting"
+   ],
+   "categories": [
+    "Science and medicine",
+    "Artificial Intelligence"
+   ],
+   "source": "https://github.com/mllam/neural-lam",
+   "years": [
+    2026
+   ],
+   "measured": "2027-01-01T05:13:46.253Z",
+   "prs": {
+    "scope": "repo:mllam/neural-lam",
+    "total": 107,
+    "sampled": 107,
+    "outside": 90,
+    "people": 36,
+    "peopleMerged": 11,
+    "merged": 15,
+    "closed": 7,
+    "open": 68,
+    "silent": 25,
+    "medianDaysToMerge": 11.1
+   }
+  },
+  {
+   "slug": "mofa-org",
+   "name": "MoFA Org",
+   "tagline": "Empower extraordinary with Composition AI",
+   "website": "https://mofa.ai",
+   "ideas": "https://github.com/mofa-org/GSoC/blob/main/ideas-list.md",
+   "guide": "https://github.com/mofa-org/GSoC/blob/main/README.md",
+   "aiPolicy": null,
+   "tech": [
+    "python",
+    "rust"
+   ],
+   "topics": [
+    "development framework",
+    "AI Agent",
+    "Compostion AI"
+   ],
+   "categories": [
+    "Development tools",
+    "Artificial Intelligence"
+   ],
+   "source": "https://github.com/mofa-org",
+   "years": [
+    2026
+   ],
+   "measured": "2027-01-01T05:13:52.090Z",
+   "prs": {
+    "scope": "org:mofa-org",
+    "total": 30,
+    "sampled": 30,
+    "outside": 30,
+    "people": 12,
+    "peopleMerged": 3,
+    "merged": 6,
+    "closed": 5,
+    "open": 19,
+    "silent": 14,
+    "medianDaysToMerge": 14.1
+   }
+  },
+  {
+   "slug": "moganlab",
+   "name": "MoganLab",
+   "tagline": "Make acedemic writing as nature as breathing",
+   "website": "https://mogan.app/en/",
+   "ideas": "https://github.com/MoganLab/GSoC-2026-MoganLab/blob/main/ideas/main.md",
+   "guide": "https://github.com/XmacsLabs/mogan/blob/main/devel/Develop_on_Linux.md",
+   "aiPolicy": null,
+   "tech": [
+    "c++",
+    "qt",
+    "scheme"
+   ],
+   "topics": [
+    "editor",
+    "latex",
+    "AI for math"
+   ],
+   "categories": [
+    "Programming languages",
+    "Development tools",
+    "Artificial Intelligence"
+   ],
+   "source": "https://github.com/XmacsLabs/mogan",
+   "years": [
+    2026
+   ],
+   "measured": "2027-01-01T05:35:11.965Z",
+   "prs": {
+    "scope": "repo:MoganLab/mogan",
+    "total": 201,
+    "sampled": 178,
+    "outside": 178,
+    "people": 7,
+    "peopleMerged": 4,
+    "merged": 127,
+    "closed": 23,
+    "open": 28,
+    "silent": 27,
+    "medianDaysToMerge": 0.1
+   }
+  },
+  {
+   "slug": "national-resource-for-network-biology-nrnb",
+   "name": "National Resource for Network Biology (NRNB)",
+   "tagline": "Developing open source tools for network biology",
+   "website": "https://nrnb.org",
+   "ideas": "https://github.com/nrnb/GoogleSummerOfCode/issues",
+   "guide": "https://docs.google.com/document/d/1UdlsHvWoP3lU7QAPzlqs1ctQKeaWrXwdcOEuSIkdmio/edit?usp=sharing",
+   "aiPolicy": null,
+   "tech": [
+    "python",
+    "javascript",
+    "html",
+    "css",
+    "LLM"
+   ],
+   "topics": [
+    "machine learning",
+    "web application",
+    "data science",
+    "scientific computing",
+    "network biology"
+   ],
+   "categories": [
+    "Science and medicine",
+    "Data"
+   ],
+   "source": "https://github.com/nrnb",
+   "years": [
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "measured": "2027-01-01T05:14:44.740Z",
+   "prs": {
+    "scope": "org:nrnb",
+    "total": 0,
+    "sampled": 0,
+    "outside": 0,
+    "people": 0,
+    "peopleMerged": 0,
+    "merged": 0,
+    "closed": 0,
+    "open": 0,
+    "silent": 0,
+    "medianDaysToMerge": null
+   }
+  },
+  {
+   "slug": "neovim",
+   "name": "Neovim",
+   "tagline": "hyperextensible Vim-based text editor",
+   "website": "https://neovim.io/",
+   "ideas": "https://github.com/neovim/neovim/wiki/Google-Summer-of-Code",
+   "guide": "https://github.com/neovim/neovim/wiki/Google-Summer-of-Code",
+   "aiPolicy": null,
+   "tech": [
+    "c",
+    "lua",
+    "Zig"
+   ],
+   "topics": [
+    "ai",
+    "editor",
+    "text-editor"
+   ],
+   "categories": [
+    "End user applications",
+    "Development tools"
+   ],
+   "source": "https://github.com/neovim/neovim",
+   "years": [
+    2018,
+    2019,
+    2020,
+    2025,
+    2026
+   ],
+   "measured": "2027-01-01T05:15:34.383Z",
+   "prs": {
+    "scope": "repo:neovim/neovim",
+    "total": 984,
+    "sampled": 300,
+    "outside": 108,
+    "people": 61,
+    "peopleMerged": 27,
+    "merged": 57,
+    "closed": 40,
+    "open": 11,
+    "silent": 2,
+    "medianDaysToMerge": 1.1
+   }
+  },
+  {
+   "slug": "neuroinformatics-unit",
+   "name": "Neuroinformatics Unit",
+   "tagline": "Open-source tools for neuroscience and ML",
+   "website": "https://neuroinformatics.dev",
+   "ideas": "https://neuroinformatics.dev/get-involved/gsoc/2026",
+   "guide": "https://neuroinformatics.dev/get-involved/gsoc/guidelines",
+   "aiPolicy": null,
+   "tech": [
+    "python",
+    "numpy",
+    "pytorch",
+    "Scipy",
+    "napari"
+   ],
+   "topics": [
+    "visualization",
+    "neuroscience",
+    "data-science",
+    "Computer-Vision",
+    "neuroanatomy"
+   ],
+   "categories": [
+    "Science and medicine",
+    "Data"
+   ],
+   "source": "https://github.com/neuroinformatics-unit",
+   "years": [
+    2025,
+    2026
+   ],
+   "measured": "2027-01-01T05:15:53.477Z",
+   "prs": {
+    "scope": "org:neuroinformatics-unit",
+    "total": 308,
+    "sampled": 284,
+    "outside": 81,
+    "people": 41,
+    "peopleMerged": 15,
+    "merged": 29,
+    "closed": 8,
+    "open": 44,
+    "silent": 3,
+    "medianDaysToMerge": 7.8
+   }
+  },
+  {
+   "slug": "neutralinojs",
+   "name": "Neutralinojs",
+   "tagline": "Lightweight cross-platform desktop app framework",
+   "website": "https://neutralino.js.org",
+   "ideas": "https://github.com/neutralinojs/gsoc2026/blob/main/project-ideas.md",
+   "guide": "https://neutralino.js.org/docs/contributing/framework-developer-guide/",
+   "aiPolicy": null,
+   "tech": [
+    "c",
+    "javascript",
+    "node.js",
+    "c++",
+    "typescript"
+   ],
+   "topics": [
+    "app development",
+    "framework",
+    "cross-platform",
+    "Desktop App Development",
+    "lightweight framework"
+   ],
+   "categories": [
+    "Web",
+    "Development tools"
+   ],
+   "source": "https://github.com/neutralinojs",
+   "years": [
+    2022,
+    2024,
+    2026
+   ],
+   "measured": "2027-01-01T05:16:38.690Z",
+   "prs": {
+    "scope": "org:neutralinojs",
+    "total": 124,
+    "sampled": 124,
+    "outside": 61,
+    "people": 39,
+    "peopleMerged": 7,
+    "merged": 7,
+    "closed": 28,
+    "open": 26,
+    "silent": 20,
+    "medianDaysToMerge": 19.2
+   }
+  },
+  {
+   "slug": "nixos-foundation",
+   "name": "NixOS Foundation",
+   "tagline": "Declarative builds and deployments",
+   "website": "https://nixos.org/",
+   "ideas": "https://github.com/NixOS/GSoC/blob/main/ideas/2026.md",
+   "guide": "https://github.com/NixOS/GSoC/blob/main/contributor-guide.md",
+   "aiPolicy": null,
+   "tech": [
+    "git",
+    "nix"
+   ],
+   "topics": [
+    "programming language",
+    "operating system",
+    "configuration management",
+    "build system",
+    "Infrastructure as Code"
+   ],
+   "categories": [
+    "Programming languages",
+    "Infrastructure and cloud"
+   ],
+   "source": "https://github.com/nixos/nixpkgs",
+   "years": [
+    2024,
+    2026
+   ],
+   "measured": "2027-01-01T05:16:58.060Z",
+   "prs": {
+    "scope": "repo:nixos/nixpkgs",
+    "total": 36903,
+    "sampled": 300,
+    "outside": 203,
+    "people": 76,
+    "peopleMerged": 51,
+    "merged": 152,
+    "closed": 12,
+    "open": 39,
+    "silent": 17,
+    "medianDaysToMerge": 0.8
+   }
+  },
+  {
+   "slug": "numfocus",
+   "name": "NumFOCUS",
+   "tagline": "NumFOCUS promotes open source scientific software.",
+   "website": "https://numfocus.org",
+   "ideas": "https://github.com/numfocus/gsoc/blob/master/2026/ideas-list.md",
+   "guide": "https://github.com/numfocus/gsoc/blob/master/CONTRIBUTING-contributors.md",
+   "aiPolicy": null,
+   "tech": [
+    "python",
+    "c++",
+    "r",
+    "julia"
+   ],
+   "topics": [
+    "data science",
+    "graphics",
+    "ai",
+    "scientific computing",
+    "numerical computation"
+   ],
+   "categories": [
+    "Science and medicine",
+    "Data"
+   ],
+   "source": "https://github.com/numfocus/gsoc#organizations-confirmed-under-numfocus-umbrella",
+   "years": [
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "measured": "2027-01-01T05:17:09.966Z",
+   "prs": {
+    "scope": "org:numfocus",
+    "total": 50,
+    "sampled": 50,
+    "outside": 33,
+    "people": 11,
+    "peopleMerged": 3,
+    "merged": 6,
+    "closed": 18,
+    "open": 9,
+    "silent": 4,
+    "medianDaysToMerge": 0.5
+   }
+  },
+  {
+   "slug": "omegaup",
+   "name": "omegaUp",
+   "tagline": "Open CS Education as a catalyst for social change",
+   "website": "https://omegaup.org",
+   "ideas": "https://github.com/omegaup/omegaup/blob/main/frontend/www/docs/Google-Summer-of-Code-2026.md",
+   "guide": "https://github.com/omegaup/omegaup/wiki/Google-Summer-of-Code-2025",
+   "aiPolicy": null,
+   "tech": [
+    "python",
+    "mysql",
+    "php",
+    "typescript",
+    "vue.js"
+   ],
+   "topics": [
+    "education",
+    "web",
+    "cloud",
+    "edtech",
+    "UX/UI"
+   ],
+   "categories": [
+    "End user applications",
+    "Web"
+   ],
+   "source": "https://github.com/omegaup",
+   "years": [
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "measured": "2027-01-01T05:17:50.676Z",
+   "prs": {
+    "scope": "org:omegaup",
+    "total": 576,
+    "sampled": 300,
+    "outside": 143,
+    "people": 54,
+    "peopleMerged": 29,
+    "merged": 81,
+    "closed": 15,
+    "open": 47,
+    "silent": 2,
+    "medianDaysToMerge": 7.9
+   }
+  },
+  {
+   "slug": "open-food-facts",
+   "name": "Open Food Facts",
+   "tagline": "Better food choices for your health & the planet",
+   "website": "https://world.openfoodfacts.org/discover",
+   "ideas": "https://wiki.openfoodfacts.org/GSOC/2026_ideas_list",
+   "guide": "https://world.openfoodfacts.org/google-summer-of-code",
+   "aiPolicy": null,
+   "tech": [
+    "python",
+    "javascript",
+    "machine learning",
+    "perl",
+    "flutter"
+   ],
+   "topics": [
+    "open data",
+    "health",
+    "environment",
+    "mobile",
+    "food"
+   ],
+   "categories": [
+    "Science and medicine",
+    "End user applications"
+   ],
+   "source": "https://github.com/openfoodfacts",
+   "years": [
+    2018,
+    2022,
+    2025,
+    2026
+   ],
+   "measured": "2027-01-01T05:18:10.177Z",
+   "prs": {
+    "scope": "org:openfoodfacts",
+    "total": 4396,
+    "sampled": 300,
+    "outside": 81,
+    "people": 28,
+    "peopleMerged": 16,
+    "merged": 56,
+    "closed": 4,
+    "open": 21,
+    "silent": 1,
+    "medianDaysToMerge": 2
+   }
+  },
+  {
+   "slug": "open-genome-informatics",
+   "name": "Open Genome Informatics",
+   "tagline": "Open access genomics and bioinformatics projects",
+   "website": "http://gmod.org/wiki/GSoC",
+   "ideas": "https://gmod.org/wiki/GSOC_Project_Ideas_2026",
+   "guide": "http://gmod.org/wiki/GSoC",
+   "aiPolicy": null,
+   "tech": [
+    "python",
+    "react",
+    "r-project",
+    "graph",
+    "angular"
+   ],
+   "topics": [
+    "genomics",
+    "bioinformatics",
+    "biology",
+    "data discovery"
+   ],
+   "categories": [
+    "Science and medicine",
+    "Artificial Intelligence"
+   ],
+   "source": "http://gmod.org/wiki/Source_Code_Repositories",
+   "years": [
+    2016,
+    2017,
+    2020,
+    2021,
+    2022,
+    2023,
+    2026
+   ],
+   "measured": null,
+   "prs": null
+  },
+  {
+   "slug": "open-healthcare-network",
+   "name": "Open HealthCare Network",
+   "tagline": "Reimagining Healthcare Delivery",
+   "website": "https://ohc.network/",
+   "ideas": "https://github.com/ohcnetwork/care_fe/issues?q=is%3Aissue%20state%3Aopen%20label%3AGSoC",
+   "guide": "https://oss.ohc.network/",
+   "aiPolicy": null,
+   "tech": [
+    "python",
+    "django",
+    "react",
+    "typescript",
+    "NextJs"
+   ],
+   "topics": [
+    "electronic medical records",
+    "Digital Public Goods",
+    "Telemedicine and Remote Care",
+    "AI in Health",
+    "HMIS"
+   ],
+   "categories": [
+    "Science and medicine",
+    "End user applications"
+   ],
+   "source": "https://github.com/ohcnetwork/",
+   "years": [
+    2024,
+    2025,
+    2026
+   ],
+   "measured": "2027-01-01T05:18:50.641Z",
+   "prs": {
+    "scope": "org:ohcnetwork",
+    "total": 1267,
+    "sampled": 300,
+    "outside": 61,
+    "people": 26,
+    "peopleMerged": 11,
+    "merged": 27,
+    "closed": 15,
+    "open": 19,
+    "silent": 7,
+    "medianDaysToMerge": 1.8
+   }
+  },
+  {
+   "slug": "open-robotics",
+   "name": "Open Robotics",
+   "tagline": "Open source robotics and a whole lot more!",
+   "website": "https://www.openrobotics.org/",
+   "ideas": "https://github.com/osrf/osrf_wiki/wiki/GSoC-2026",
+   "guide": "https://github.com/osrf/osrf_wiki/wiki/GSoC-2026#application-template-for-students",
+   "aiPolicy": null,
+   "tech": [
+    "python",
+    "ros",
+    "gazebo",
+    "c++",
+    "Bevy"
+   ],
+   "topics": [
+    "robotics",
+    "simulation",
+    "Hardware Control",
+    "fleet management",
+    "buildfarms"
+   ],
+   "categories": [
+    "End user applications",
+    "Artificial Intelligence"
+   ],
+   "source": "https://github.com/openrobotics",
+   "years": [
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "measured": "2027-01-01T05:18:56.723Z",
+   "prs": {
+    "scope": "org:openrobotics",
+    "total": 85,
+    "sampled": 85,
+    "outside": 77,
+    "people": 14,
+    "peopleMerged": 11,
+    "merged": 55,
+    "closed": 10,
+    "open": 12,
+    "silent": 5,
+    "medianDaysToMerge": 0.4
+   }
+  },
+  {
+   "slug": "open-science-initiative-for-perfusion-imaging",
+   "name": "Open Science Initiative for Perfusion Imaging",
+   "tagline": "Open access resources for perfusion imaging",
+   "website": "https://osipi.ismrm.org/",
+   "ideas": "https://docs.google.com/document/d/e/2PACX-1vTs3n_pm3ZM7t-6rKooThwrBtCRQMCkYJcbIyl0ekhm5O4jBgC0BqdBDFKVUDhDvbFM1ShBoV3Q2pFM/pub",
+   "guide": "https://docs.google.com/document/d/e/2PACX-1vSa8Nvl_Ays9ZL3nYO1UL4hSB9vG2QXfSzWcEaN4jnuWNRJ3Vj58YX0FWI02llw17JaC_jMquAmBoAk/pub",
+   "aiPolicy": null,
+   "tech": [
+    "python",
+    "github"
+   ],
+   "topics": [
+    "artificial intelligence",
+    "data visualization",
+    "data analysis",
+    "medical imaging",
+    "reproducible science"
+   ],
+   "categories": [
+    "Science and medicine"
+   ],
+   "source": "https://github.com/OSIPI",
+   "years": [
+    2024,
+    2025,
+    2026
+   ],
+   "measured": "2027-01-01T05:19:02.865Z",
+   "prs": {
+    "scope": "org:OSIPI",
+    "total": 77,
+    "sampled": 77,
+    "outside": 42,
+    "people": 22,
+    "peopleMerged": 10,
+    "merged": 23,
+    "closed": 6,
+    "open": 13,
+    "silent": 3,
+    "medianDaysToMerge": 1.4
+   }
+  },
+  {
+   "slug": "open-science-labs",
+   "name": "Open Science Labs",
+   "tagline": "The community open to science and technology.",
+   "website": "https://opensciencelabs.org",
+   "ideas": "https://opensciencelabs.org/opportunities/gsoc/project-ideas",
+   "guide": "https://opensciencelabs.org/opportunities/gsoc/guides/contributor/",
+   "aiPolicy": null,
+   "tech": [
+    "python",
+    "javascript",
+    "llvm",
+    "c++",
+    "docker"
+   ],
+   "topics": [
+    "web",
+    "ai",
+    "devops",
+    "devtools",
+    "open-science"
+   ],
+   "categories": [
+    "Science and medicine",
+    "Development tools"
+   ],
+   "source": "https://github.com/OpenScienceLabs",
+   "years": [
+    2025,
+    2026
+   ],
+   "measured": "2027-01-01T05:19:09.517Z",
+   "prs": {
+    "scope": "org:OpenScienceLabs",
+    "total": 50,
+    "sampled": 50,
+    "outside": 22,
+    "people": 10,
+    "peopleMerged": 1,
+    "merged": 1,
+    "closed": 6,
+    "open": 15,
+    "silent": 1,
+    "medianDaysToMerge": 0.4
+   }
+  },
+  {
+   "slug": "open-technologies-alliance-gfoss",
+   "name": "Open Technologies Alliance - GFOSS",
+   "tagline": "Promote Open Standards and Open Source",
+   "website": "http://www.gfoss.eu",
+   "ideas": "https://ellak.gr/wiki/index.php?title=Google_Summer_of_Code_2026_proposed_ideas",
+   "guide": "https://ellak.gr/wiki/index.php?title=Google_Summer_of_Code_2026_proposed_ideas",
+   "aiPolicy": null,
+   "tech": [
+    "javascript",
+    "c/c++",
+    "nodejs",
+    "python 3",
+    "Machine Learning (ML)"
+   ],
+   "topics": [
+    "web",
+    "robotics",
+    "open hardware",
+    "c++",
+    "Artificial Inteligence"
+   ],
+   "categories": [
+    "Science and medicine",
+    "Development tools",
+    "Artificial Intelligence"
+   ],
+   "source": "https://github.com/eellak",
+   "years": [
+    2017,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "measured": "2027-01-01T05:19:27.696Z",
+   "prs": {
+    "scope": "org:eellak",
+    "total": 166,
+    "sampled": 166,
+    "outside": 24,
+    "people": 8,
+    "peopleMerged": 1,
+    "merged": 1,
+    "closed": 14,
+    "open": 9,
+    "silent": 3,
+    "medianDaysToMerge": 35.3
+   }
+  },
+  {
+   "slug": "open-transit-software-foundation",
+   "name": "Open Transit Software Foundation",
+   "tagline": "Help make public transit better",
+   "website": "https://opentransitsoftwarefoundation.org",
+   "ideas": "https://opentransitsoftwarefoundation.org/2026/01/google-summer-of-code-2026-project-ideas/",
+   "guide": "https://opentransitsoftwarefoundation.org/2024/02/how-to-craft-a-successful-gsoc-proposal/",
+   "aiPolicy": null,
+   "tech": [
+    "android",
+    "java",
+    "golang",
+    "docker",
+    "ios"
+   ],
+   "topics": [
+    "apps",
+    "Transit",
+    "travel",
+    "bus"
+   ],
+   "categories": [
+    "End user applications",
+    "Web"
+   ],
+   "source": "https://github.com/onebusaway",
+   "years": [
+    2024,
+    2025,
+    2026
+   ],
+   "measured": "2027-01-01T05:19:46.256Z",
+   "prs": {
+    "scope": "org:onebusaway",
+    "total": 3148,
+    "sampled": 300,
+    "outside": 170,
+    "people": 47,
+    "peopleMerged": 44,
+    "merged": 147,
+    "closed": 10,
+    "open": 13,
+    "silent": 0,
+    "medianDaysToMerge": 1
+   }
+  },
+  {
+   "slug": "openafs",
+   "name": "OpenAFS",
+   "tagline": "An open source distributed filesystem.",
+   "website": "https://www.openafs.org",
+   "ideas": "https://www.openafs.org/gsoc/project-ideas.html",
+   "guide": "https://www.openafs.org/gsoc.html",
+   "aiPolicy": null,
+   "tech": [
+    "c",
+    "python",
+    "javascript",
+    "git",
+    "tcp/udp"
+   ],
+   "topics": [
+    "testing",
+    "kernel",
+    "network",
+    "storage",
+    "filesystems"
+   ],
+   "categories": [
+    "Operating systems",
+    "Infrastructure and cloud"
+   ],
+   "source": "https://git.openafs.org/?p=openafs.git;a=summary",
+   "years": [
+    2022,
+    2025,
+    2026
+   ],
+   "measured": null,
+   "prs": null
+  },
+  {
+   "slug": "openastronomy",
+   "name": "OpenAstronomy",
+   "tagline": "Look at the Universe with the power of Open Source",
+   "website": "https://openastronomy.org/",
+   "ideas": "https://openastronomy.org/gsoc/gsoc2026/#/projects",
+   "guide": "https://openastronomy.org/gsoc/contributor_guidelines.html",
+   "aiPolicy": null,
+   "tech": [
+    "c",
+    "python",
+    "c++",
+    "julia"
+   ],
+   "topics": [
+    "image processing",
+    "astronomy",
+    "data analysis",
+    "solar physics",
+    "high energy astrophysics"
+   ],
+   "categories": [
+    "Science and medicine"
+   ],
+   "source": "http://openastronomy.org/members/",
+   "years": [
+    2016,
+    2017,
+    2018,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "measured": null,
+   "prs": null
+  },
+  {
+   "slug": "openelis-global",
+   "name": "OpenELIS Global",
+   "tagline": "Empowering  labs to Ensure Quality Health Care",
+   "website": "https://openelis-global.org/",
+   "ideas": "https://uwdigi.atlassian.net/wiki/spaces/OG/pages/931594241/GSoC+2026",
+   "guide": "https://uwdigi.atlassian.net/wiki/spaces/OG/pages/245694473/GSoC+Guidelines+for+Students",
+   "aiPolicy": null,
+   "tech": [
+    "postgresql",
+    "javascript",
+    "java",
+    "react",
+    "spring"
+   ],
+   "topics": [
+    "Health Care",
+    "Laboratory Information System"
+   ],
+   "categories": [
+    "Science and medicine"
+   ],
+   "source": "https://github.com/I-TECH-UW/OpenELIS-Global-2",
+   "years": [
+    2024,
+    2025,
+    2026
+   ],
+   "measured": "2027-01-01T05:35:31.126Z",
+   "prs": {
+    "scope": "repo:DIGI-UW/OpenELIS-Global-2",
+    "total": 1081,
+    "sampled": 300,
+    "outside": 107,
+    "people": 42,
+    "peopleMerged": 36,
+    "merged": 68,
+    "closed": 11,
+    "open": 28,
+    "silent": 7,
+    "medianDaysToMerge": 11.9
+   }
+  },
+  {
+   "slug": "openmrs",
+   "name": "OpenMRS",
+   "tagline": "Write Code, Save Lives.",
+   "website": "https://openmrs.org/",
+   "ideas": "https://openmrs.atlassian.net/wiki/spaces/RES/pages/752844801/Summer+of+Code+2026",
+   "guide": "https://wiki.openmrs.org/display/RES/GSoC+-+Proposal+Guidelines",
+   "aiPolicy": null,
+   "tech": [
+    "mysql",
+    "javascript",
+    "java",
+    "reactjs",
+    "fhir"
+   ],
+   "topics": [
+    "platform",
+    "frontend",
+    "Electronic Medical Record System",
+    "QA automation"
+   ],
+   "categories": [
+    "Science and medicine",
+    "End user applications"
+   ],
+   "source": "https://github.com/openmrs",
+   "years": [
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "measured": "2027-01-01T05:20:23.651Z",
+   "prs": {
+    "scope": "org:openmrs",
+    "total": 3497,
+    "sampled": 300,
+    "outside": 85,
+    "people": 44,
+    "peopleMerged": 9,
+    "merged": 14,
+    "closed": 9,
+    "open": 62,
+    "silent": 0,
+    "medianDaysToMerge": 7
+   }
+  },
+  {
+   "slug": "openms-inc",
+   "name": "OpenMS Inc",
+   "tagline": "Advancing Algorithms & AI for Biomedical Insights",
+   "website": "https://OpenMS.org",
+   "ideas": "https://openms.de/news/gsoc2026/",
+   "guide": "https://openms.de/news/gsoc2026/",
+   "aiPolicy": null,
+   "tech": [
+    "python",
+    "cython",
+    "c++",
+    "pytorch",
+    "Streamlit"
+   ],
+   "topics": [
+    "open science",
+    "deep learning",
+    "algorithms",
+    "mass spectrometry",
+    "webdev"
+   ],
+   "categories": [
+    "Science and medicine",
+    "Data"
+   ],
+   "source": "https://github.com/OpenMS/OpenMS",
+   "years": [
+    2026
+   ],
+   "measured": "2027-01-01T05:20:42.602Z",
+   "prs": {
+    "scope": "repo:OpenMS/OpenMS",
+    "total": 895,
+    "sampled": 300,
+    "outside": 261,
+    "people": 17,
+    "peopleMerged": 8,
+    "merged": 210,
+    "closed": 41,
+    "open": 10,
+    "silent": 1,
+    "medianDaysToMerge": 0.6
+   }
+  },
+  {
+   "slug": "openstreetmap",
+   "name": "OpenStreetMap",
+   "tagline": "Create and distribute free geodata for the world",
+   "website": "https://www.openstreetmap.org/",
+   "ideas": "https://wiki.openstreetmap.org/wiki/Google_Summer_of_Code/2026/Project_ideas",
+   "guide": "https://wiki.openstreetmap.org/wiki/Google_Summer_of_Code/2026",
+   "aiPolicy": null,
+   "tech": [
+    "python",
+    "javascript",
+    "c++",
+    "docker",
+    "glTF"
+   ],
+   "topics": [
+    "databases",
+    "web",
+    "routing",
+    "ui",
+    "geodata"
+   ],
+   "categories": [
+    "Data",
+    "End user applications"
+   ],
+   "source": "https://github.com/openstreetmap/",
+   "years": [
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "measured": "2027-01-01T05:21:01.139Z",
+   "prs": {
+    "scope": "org:openstreetmap",
+    "total": 1218,
+    "sampled": 300,
+    "outside": 113,
+    "people": 60,
+    "peopleMerged": 26,
+    "merged": 51,
+    "closed": 31,
+    "open": 31,
+    "silent": 3,
+    "medianDaysToMerge": 1.2
+   }
+  },
+  {
+   "slug": "opensuse-project",
+   "name": "openSUSE Project",
+   "tagline": "Makers' choice for sysadmins, developers & users",
+   "website": "https://get.opensuse.org/",
+   "ideas": "https://github.com/openSUSE/mentoring/issues",
+   "guide": "https://github.com/openSUSE/mentoring/wiki/Contributor-Guidance-for-Google-Summer-of-Code",
+   "aiPolicy": null,
+   "tech": [
+    "python",
+    "c/c++",
+    "go",
+    "ruby",
+    "reactjs javascript"
+   ],
+   "topics": [
+    "AIML",
+    "operating system developer tools",
+    "containers kubernetes",
+    "Security Cryptography",
+    "systems management"
+   ],
+   "categories": [
+    "Operating systems",
+    "Development tools"
+   ],
+   "source": "https://github.com/openSUSE",
+   "years": [
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "measured": "2027-01-01T05:21:20.392Z",
+   "prs": {
+    "scope": "org:openSUSE",
+    "total": 3172,
+    "sampled": 300,
+    "outside": 78,
+    "people": 47,
+    "peopleMerged": 28,
+    "merged": 48,
+    "closed": 12,
+    "open": 18,
+    "silent": 13,
+    "medianDaysToMerge": 0.9
+   }
+  },
+  {
+   "slug": "openvino-toolkit",
+   "name": "OpenVINO Toolkit",
+   "tagline": "Make AI inference faster and easier to deploy!",
+   "website": "https://docs.openvino.ai/",
+   "ideas": "https://github.com/openvinotoolkit/openvino/wiki/Google-Summer-Of-Code#project-ideas-for-2026",
+   "guide": "https://github.com/openvinotoolkit/openvino/wiki/Google-Summer-Of-Code#application-template",
+   "aiPolicy": null,
+   "tech": [
+    "python",
+    "c++",
+    "arm",
+    "x86"
+   ],
+   "topics": [
+    "ai",
+    "inference",
+    "gen ai",
+    "Agentic AI",
+    "Model Serving"
+   ],
+   "categories": [
+    "Development tools",
+    "Artificial Intelligence"
+   ],
+   "source": "https://github.com/openvinotoolkit",
+   "years": [
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "measured": "2027-01-01T05:21:38.204Z",
+   "prs": {
+    "scope": "org:openvinotoolkit",
+    "total": 4497,
+    "sampled": 300,
+    "outside": 230,
+    "people": 128,
+    "peopleMerged": 64,
+    "merged": 105,
+    "closed": 30,
+    "open": 95,
+    "silent": 50,
+    "medianDaysToMerge": 5.9
+   }
+  },
+  {
+   "slug": "openwisp",
+   "name": "OpenWISP",
+   "tagline": "The Hackable Network Management System",
+   "website": "https://openwisp.org",
+   "ideas": "https://openwisp.io/docs/dev/developer/gsoc-ideas-2026.html",
+   "guide": "https://openwisp.io/docs/developer/contributing.html",
+   "aiPolicy": null,
+   "tech": [
+    "python",
+    "javascript",
+    "django",
+    "lua",
+    "openwrt"
+   ],
+   "topics": [
+    "networking",
+    "network management system",
+    "wifi",
+    "vpn",
+    "sdn"
+   ],
+   "categories": [
+    "End user applications",
+    "Web"
+   ],
+   "source": "https://github.com/openwisp",
+   "years": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "measured": "2027-01-01T05:21:56.875Z",
+   "prs": {
+    "scope": "org:openwisp",
+    "total": 1114,
+    "sampled": 300,
+    "outside": 71,
+    "people": 52,
+    "peopleMerged": 17,
+    "merged": 20,
+    "closed": 26,
+    "open": 25,
+    "silent": 0,
+    "medianDaysToMerge": 9.6
+   }
+  },
+  {
+   "slug": "oppia-foundation",
+   "name": "Oppia Foundation",
+   "tagline": "Free platform for interactive, tutor-like lessons",
+   "website": "https://www.oppia.org",
+   "ideas": "https://github.com/oppia/oppia/wiki/Google-Summer-of-Code-2026",
+   "guide": "https://github.com/oppia/oppia/wiki/Google-Summer-of-Code-2026#getting-started",
+   "aiPolicy": null,
+   "tech": [
+    "python",
+    "google app engine",
+    "angular",
+    "typescript",
+    "Apache Beam"
+   ],
+   "topics": [
+    "education",
+    "web",
+    "ai",
+    "nonprofit",
+    "social impact"
+   ],
+   "categories": [
+    "End user applications",
+    "Artificial Intelligence"
+   ],
+   "source": "https://github.com/oppia/oppia",
+   "years": [
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "measured": "2027-01-01T05:22:15.705Z",
+   "prs": {
+    "scope": "repo:oppia/oppia",
+    "total": 549,
+    "sampled": 300,
+    "outside": 213,
+    "people": 102,
+    "peopleMerged": 33,
+    "merged": 64,
+    "closed": 101,
+    "open": 48,
+    "silent": 0,
+    "medianDaysToMerge": 17.6
+   }
+  },
+  {
+   "slug": "osgeo-open-source-geospatial-foundation",
+   "name": "OSGeo (Open Source Geospatial Foundation)",
+   "tagline": "The Open Source Geospatial Foundation",
+   "website": "https://www.osgeo.org/",
+   "ideas": "https://wiki.osgeo.org/wiki/Google_Summer_of_Code_2026_Ideas",
+   "guide": "https://wiki.osgeo.org/wiki/Google_Summer_of_Code_Recommendations_for_Students",
+   "aiPolicy": null,
+   "tech": [
+    "c",
+    "python",
+    "javascript",
+    "java",
+    "c++"
+   ],
+   "topics": [
+    "open science",
+    "gis",
+    "citizen science",
+    "geolocation",
+    "mapping"
+   ],
+   "categories": [
+    "End user applications",
+    "Other"
+   ],
+   "source": "https://github.com/OSGeo",
+   "years": [
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "measured": "2027-01-01T05:22:34.409Z",
+   "prs": {
+    "scope": "org:OSGeo",
+    "total": 1127,
+    "sampled": 300,
+    "outside": 143,
+    "people": 62,
+    "peopleMerged": 41,
+    "merged": 94,
+    "closed": 28,
+    "open": 21,
+    "silent": 8,
+    "medianDaysToMerge": 1.7
+   }
+  },
+  {
+   "slug": "owasp-foundation",
+   "name": "OWASP Foundation",
+   "tagline": "No more insecure software.",
+   "website": "https://owasp.org",
+   "ideas": "https://owasp.org/www-community/initiatives/gsoc/gsoc2026ideas",
+   "guide": null,
+   "aiPolicy": null,
+   "tech": [
+    "python",
+    "javascript",
+    "java",
+    "ZAP",
+    "Juice Shop"
+   ],
+   "topics": [
+    "web",
+    "cloud",
+    "application security",
+    "cybersecurity",
+    "DevSecOps"
+   ],
+   "categories": [
+    "Security"
+   ],
+   "source": "https://github.com/owasp",
+   "years": [
+    2016,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "measured": "2027-01-01T05:22:52.549Z",
+   "prs": {
+    "scope": "org:owasp",
+    "total": 5622,
+    "sampled": 300,
+    "outside": 144,
+    "people": 86,
+    "peopleMerged": 56,
+    "merged": 94,
+    "closed": 20,
+    "open": 30,
+    "silent": 15,
+    "medianDaysToMerge": 0.8
+   }
+  },
+  {
+   "slug": "pecan-project",
+   "name": "PEcAn Project",
+   "tagline": "Develop and promote tools for ecosystem modeling",
+   "website": "https://pecanproject.github.io/",
+   "ideas": "https://pecanproject.github.io/gsoc_ideas",
+   "guide": "https://pecanproject.github.io/gsoc",
+   "aiPolicy": null,
+   "tech": [
+    "r",
+    "docker",
+    "api",
+    "geospatial"
+   ],
+   "topics": [
+    "data science",
+    "ecosystem models",
+    "scientific visualization",
+    "climate science",
+    "Ecological Forecasting,"
+   ],
+   "categories": [
+    "Science and medicine",
+    "Data"
+   ],
+   "source": "https://github.com/pecanproject/pecan",
+   "years": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "measured": "2027-01-01T05:23:10.773Z",
+   "prs": {
+    "scope": "repo:pecanproject/pecan",
+    "total": 151,
+    "sampled": 151,
+    "outside": 113,
+    "people": 30,
+    "peopleMerged": 20,
+    "merged": 48,
+    "closed": 24,
+    "open": 41,
+    "silent": 19,
+    "medianDaysToMerge": 8.9
+   }
+  },
+  {
+   "slug": "pharo-consortium",
+   "name": "Pharo Consortium",
+   "tagline": "Modern and immersive programming language",
+   "website": "https://pharo.org/",
+   "ideas": "https://gsoc.pharo.org/ideas",
+   "guide": "https://gsoc.pharo.org/",
+   "aiPolicy": null,
+   "tech": [
+    "git",
+    "smalltalk",
+    "pharo",
+    "spec",
+    "SUnit"
+   ],
+   "topics": [
+    "machine learning",
+    "programming languages",
+    "virtual machines",
+    "Modelling",
+    "Live music"
+   ],
+   "categories": [
+    "Programming languages",
+    "Development tools"
+   ],
+   "source": "https://github.com/pharo-project/pharo",
+   "years": [
+    2017,
+    2019,
+    2021,
+    2023,
+    2025,
+    2026
+   ],
+   "measured": "2027-01-01T05:23:29.831Z",
+   "prs": {
+    "scope": "repo:pharo-project/pharo",
+    "total": 458,
+    "sampled": 250,
+    "outside": 49,
+    "people": 15,
+    "peopleMerged": 9,
+    "merged": 36,
+    "closed": 3,
+    "open": 10,
+    "silent": 2,
+    "medianDaysToMerge": 0.3
+   }
+  },
+  {
+   "slug": "postgresql",
+   "name": "PostgreSQL",
+   "tagline": "The Most Advanced Open Source Relational Database",
+   "website": "https://postgresql.org",
+   "ideas": "https://wiki.postgresql.org/wiki/GSoC_2026",
+   "guide": "https://wiki.postgresql.org/wiki/GSoC",
+   "aiPolicy": null,
+   "tech": [
+    "c",
+    "python",
+    "postgresql",
+    "javascript",
+    "go"
+   ],
+   "topics": [
+    "web",
+    "database",
+    "ui",
+    "sql",
+    "Benchmark"
+   ],
+   "categories": [
+    "Data",
+    "Web"
+   ],
+   "source": "https://git.postgresql.org/gitweb/?p=postgresql.git;a=summary",
+   "years": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "measured": null,
+   "prs": null
+  },
+  {
+   "slug": "precice",
+   "name": "preCICE",
+   "tagline": "The coupling library for multi-physics simulations",
+   "website": "https://precice.org/",
+   "ideas": "https://precice.org/community-contribute-open-projects.html",
+   "guide": "https://precice.org/community-contribute-open-projects.html#google-summer-of-code",
+   "aiPolicy": null,
+   "tech": [
+    "c",
+    "python",
+    "shell",
+    "c++"
+   ],
+   "topics": [
+    "scientific computing",
+    "simulation"
+   ],
+   "categories": [
+    "Science and medicine",
+    "Other"
+   ],
+   "source": "https://github.com/precice/",
+   "years": [
+    2026
+   ],
+   "measured": "2027-01-01T05:23:48.233Z",
+   "prs": {
+    "scope": "org:precice",
+    "total": 141,
+    "sampled": 141,
+    "outside": 63,
+    "people": 28,
+    "peopleMerged": 10,
+    "merged": 32,
+    "closed": 3,
+    "open": 28,
+    "silent": 19,
+    "medianDaysToMerge": 0
+   }
+  },
+  {
+   "slug": "processing-foundation",
+   "name": "Processing Foundation",
+   "tagline": "To empower all people to learn to program",
+   "website": "http://processingfoundation.org",
+   "ideas": "https://github.com/processing/Processing-Foundation-GSoC/wiki/Project-Ideas-List-(GSoC-2026)#project-ideas-list",
+   "guide": "https://github.com/processing/Processing-Foundation-GSoC",
+   "aiPolicy": null,
+   "tech": [
+    "javascript",
+    "java",
+    "typescript",
+    "webgl",
+    "GitHub Actions"
+   ],
+   "topics": [
+    "education",
+    "web",
+    "graphics",
+    "creative coding",
+    "design"
+   ],
+   "categories": [
+    "Programming languages",
+    "Media"
+   ],
+   "source": "https://github.com/processing/",
+   "years": [
+    2020,
+    2021,
+    2022,
+    2023,
+    2025,
+    2026
+   ],
+   "measured": "2027-01-01T05:24:07.233Z",
+   "prs": {
+    "scope": "org:processing",
+    "total": 632,
+    "sampled": 300,
+    "outside": 158,
+    "people": 88,
+    "peopleMerged": 40,
+    "merged": 80,
+    "closed": 22,
+    "open": 56,
+    "silent": 21,
+    "medianDaysToMerge": 3
+   }
+  },
+  {
+   "slug": "project-mesa",
+   "name": "Project Mesa",
+   "tagline": "Mesa: Agent-based modeling in Python 3+",
+   "website": "https://mesa.readthedocs.io/latest/",
+   "ideas": "https://github.com/mesa/mesa/wiki/GSoC-2026-Project-Ideas",
+   "guide": "https://github.com/projectmesa/mesa/wiki/Google-Summer-of-Code-2026",
+   "aiPolicy": null,
+   "tech": [
+    "python",
+    "gis",
+    "object oriented programming",
+    "LLMs",
+    "network topology"
+   ],
+   "topics": [
+    "simulation",
+    "Agent Based Models",
+    "Generative Science"
+   ],
+   "categories": [
+    "Science and medicine",
+    "Artificial Intelligence"
+   ],
+   "source": "https://github.com/projectmesa/mesa",
+   "years": [
+    2024,
+    2025,
+    2026
+   ],
+   "measured": "2027-01-01T05:35:49.630Z",
+   "prs": {
+    "scope": "repo:mesa/mesa",
+    "total": 675,
+    "sampled": 258,
+    "outside": 237,
+    "people": 59,
+    "peopleMerged": 45,
+    "merged": 168,
+    "closed": 69,
+    "open": 0,
+    "silent": 0,
+    "medianDaysToMerge": 1.1
+   }
+  },
+  {
+   "slug": "python-software-foundation",
+   "name": "Python Software Foundation",
+   "tagline": "A programming language used for science & more",
+   "website": "https://python-gsoc.org/",
+   "ideas": "https://python-gsoc.org/ideas.html",
+   "guide": "https://python-gsoc.org/index.html#gettingstarted",
+   "aiPolicy": null,
+   "tech": [
+    "python",
+    "javascript"
+   ],
+   "topics": [
+    "security",
+    "visualization",
+    "compiler",
+    "modeling",
+    "Backup"
+   ],
+   "categories": [
+    "End user applications",
+    "Programming languages"
+   ],
+   "source": "https://python-gsoc.org/ideas.html",
+   "years": [
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "measured": null,
+   "prs": null
+  },
+  {
+   "slug": "qc-devs",
+   "name": "QC-Devs",
+   "tagline": "Sustainable software for quantum chemistry & more",
+   "website": "https://qcdevs.org/",
+   "ideas": "https://qcdevs.org/join/qcdevs_gsoc/",
+   "guide": "https://qcdevs.org/join/qcdevs_gsoc/#contributor-guidance",
+   "aiPolicy": null,
+   "tech": [
+    "python",
+    "github",
+    "c++",
+    "julia",
+    "jupyter"
+   ],
+   "topics": [
+    "data science",
+    "scientific visualization",
+    "quantum chemistry",
+    "Computational Science",
+    "numerical algorithms"
+   ],
+   "categories": [
+    "Science and medicine",
+    "Data"
+   ],
+   "source": "https://github.com/theochem",
+   "years": [
+    2024,
+    2025,
+    2026
+   ],
+   "measured": "2027-01-01T05:24:43.954Z",
+   "prs": {
+    "scope": "org:theochem",
+    "total": 212,
+    "sampled": 158,
+    "outside": 151,
+    "people": 20,
+    "peopleMerged": 9,
+    "merged": 45,
+    "closed": 28,
+    "open": 78,
+    "silent": 67,
+    "medianDaysToMerge": 3.3
+   }
+  },
+  {
+   "slug": "qemu",
+   "name": "QEMU",
+   "tagline": "Open source machine emulator and virtualizer",
+   "website": "https://qemu.org/",
+   "ideas": "https://wiki.qemu.org/Google_Summer_of_Code_2026",
+   "guide": "https://wiki.qemu.org/Google_Summer_of_Code_2026",
+   "aiPolicy": null,
+   "tech": [
+    "c",
+    "python",
+    "linux",
+    "rust"
+   ],
+   "topics": [
+    "systems programming",
+    "kernel",
+    "compiler",
+    "emulator",
+    "hypervisor"
+   ],
+   "categories": [
+    "Infrastructure and cloud",
+    "Development tools"
+   ],
+   "source": "https://gitlab.com/qemu-project/qemu",
+   "years": [
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2025,
+    2026
+   ],
+   "measured": null,
+   "prs": null
+  },
+  {
+   "slug": "qubes-os-f3",
+   "name": "Qubes OS",
+   "tagline": "A reasonably secure operating system",
+   "website": "https://qubes-os.org",
+   "ideas": "https://doc.qubes-os.org/en/latest/developer/general/gsoc.html#project-ideas",
+   "guide": "https://doc.qubes-os.org/en/latest/developer/general/gsoc.html#information-for-students",
+   "aiPolicy": null,
+   "tech": [
+    "c",
+    "python",
+    "xen"
+   ],
+   "topics": [
+    "security",
+    "privacy",
+    "OS"
+   ],
+   "categories": [
+    "Operating systems",
+    "Security"
+   ],
+   "source": "https://github.com/QubesOS/",
+   "years": [
+    2017,
+    2020,
+    2021,
+    2026
+   ],
+   "measured": "2027-01-01T05:25:03.780Z",
+   "prs": {
+    "scope": "org:QubesOS",
+    "total": 782,
+    "sampled": 300,
+    "outside": 214,
+    "people": 31,
+    "peopleMerged": 17,
+    "merged": 102,
+    "closed": 16,
+    "open": 96,
+    "silent": 39,
+    "medianDaysToMerge": 7.7
+   }
+  },
+  {
+   "slug": "r-project-for-statistical-computing",
+   "name": "R project for statistical computing",
+   "tagline": "R software for statistical computing & graphics",
+   "website": "https://www.r-project.org/",
+   "ideas": "https://github.com/rstats-gsoc/gsoc2026/wiki/table-of-proposed-coding-projects",
+   "guide": "https://github.com/rstats-gsoc/gsoc2022/wiki",
+   "aiPolicy": null,
+   "tech": [
+    "c",
+    "javascript",
+    "c++",
+    "r-project",
+    "fortran"
+   ],
+   "topics": [
+    "visualization",
+    "machine learning",
+    "data science",
+    "graphics",
+    "statistics"
+   ],
+   "categories": [
+    "Science and medicine",
+    "Data"
+   ],
+   "source": "https://cran.r-project.org/",
+   "years": [
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "measured": null,
+   "prs": null
+  },
+  {
+   "slug": "rizin",
+   "name": "Rizin",
+   "tagline": "Rizin reverse engineering framework and toolset",
+   "website": "https://rizin.re",
+   "ideas": "https://rizin.re/gsoc/2026/#project-ideas",
+   "guide": "https://rizin.re/gsoc/2026",
+   "aiPolicy": null,
+   "tech": [
+    "c",
+    "python",
+    "go",
+    "c++",
+    "qt"
+   ],
+   "topics": [
+    "reverse engineering",
+    "computer security",
+    "debugging",
+    "emulation",
+    "disassembly"
+   ],
+   "categories": [
+    "Security"
+   ],
+   "source": "https://github.com/rizinorg",
+   "years": [
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "measured": "2027-01-01T05:25:22.149Z",
+   "prs": {
+    "scope": "org:rizinorg",
+    "total": 784,
+    "sampled": 300,
+    "outside": 241,
+    "people": 55,
+    "peopleMerged": 20,
+    "merged": 109,
+    "closed": 26,
+    "open": 106,
+    "silent": 66,
+    "medianDaysToMerge": 2
+   }
+  },
+  {
+   "slug": "rocketchat",
+   "name": "rocket.chat",
+   "tagline": "Open source communications platform for the AI age",
+   "website": "https://github.com/RocketChat",
+   "ideas": "https://github.com/RocketChat/google-summer-of-code/blob/main/google-summer-of-code-2026.md#-project-ideas",
+   "guide": "https://github.com/RocketChat/google-summer-of-code/blob/main/google-summer-of-code-2026.md#how-to-apply",
+   "aiPolicy": null,
+   "tech": [
+    "javascript",
+    "typescript",
+    "node",
+    "LLM",
+    "generative ai"
+   ],
+   "topics": [
+    "communications",
+    "messaging",
+    "group chat",
+    "Team Collaboration",
+    "Chat platform"
+   ],
+   "categories": [
+    "Social and communication",
+    "Artificial Intelligence"
+   ],
+   "source": "https://github.com/RocketChat/Rocket.Chat",
+   "years": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "measured": "2027-01-01T05:25:40.203Z",
+   "prs": {
+    "scope": "repo:RocketChat/Rocket.Chat",
+    "total": 2011,
+    "sampled": 300,
+    "outside": 116,
+    "people": 64,
+    "peopleMerged": 4,
+    "merged": 20,
+    "closed": 12,
+    "open": 84,
+    "silent": 0,
+    "medianDaysToMerge": 0.7
+   }
+  },
+  {
+   "slug": "rtems-project",
+   "name": "RTEMS Project",
+   "tagline": "A real-time operating system for Earth & Space",
+   "website": "https://www.rtems.org/",
+   "ideas": "https://projects.rtems.org/gsoc/",
+   "guide": "https://projects.rtems.org/gsoc/",
+   "aiPolicy": null,
+   "tech": [
+    "python",
+    "c/c++",
+    "assembly",
+    "posix"
+   ],
+   "topics": [
+    "kernel",
+    "embedded",
+    "real-time",
+    "multicore",
+    "rtos"
+   ],
+   "categories": [
+    "Operating systems",
+    "Science and medicine"
+   ],
+   "source": "https://gitlab.rtems.org/rtems/",
+   "years": [
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "measured": null,
+   "prs": null
+  },
+  {
+   "slug": "ruby",
+   "name": "Ruby",
+   "tagline": "Ruby is an object-oriented programming language",
+   "website": "https://www.ruby-lang.org/",
+   "ideas": "https://github.com/rubygsoc/rubygsoc/wiki/Ideas-List-(2026)",
+   "guide": "https://github.com/rubygsoc/rubygsoc/wiki/Getting-Involved",
+   "aiPolicy": null,
+   "tech": [
+    "c",
+    "java",
+    "ruby on rails",
+    "ruby",
+    "rubygems"
+   ],
+   "topics": [
+    "security",
+    "web",
+    "cloud",
+    "server",
+    "application"
+   ],
+   "categories": [
+    "Programming languages",
+    "Web"
+   ],
+   "source": "https://github.com/ruby",
+   "years": [
+    2016,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2026
+   ],
+   "measured": "2027-01-01T05:25:59.578Z",
+   "prs": {
+    "scope": "org:ruby",
+    "total": 5240,
+    "sampled": 300,
+    "outside": 102,
+    "people": 49,
+    "peopleMerged": 30,
+    "merged": 64,
+    "closed": 10,
+    "open": 28,
+    "silent": 17,
+    "medianDaysToMerge": 1.4
+   }
+  },
+  {
+   "slug": "sagemath",
+   "name": "SageMath",
+   "tagline": "Open-source mathematics software system",
+   "website": "https://www.sagemath.org",
+   "ideas": "https://wiki.sagemath.org/GSoC/2026",
+   "guide": "https://wiki.sagemath.org/GSoC/Contributors",
+   "aiPolicy": null,
+   "tech": [
+    "python",
+    "cython"
+   ],
+   "topics": [
+    "mathematics",
+    "education",
+    "research"
+   ],
+   "categories": [
+    "Science and medicine"
+   ],
+   "source": "https://git.sagemath.org/sage.git/",
+   "years": [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "measured": null,
+   "prs": null
+  },
+  {
+   "slug": "scummvm",
+   "name": "ScummVM",
+   "tagline": "Adventure and RPG preservation project",
+   "website": "https://www.scummvm.org/",
+   "ideas": "https://www.scummvm.org/gsoc-2026-ideas",
+   "guide": "https://wiki.scummvm.org/index.php/GSoC_Application",
+   "aiPolicy": null,
+   "tech": [
+    "python",
+    "opengl",
+    "c++",
+    "assembly",
+    "sdl"
+   ],
+   "topics": [
+    "games",
+    "game engines",
+    "software preservation",
+    "software archeology"
+   ],
+   "categories": [
+    "End user applications",
+    "Media"
+   ],
+   "source": "https://github.com/scummvm/",
+   "years": [
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "measured": "2027-01-01T05:26:17.717Z",
+   "prs": {
+    "scope": "org:scummvm",
+    "total": 290,
+    "sampled": 272,
+    "outside": 212,
+    "people": 79,
+    "peopleMerged": 57,
+    "merged": 145,
+    "closed": 36,
+    "open": 31,
+    "silent": 14,
+    "medianDaysToMerge": 1
+   }
+  },
+  {
+   "slug": "st-jude-childrens-research-hospital-ai",
+   "name": "St. Jude Children's Research Hospital",
+   "tagline": "Find cures. Saving children.",
+   "website": "https://stjude.org",
+   "ideas": "https://gist.github.com/claymcleod/ee8e62831a4975cba2032d888bb52080",
+   "guide": "https://gist.github.com/claymcleod/ee8e62831a4975cba2032d888bb52080",
+   "aiPolicy": null,
+   "tech": [
+    "python",
+    "rust",
+    "simd",
+    "WDL"
+   ],
+   "topics": [
+    "programming languages",
+    "genomics",
+    "developer tools",
+    "cloud"
+   ],
+   "categories": [
+    "Science and medicine",
+    "Programming languages"
+   ],
+   "source": "https://github.com/stjude-rust-labs",
+   "years": [
+    2025,
+    2026
+   ],
+   "measured": "2027-01-01T05:26:36.096Z",
+   "prs": {
+    "scope": "org:stjude-rust-labs",
+    "total": 341,
+    "sampled": 292,
+    "outside": 45,
+    "people": 21,
+    "peopleMerged": 13,
+    "merged": 26,
+    "closed": 8,
+    "open": 11,
+    "silent": 7,
+    "medianDaysToMerge": 2
+   }
+  },
+  {
+   "slug": "stdlib",
+   "name": "stdlib",
+   "tagline": "The fundamental numerical library for JavaScript",
+   "website": "https://stdlib.io",
+   "ideas": "https://github.com/stdlib-js/google-summer-of-code/blob/main/ideas.md",
+   "guide": "https://github.com/stdlib-js/google-summer-of-code",
+   "aiPolicy": null,
+   "tech": [
+    "c",
+    "javascript",
+    "node.js",
+    "typescript",
+    "webassembly"
+   ],
+   "topics": [
+    "mathematics",
+    "web",
+    "scientific computing",
+    "numerical computing",
+    "statistics"
+   ],
+   "categories": [
+    "Science and medicine",
+    "Data"
+   ],
+   "source": "https://github.com/stdlib-js/stdlib",
+   "years": [
+    2024,
+    2025,
+    2026
+   ],
+   "measured": "2027-01-01T05:26:54.703Z",
+   "prs": {
+    "scope": "repo:stdlib-js/stdlib",
+    "total": 2166,
+    "sampled": 300,
+    "outside": 121,
+    "people": 37,
+    "peopleMerged": 28,
+    "merged": 85,
+    "closed": 3,
+    "open": 33,
+    "silent": 2,
+    "medianDaysToMerge": 0.7
+   }
+  },
+  {
+   "slug": "stear-group",
+   "name": "Ste||ar group",
+   "tagline": "Shaping a Scalable Future",
+   "website": "http://stellar-group.org/",
+   "ideas": "https://github.com/STEllAR-GROUP/hpx/wiki/Google-Summer-of-Code-(GSoC)-2026#2026-hpx-project-ideas",
+   "guide": "https://github.com/STEllAR-GROUP/hpx/wiki/GSoC-Submission-Template",
+   "aiPolicy": null,
+   "tech": [
+    "c++",
+    "hpc"
+   ],
+   "topics": [
+    "library",
+    "optimization",
+    "parallel algorithms",
+    "hpx",
+    "application"
+   ],
+   "categories": [
+    "Science and medicine",
+    "Programming languages"
+   ],
+   "source": "https://github.com/STEllAR-GROUP/hpx",
+   "years": [
+    2017,
+    2018,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "measured": "2027-01-01T05:27:06.696Z",
+   "prs": {
+    "scope": "org:STEllAR-GROUP",
+    "total": 48,
+    "sampled": 48,
+    "outside": 2,
+    "people": 1,
+    "peopleMerged": 1,
+    "merged": 1,
+    "closed": 0,
+    "open": 1,
+    "silent": 1,
+    "medianDaysToMerge": 0.1
+   }
+  },
+  {
+   "slug": "stichting-su2",
+   "name": "Stichting SU2",
+   "tagline": "Computational Fluid Dynamics and Optimization",
+   "website": "https://su2foundation.org",
+   "ideas": "https://su2code.github.io/gsoc/Introduction/",
+   "guide": "https://su2code.github.io/gsoc/Participation/",
+   "aiPolicy": null,
+   "tech": [
+    "python",
+    "c++"
+   ],
+   "topics": [
+    "aerodynamics",
+    "Computational Fluid Dynamics",
+    "Multi-Disciplinary Optimization",
+    "Adjoint Design Optimization",
+    "Fluid Dynamics"
+   ],
+   "categories": [
+    "Science and medicine",
+    "End user applications"
+   ],
+   "source": "https://github.com/su2code/SU2",
+   "years": [
+    2024,
+    2025,
+    2026
+   ],
+   "measured": "2027-01-01T05:27:24.831Z",
+   "prs": {
+    "scope": "repo:su2code/SU2",
+    "total": 152,
+    "sampled": 152,
+    "outside": 147,
+    "people": 27,
+    "peopleMerged": 16,
+    "merged": 88,
+    "closed": 31,
+    "open": 28,
+    "silent": 5,
+    "medianDaysToMerge": 14.7
+   }
+  },
+  {
+   "slug": "submitty",
+   "name": "Submitty",
+   "tagline": "Homework Autograding and Course Management Tools",
+   "website": "https://submitty.org",
+   "ideas": "https://submitty.org/developer/getting_started/project_ideas",
+   "guide": "https://submitty.org/developer/google_summer_of_code/GSoC_application",
+   "aiPolicy": null,
+   "tech": [
+    "python",
+    "postgresql",
+    "javascript",
+    "c++",
+    "php"
+   ],
+   "topics": [
+    "education",
+    "visualization",
+    "web",
+    "privacy/security",
+    "communication"
+   ],
+   "categories": [
+    "End user applications",
+    "Web"
+   ],
+   "source": "https://github.com/Submitty",
+   "years": [
+    2018,
+    2019,
+    2020,
+    2022,
+    2023,
+    2024,
+    2026
+   ],
+   "measured": "2027-01-01T05:27:44.350Z",
+   "prs": {
+    "scope": "org:Submitty",
+    "total": 416,
+    "sampled": 300,
+    "outside": 146,
+    "people": 69,
+    "peopleMerged": 25,
+    "merged": 53,
+    "closed": 48,
+    "open": 45,
+    "silent": 5,
+    "medianDaysToMerge": 8.7
+   }
+  },
+  {
+   "slug": "sugar-labs",
+   "name": "Sugar Labs",
+   "tagline": "Learning software for children",
+   "website": "https://sugarlabs.org",
+   "ideas": "https://github.com/sugarlabs/GSoC/blob/master/Ideas-2026.md",
+   "guide": "https://github.com/sugarlabs/GSoC",
+   "aiPolicy": null,
+   "tech": [
+    "python",
+    "gtk",
+    "typescript",
+    "javascipt",
+    "LLM"
+   ],
+   "topics": [
+    "education",
+    "programming languages",
+    "games",
+    "desktop",
+    "generative AI"
+   ],
+   "categories": [
+    "End user applications",
+    "Programming languages"
+   ],
+   "source": "https://github.com/sugarlabs",
+   "years": [
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "measured": "2027-01-01T05:28:02.918Z",
+   "prs": {
+    "scope": "org:sugarlabs",
+    "total": 1999,
+    "sampled": 300,
+    "outside": 290,
+    "people": 119,
+    "peopleMerged": 89,
+    "merged": 195,
+    "closed": 44,
+    "open": 51,
+    "silent": 4,
+    "medianDaysToMerge": 5.8
+   }
+  },
+  {
+   "slug": "sw360",
+   "name": "SW360",
+   "tagline": "Software supply chain management done right !",
+   "website": "https://eclipse.dev/sw360/",
+   "ideas": "https://eclipse.dev/sw360/gsoc/gsoc-projects-2026/",
+   "guide": "https://eclipse.dev/sw360/docs/development/",
+   "aiPolicy": null,
+   "tech": [
+    "java",
+    "react",
+    "couchdb",
+    "SpringBoot"
+   ],
+   "topics": [
+    "license compliance",
+    "compliance automation",
+    "SBOM",
+    "component repository",
+    "vulnerabilities management"
+   ],
+   "categories": [
+    "Web",
+    "Security"
+   ],
+   "source": "https://github.com/eclipse-sw360/sw360",
+   "years": [
+    2025,
+    2026
+   ],
+   "measured": "2027-01-01T05:28:21.570Z",
+   "prs": {
+    "scope": "repo:eclipse-sw360/sw360",
+    "total": 253,
+    "sampled": 253,
+    "outside": 148,
+    "people": 53,
+    "peopleMerged": 25,
+    "merged": 61,
+    "closed": 15,
+    "open": 72,
+    "silent": 39,
+    "medianDaysToMerge": 14.1
+   }
+  },
+  {
+   "slug": "swift",
+   "name": "Swift",
+   "tagline": "Fast, safe, and expressive programming language",
+   "website": "https://swift.org",
+   "ideas": "https://www.swift.org/gsoc2026/",
+   "guide": "https://www.swift.org/contributing/",
+   "aiPolicy": null,
+   "tech": [
+    "c++",
+    "cmake",
+    "swift"
+   ],
+   "topics": [
+    "compilers",
+    "cross-platform",
+    "Packages",
+    "Server development",
+    "Standard Libraries"
+   ],
+   "categories": [
+    "Programming languages"
+   ],
+   "source": "https://github.com/swiftlang/swift",
+   "years": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "measured": "2027-01-01T05:28:40.999Z",
+   "prs": {
+    "scope": "repo:swiftlang/swift",
+    "total": 2681,
+    "sampled": 300,
+    "outside": 239,
+    "people": 64,
+    "peopleMerged": 48,
+    "merged": 185,
+    "closed": 11,
+    "open": 43,
+    "silent": 16,
+    "medianDaysToMerge": 0.8
+   }
+  },
+  {
+   "slug": "sympy",
+   "name": "SymPy",
+   "tagline": "SymPy is a Python library for symbolic mathematics",
+   "website": "https://www.sympy.org/",
+   "ideas": "https://github.com/sympy/sympy/wiki/GSoC-Ideas",
+   "guide": "https://github.com/sympy/sympy/wiki/GSoC-Student-Instructions",
+   "aiPolicy": null,
+   "tech": [
+    "python",
+    "numpy",
+    "jupyter"
+   ],
+   "topics": [
+    "mathematics",
+    "physics",
+    "symbolic mathematics"
+   ],
+   "categories": [
+    "Science and medicine"
+   ],
+   "source": "https://github.com/sympy/sympy",
+   "years": [
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "measured": "2027-01-01T05:28:59.133Z",
+   "prs": {
+    "scope": "repo:sympy/sympy",
+    "total": 1047,
+    "sampled": 300,
+    "outside": 263,
+    "people": 129,
+    "peopleMerged": 41,
+    "merged": 76,
+    "closed": 75,
+    "open": 112,
+    "silent": 0,
+    "medianDaysToMerge": 1.1
+   }
+  },
+  {
+   "slug": "synfig",
+   "name": "Synfig",
+   "tagline": "Open-source 2D animation software",
+   "website": "https://synfig.org",
+   "ideas": "https://github.com/synfig/synfig-docs-dev/blob/master/docs/gsoc/2026/ideas.rst",
+   "guide": "https://synfig-docs-dev.readthedocs.io/en/latest/gsoc/2026/getting-started.html",
+   "aiPolicy": null,
+   "tech": [
+    "python",
+    "c++",
+    "gtk",
+    "gtkmm"
+   ],
+   "topics": [
+    "2d/3d graphics",
+    "animation",
+    "vector graphics"
+   ],
+   "categories": [
+    "Media"
+   ],
+   "source": "https://github.com/synfig/synfig",
+   "years": [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "measured": "2027-01-01T05:29:04.505Z",
+   "prs": {
+    "scope": "repo:synfig/synfig",
+    "total": 38,
+    "sampled": 38,
+    "outside": 36,
+    "people": 11,
+    "peopleMerged": 3,
+    "merged": 9,
+    "closed": 0,
+    "open": 27,
+    "silent": 0,
+    "medianDaysToMerge": 12
+   }
+  },
+  {
+   "slug": "tardis-rt-collaboration",
+   "name": "TARDIS RT Collaboration",
+   "tagline": "Exploring supernovae made easy",
+   "website": "https://tardis-sn.github.io",
+   "ideas": "https://tardis-sn.github.io/summer_of_code/ideas/",
+   "guide": "https://tardis-sn.github.io/summer_of_code/gsoc_home/",
+   "aiPolicy": null,
+   "tech": [
+    "python",
+    "numba",
+    "numpy",
+    "jupyter",
+    "pandas"
+   ],
+   "topics": [
+    "visualization",
+    "big data",
+    "simulation",
+    "astrophysics"
+   ],
+   "categories": [
+    "Science and medicine"
+   ],
+   "source": "https://github.com/tardis-sn",
+   "years": [
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "measured": "2027-01-01T05:29:23.240Z",
+   "prs": {
+    "scope": "org:tardis-sn",
+    "total": 151,
+    "sampled": 151,
+    "outside": 113,
+    "people": 25,
+    "peopleMerged": 4,
+    "merged": 61,
+    "closed": 34,
+    "open": 18,
+    "silent": 10,
+    "medianDaysToMerge": 6.9
+   }
+  },
+  {
+   "slug": "the-freebsd-project",
+   "name": "The FreeBSD Project",
+   "tagline": "An OS for servers to embedded devices",
+   "website": "https://www.freebsd.org/",
+   "ideas": "https://wiki.freebsd.org/SummerOfCodeIdeas",
+   "guide": "https://www.freebsd.org/projects/summerofcode/",
+   "aiPolicy": null,
+   "tech": [
+    "c",
+    "llvm",
+    "assembly",
+    "make",
+    "POSIX shell"
+   ],
+   "topics": [
+    "virtualization",
+    "operating system",
+    "Embedded System"
+   ],
+   "categories": [
+    "Operating systems"
+   ],
+   "source": "https://cgit.freebsd.org/",
+   "years": [
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "measured": null,
+   "prs": null
+  },
+  {
+   "slug": "the-honeynet-project",
+   "name": "The Honeynet Project",
+   "tagline": "Honeypots and Threat Intelligence R&D",
+   "website": "https://honeynet.org",
+   "ideas": "https://www.honeynet.org/gsoc/gsoc-2026/google-summer-of-code-2026-project-ideas/",
+   "guide": "https://www.honeynet.org/gsoc/",
+   "aiPolicy": null,
+   "tech": [
+    "python",
+    "javascript",
+    "django",
+    "go",
+    "docker"
+   ],
+   "topics": [
+    "honeypots",
+    "malware analysis",
+    "Threat Intelligence"
+   ],
+   "categories": [
+    "Security"
+   ],
+   "source": "https://github.com/honeynet",
+   "years": [
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "measured": "2027-01-01T05:29:29.742Z",
+   "prs": {
+    "scope": "org:honeynet",
+    "total": 90,
+    "sampled": 90,
+    "outside": 78,
+    "people": 20,
+    "peopleMerged": 4,
+    "merged": 32,
+    "closed": 8,
+    "open": 38,
+    "silent": 27,
+    "medianDaysToMerge": 1.4
+   }
+  },
+  {
+   "slug": "the-jpf-team-hg",
+   "name": "The JPF team",
+   "tagline": "JPF is a Java VM used to verify and debug software",
+   "website": "https://github.com/javapathfinder/jpf-core/wiki",
+   "ideas": "https://github.com/javapathfinder/jpf-core/wiki/GSoC-2026-Project-Ideas",
+   "guide": "https://github.com/javapathfinder/jpf-core/wiki/JPF-Google-Summer-of-Code-2024",
+   "aiPolicy": null,
+   "tech": [
+    "android",
+    "java",
+    "distributed systems",
+    "jvm"
+   ],
+   "topics": [
+    "model checking",
+    "symbolic execution",
+    "verification of concurrent systems",
+    "program analysis",
+    "test input generation"
+   ],
+   "categories": [
+    "Programming languages",
+    "Security"
+   ],
+   "source": "https://github.com/javapathfinder/jpf-core",
+   "years": [
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "measured": "2027-01-01T05:29:35.276Z",
+   "prs": {
+    "scope": "repo:javapathfinder/jpf-core",
+    "total": 29,
+    "sampled": 29,
+    "outside": 29,
+    "people": 12,
+    "peopleMerged": 0,
+    "merged": 0,
+    "closed": 3,
+    "open": 26,
+    "silent": 17,
+    "medianDaysToMerge": null
+   }
+  },
+  {
+   "slug": "the-julia-language",
+   "name": "The Julia Language",
+   "tagline": "A fresh approach to technical computing",
+   "website": "https://julialang.org",
+   "ideas": "https://julialang.org/jsoc/projects/",
+   "guide": "https://julialang.org/jsoc/guidelines/",
+   "aiPolicy": null,
+   "tech": [
+    "machine learning",
+    "julia",
+    "data science",
+    "compilers",
+    "garbage-collection"
+   ],
+   "topics": [
+    "math",
+    "artificial intelligence",
+    "science",
+    "data science",
+    "graphs"
+   ],
+   "categories": [
+    "Science and medicine",
+    "Programming languages"
+   ],
+   "source": "https://github.com/JuliaLang/julia",
+   "years": [
+    2016,
+    2017,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "measured": "2027-01-01T05:29:54.841Z",
+   "prs": {
+    "scope": "repo:JuliaLang/julia",
+    "total": 1965,
+    "sampled": 300,
+    "outside": 91,
+    "people": 38,
+    "peopleMerged": 17,
+    "merged": 32,
+    "closed": 41,
+    "open": 18,
+    "silent": 12,
+    "medianDaysToMerge": 0.4
+   }
+  },
+  {
+   "slug": "the-libreswan-project",
+   "name": "The Libreswan Project",
+   "tagline": "Encrypting the Internet with IKE / IPsec VPN",
+   "website": "https://libreswan.org",
+   "ideas": "https://github.com/libreswan/libreswan/wiki/GSoC-2026-Code-Project-Ideas",
+   "guide": "https://github.com/libreswan/libreswan/wiki/GSoC-Contributor-Guidance",
+   "aiPolicy": null,
+   "tech": [
+    "c",
+    "kernel",
+    "nss",
+    "RFCs",
+    "libevent"
+   ],
+   "topics": [
+    "vpn",
+    "ipsec",
+    "ikev2"
+   ],
+   "categories": [
+    "Security",
+    "Infrastructure and cloud"
+   ],
+   "source": "https://github.com/libreswan/libreswan/",
+   "years": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2026
+   ],
+   "measured": "2027-01-01T05:30:12.861Z",
+   "prs": {
+    "scope": "repo:libreswan/libreswan",
+    "total": 109,
+    "sampled": 109,
+    "outside": 28,
+    "people": 11,
+    "peopleMerged": 6,
+    "merged": 10,
+    "closed": 10,
+    "open": 8,
+    "silent": 6,
+    "medianDaysToMerge": 18.5
+   }
+  },
+  {
+   "slug": "the-linux-foundation",
+   "name": "The Linux Foundation",
+   "tagline": "Non-profit consortium fostering growth of Linux",
+   "website": "http://www.linuxfoundation.org/",
+   "ideas": "https://github.com/LinuxFoundationGSoC/ProjectIdeas/wiki/Google-Summer-of-Code-2026",
+   "guide": "https://github.com/LinuxFoundationGSoC/ProjectIdeas/wiki/Google-Summer-of-Code-2026",
+   "aiPolicy": null,
+   "tech": [
+    "c",
+    "linux",
+    "cups",
+    "ai",
+    "fuzz-testing"
+   ],
+   "topics": [
+    "kernel",
+    "automotive",
+    "printing",
+    "iio",
+    "zephyr"
+   ],
+   "categories": [
+    "Operating systems"
+   ],
+   "source": "https://github.com/LinuxFoundationGSoC/ProjectIdeas/wiki/Google-Summer-of-Code-2026#our-source-code-repositories",
+   "years": [
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "measured": "2027-01-01T05:30:24.526Z",
+   "prs": {
+    "scope": "repo:LinuxFoundationGSoC/ProjectIdeas",
+    "total": 0,
+    "sampled": 0,
+    "outside": 0,
+    "people": 0,
+    "peopleMerged": 0,
+    "merged": 0,
+    "closed": 0,
+    "open": 0,
+    "silent": 0,
+    "medianDaysToMerge": null
+   }
+  },
+  {
+   "slug": "the-mifos-initiative",
+   "name": "The Mifos Initiative",
+   "tagline": "End Poverty One Line of Code at a Time",
+   "website": "https://mifos.org",
+   "ideas": "https://mifosforge.jira.com/wiki/spaces/RES/pages/5021990914/2026+Google+Summer+of+Code+Ideas+List",
+   "guide": "https://mifosforge.jira.com/wiki/spaces/RES/pages/4456638/Application+Template",
+   "aiPolicy": null,
+   "tech": [
+    "android",
+    "java",
+    "kotlin",
+    "spring",
+    "angular"
+   ],
+   "topics": [
+    "artificial intelligence",
+    "cloud",
+    "fintech",
+    "financial inclusion",
+    "mobile banking"
+   ],
+   "categories": [
+    "End user applications",
+    "Artificial Intelligence"
+   ],
+   "source": "https://github.com/openmf",
+   "years": [
+    2018,
+    2019,
+    2020,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "measured": "2027-01-01T05:30:44.306Z",
+   "prs": {
+    "scope": "org:openmf",
+    "total": 1920,
+    "sampled": 300,
+    "outside": 146,
+    "people": 43,
+    "peopleMerged": 32,
+    "merged": 119,
+    "closed": 10,
+    "open": 17,
+    "silent": 1,
+    "medianDaysToMerge": 1.1
+   }
+  },
+  {
+   "slug": "the-netbsd-foundation",
+   "name": "The NetBSD Foundation",
+   "tagline": "Of course it runs NetBSD",
+   "website": "https://www.NetBSD.org/",
+   "ideas": "https://wiki.NetBSD.org/projects/gsoc/",
+   "guide": "https://wiki.NetBSD.org/projects/gsoc/",
+   "aiPolicy": null,
+   "tech": [
+    "c",
+    "shell script",
+    "make",
+    "unix",
+    "bsd"
+   ],
+   "topics": [
+    "kernel",
+    "packaging",
+    "userland",
+    "unix",
+    "bsd"
+   ],
+   "categories": [
+    "Operating systems",
+    "Programming languages"
+   ],
+   "source": "https://github.com/NetBSD",
+   "years": [
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "measured": "2027-01-01T05:30:49.720Z",
+   "prs": {
+    "scope": "org:NetBSD",
+    "total": 5,
+    "sampled": 5,
+    "outside": 5,
+    "people": 3,
+    "peopleMerged": 0,
+    "merged": 0,
+    "closed": 2,
+    "open": 3,
+    "silent": 2,
+    "medianDaysToMerge": null
+   }
+  },
+  {
+   "slug": "the-ns-3-network-simulator-project",
+   "name": "The ns-3 Network Simulator Project",
+   "tagline": "ns-3 is a simulation tool for computer networks.",
+   "website": "https://www.nsnam.org",
+   "ideas": "https://www.nsnam.org/wiki/GSOC2026Projects",
+   "guide": "https://www.nsnam.org/wiki/GSOC2026ContributorGuide",
+   "aiPolicy": null,
+   "tech": [
+    "python",
+    "django",
+    "c++"
+   ],
+   "topics": [
+    "computer networking",
+    "network simulation"
+   ],
+   "categories": [
+    "Science and medicine"
+   ],
+   "source": "https://gitlab.com/nsnam/ns-3-dev",
+   "years": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "measured": null,
+   "prs": null
+  },
+  {
+   "slug": "the-openroad-initiative",
+   "name": "The OpenROAD Initiative",
+   "tagline": "Collaboratively building an OpenROAD ecosystem",
+   "website": "https://www.openroadinitiative.org",
+   "ideas": "https://docs.google.com/document/d/1X6xxUonxgEQ_iD5G5vFp2ZOH1vbkRSspEdYrpSf4khE/edit?usp=sharing",
+   "guide": "https://openroad.readthedocs.io/en/latest/contrib/GettingInvolved.html",
+   "aiPolicy": null,
+   "tech": [
+    "python",
+    "verilog",
+    "c++",
+    "tcl",
+    "OpenRoad"
+   ],
+   "topics": [
+    "ASIC design",
+    "OpenROAD chip design",
+    "Open EDA",
+    "Open-source Design",
+    "LLM chip design"
+   ],
+   "categories": [
+    "Infrastructure and cloud",
+    "Artificial Intelligence"
+   ],
+   "source": "https://github.com/The-OpenROAD-Project/OpenROAD",
+   "years": [
+    2026
+   ],
+   "measured": "2027-01-01T05:31:08.933Z",
+   "prs": {
+    "scope": "repo:The-OpenROAD-Project/OpenROAD",
+    "total": 1222,
+    "sampled": 300,
+    "outside": 168,
+    "people": 41,
+    "peopleMerged": 35,
+    "merged": 142,
+    "closed": 10,
+    "open": 16,
+    "silent": 3,
+    "medianDaysToMerge": 2.6
+   }
+  },
+  {
+   "slug": "the-p4-language-consortium",
+   "name": "The P4 Language Consortium",
+   "tagline": "Evolve the programmable data plane ecosystem!",
+   "website": "https://p4.org/",
+   "ideas": "https://github.com/p4lang/gsoc/blob/main/program/2026/ideas_list.md",
+   "guide": "https://github.com/p4lang/gsoc/blob/main/program/2026/application_instructions.md",
+   "aiPolicy": null,
+   "tech": [
+    "llvm",
+    "c++",
+    "linux kernel",
+    "mlir",
+    "ebpf"
+   ],
+   "topics": [
+    "networking",
+    "programming language",
+    "compiler",
+    "AI/ML Networking",
+    "networking security"
+   ],
+   "categories": [
+    "Programming languages",
+    "Infrastructure and cloud"
+   ],
+   "source": "https://github.com/p4lang",
+   "years": [
+    2024,
+    2025,
+    2026
+   ],
+   "measured": "2027-01-01T05:31:27.939Z",
+   "prs": {
+    "scope": "org:p4lang",
+    "total": 555,
+    "sampled": 300,
+    "outside": 146,
+    "people": 35,
+    "peopleMerged": 31,
+    "merged": 104,
+    "closed": 12,
+    "open": 30,
+    "silent": 8,
+    "medianDaysToMerge": 4.1
+   }
+  },
+  {
+   "slug": "the-rust-foundation",
+   "name": "The Rust Foundation",
+   "tagline": "A language empowering everyone",
+   "website": "https://www.rust-lang.org",
+   "ideas": "https://github.com/rust-lang/google-summer-of-code",
+   "guide": "https://github.com/rust-lang/google-summer-of-code/blob/main/gsoc/proposal-guide.md",
+   "aiPolicy": null,
+   "tech": [
+    "python",
+    "rust"
+   ],
+   "topics": [
+    "compilers",
+    "programming languages"
+   ],
+   "categories": [
+    "Programming languages"
+   ],
+   "source": "https://github.com/rust-lang/rust",
+   "years": [
+    2024,
+    2025,
+    2026
+   ],
+   "measured": "2027-01-01T05:31:46.766Z",
+   "prs": {
+    "scope": "repo:rust-lang/rust",
+    "total": 3622,
+    "sampled": 300,
+    "outside": 145,
+    "people": 92,
+    "peopleMerged": 60,
+    "merged": 91,
+    "closed": 18,
+    "open": 36,
+    "silent": 2,
+    "medianDaysToMerge": 2.9
+   }
+  },
+  {
+   "slug": "tiled",
+   "name": "Tiled",
+   "tagline": "A flexible level editor for everyone!",
+   "website": "https://www.mapeditor.org",
+   "ideas": "https://github.com/mapeditor/tiled/wiki/GSoC-2026#project-ideas",
+   "guide": "https://github.com/mapeditor/tiled/wiki/GSoC-2026#application-process",
+   "aiPolicy": null,
+   "tech": [
+    "c++",
+    "qt"
+   ],
+   "topics": [
+    "games",
+    "Level Editor"
+   ],
+   "categories": [
+    "End user applications"
+   ],
+   "source": "https://github.com/mapeditor/tiled",
+   "years": [
+    2017,
+    2026
+   ],
+   "measured": "2027-01-01T05:31:52.186Z",
+   "prs": {
+    "scope": "repo:mapeditor/tiled",
+    "total": 56,
+    "sampled": 56,
+    "outside": 31,
+    "people": 26,
+    "peopleMerged": 2,
+    "merged": 2,
+    "closed": 2,
+    "open": 27,
+    "silent": 18,
+    "medianDaysToMerge": 6.6
+   }
+  },
+  {
+   "slug": "typelevel",
+   "name": "Typelevel",
+   "tagline": "We do functional programming together",
+   "website": "https://typelevel.org",
+   "ideas": "https://typelevel.org/gsoc/ideas.html",
+   "guide": "https://typelevel.org/gsoc/ai.html",
+   "aiPolicy": "https://typelevel.org/projects/contributing-guide.html",
+   "tech": [
+    "linux",
+    "node.js",
+    "jvm",
+    "scala",
+    "wasm"
+   ],
+   "topics": [
+    "web",
+    "functional programming",
+    "cloud",
+    "AI/ML",
+    "cats"
+   ],
+   "categories": [
+    "Programming languages",
+    "Web"
+   ],
+   "source": "https://github.com/typelevel",
+   "years": [
+    2025,
+    2026
+   ],
+   "measured": "2027-01-01T05:32:11.315Z",
+   "prs": {
+    "scope": "org:typelevel",
+    "total": 1137,
+    "sampled": 300,
+    "outside": 37,
+    "people": 17,
+    "peopleMerged": 9,
+    "merged": 20,
+    "closed": 6,
+    "open": 11,
+    "silent": 7,
+    "medianDaysToMerge": 1.4
+   }
+  },
+  {
+   "slug": "uc-ospo",
+   "name": "UC OSPO",
+   "tagline": "Amplifying Research Impact through Open Source",
+   "website": "https://ucsc-ospo.github.io/osre26/",
+   "ideas": "https://ucsc-ospo.github.io/osre26/#projects",
+   "guide": "https://ucsc-ospo.github.io/osre26/#forstudents",
+   "aiPolicy": null,
+   "tech": [
+    "python",
+    "javascript",
+    "c/c++",
+    "machine learning",
+    "pytorch"
+   ],
+   "topics": [
+    "education",
+    "bioinformatics",
+    "data science",
+    "AI/ML",
+    "research software"
+   ],
+   "categories": [
+    "Science and medicine",
+    "Artificial Intelligence"
+   ],
+   "source": "https://github.com/uccross",
+   "years": [
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "measured": "2027-01-01T05:32:16.194Z",
+   "prs": {
+    "scope": "org:uccross",
+    "total": 0,
+    "sampled": 0,
+    "outside": 0,
+    "people": 0,
+    "peopleMerged": 0,
+    "merged": 0,
+    "closed": 0,
+    "open": 0,
+    "silent": 0,
+    "medianDaysToMerge": null
+   }
+  },
+  {
+   "slug": "unikraft",
+   "name": "Unikraft",
+   "tagline": "A Fast and Secure Unikernel SDK",
+   "website": "https://unikraft.org/",
+   "ideas": "https://github.com/unikraft/gsoc/blob/staging/gsoc-2026/ideas.md",
+   "guide": "https://unikraft.org/docs/contributing/",
+   "aiPolicy": null,
+   "tech": [
+    "c",
+    "xen",
+    "golang",
+    "kvm",
+    "assembly language"
+   ],
+   "topics": [
+    "virtualization",
+    "cloud",
+    "software reuse",
+    "software configurability"
+   ],
+   "categories": [
+    "Operating systems",
+    "Infrastructure and cloud"
+   ],
+   "source": "https://github.com/unikraft/",
+   "years": [
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "measured": "2027-01-01T05:32:36.836Z",
+   "prs": {
+    "scope": "org:unikraft",
+    "total": 245,
+    "sampled": 240,
+    "outside": 161,
+    "people": 55,
+    "peopleMerged": 20,
+    "merged": 53,
+    "closed": 14,
+    "open": 94,
+    "silent": 44,
+    "medianDaysToMerge": 5
+   }
+  },
+  {
+   "slug": "united-nations-office-of-information-communication-technology",
+   "name": "United Nations Office of Information Communication Technology",
+   "tagline": "Sustainable future through innovative technology.",
+   "website": "https://unite.un.org/en",
+   "ideas": "https://opensource.unicc.org/un/unoict/mentorship-programme/google-summer-of-code/-/blob/main/README.md",
+   "guide": "https://opensource.unicc.org/un/unoict/mentorship-programme/google-summer-of-code/",
+   "aiPolicy": null,
+   "tech": [
+    "python",
+    "javascript",
+    "css"
+   ],
+   "topics": [
+    "Technology",
+    "innovation"
+   ],
+   "categories": [
+    "End user applications",
+    "Other"
+   ],
+   "source": "https://github.com/OSeMOSYS/MUIO/",
+   "years": [
+    2026
+   ],
+   "measured": "2027-01-01T05:32:47.572Z",
+   "prs": {
+    "scope": "org:OSeMOSYS",
+    "total": 24,
+    "sampled": 24,
+    "outside": 15,
+    "people": 5,
+    "peopleMerged": 2,
+    "merged": 8,
+    "closed": 0,
+    "open": 7,
+    "silent": 7,
+    "medianDaysToMerge": 0
+   }
+  },
+  {
+   "slug": "uramaki-lab",
+   "name": "Uramaki LAB",
+   "tagline": "The User Experience LAB based on IA",
+   "website": "https://github.com/ruxailab",
+   "ideas": "https://ruxailab.github.io/gsoc/",
+   "guide": "https://github.com/ruxailab/gsoc/tree/main",
+   "aiPolicy": null,
+   "tech": [
+    "python",
+    "javascript",
+    "html",
+    "css",
+    "Firebase"
+   ],
+   "topics": [
+    "artificial intelligence",
+    "user experience",
+    "Usability",
+    "Eye Tracking"
+   ],
+   "categories": [
+    "End user applications",
+    "Artificial Intelligence"
+   ],
+   "source": "https://github.com/ruxailab",
+   "years": [
+    2024,
+    2025,
+    2026
+   ],
+   "measured": "2027-01-01T05:33:07.350Z",
+   "prs": {
+    "scope": "org:ruxailab",
+    "total": 327,
+    "sampled": 272,
+    "outside": 156,
+    "people": 29,
+    "peopleMerged": 23,
+    "merged": 117,
+    "closed": 27,
+    "open": 12,
+    "silent": 6,
+    "medianDaysToMerge": 2.9
+   }
+  },
+  {
+   "slug": "videolan",
+   "name": "VideoLAN",
+   "tagline": "Open Source Multimedia for everyone!",
+   "website": "https://www.videolan.org",
+   "ideas": "https://wiki.videolan.org/SoC_2026/",
+   "guide": "https://wiki.videolan.org/SoC_2024/",
+   "aiPolicy": null,
+   "tech": [
+    "c",
+    "c++",
+    "qt",
+    "assembly",
+    "video"
+   ],
+   "topics": [
+    "audio",
+    "streaming",
+    "video",
+    "codecs",
+    "media database"
+   ],
+   "categories": [
+    "End user applications",
+    "Media"
+   ],
+   "source": "https://code.videolan.org/videolan/",
+   "years": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "measured": null,
+   "prs": null
+  },
+  {
+   "slug": "wagtail",
+   "name": "Wagtail",
+   "tagline": "The powerful Python CMS for modern websites",
+   "website": "https://wagtail.org/",
+   "ideas": "https://github.com/wagtail/gsoc/blob/main/project-ideas.md",
+   "guide": "https://wagtail.org/gsoc/",
+   "aiPolicy": null,
+   "tech": [
+    "python",
+    "javascript",
+    "django"
+   ],
+   "topics": [
+    "web",
+    "accessibility",
+    "cms"
+   ],
+   "categories": [
+    "Web"
+   ],
+   "source": "https://github.com/wagtail/wagtail",
+   "years": [
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "measured": "2027-01-01T05:33:25.160Z",
+   "prs": {
+    "scope": "repo:wagtail/wagtail",
+    "total": 193,
+    "sampled": 193,
+    "outside": 136,
+    "people": 93,
+    "peopleMerged": 16,
+    "merged": 26,
+    "closed": 77,
+    "open": 33,
+    "silent": 19,
+    "medianDaysToMerge": 6.1
+   }
+  },
+  {
+   "slug": "webpack",
+   "name": "webpack",
+   "tagline": "webpack is the module bundler for web projects",
+   "website": "https://webpack.js.org",
+   "ideas": "https://docs.google.com/document/d/1Mr_IPVdbupGwmGtcvLlVqFEL8wYN_rlfHUghJ2EPBVE/edit?usp=sharing",
+   "guide": "https://webpack.js.org/contribute/",
+   "aiPolicy": null,
+   "tech": [
+    "javascript",
+    "typescript",
+    "node"
+   ],
+   "topics": [
+    "web development",
+    "javascript",
+    "webassembly",
+    "Node.js",
+    "webpack"
+   ],
+   "categories": [
+    "Web",
+    "Development tools"
+   ],
+   "source": "https://github.com/webpack",
+   "years": [
+    2018,
+    2019,
+    2020,
+    2024,
+    2025,
+    2026
+   ],
+   "measured": "2027-01-01T05:33:44.831Z",
+   "prs": {
+    "scope": "org:webpack",
+    "total": 2868,
+    "sampled": 300,
+    "outside": 21,
+    "people": 16,
+    "peopleMerged": 8,
+    "merged": 9,
+    "closed": 11,
+    "open": 1,
+    "silent": 0,
+    "medianDaysToMerge": 0.7
+   }
+  },
+  {
+   "slug": "wikimedia-foundation-nd",
+   "name": "Wikimedia Foundation",
+   "tagline": "Bringing free educational content to the world",
+   "website": "http://wikimediafoundation.org/",
+   "ideas": "https://www.mediawiki.org/wiki/Google_Summer_of_Code/2026#Projects",
+   "guide": "https://www.mediawiki.org/wiki/Google_Summer_of_Code/Participants#Application_process_steps",
+   "aiPolicy": null,
+   "tech": [
+    "javascript",
+    "html",
+    "php",
+    "css",
+    "Phyton"
+   ],
+   "topics": [
+    "semantic web",
+    "wikipedia",
+    "wikimedia",
+    "mediawiki",
+    "i18n"
+   ],
+   "categories": [
+    "Web"
+   ],
+   "source": "https://gerrit.wikimedia.org/r/",
+   "years": [
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2026
+   ],
+   "measured": null,
+   "prs": null
+  },
+  {
+   "slug": "zulip",
+   "name": "Zulip",
+   "tagline": "Organized chat for distributed teams",
+   "website": "https://zulip.com/",
+   "ideas": "https://zulip.readthedocs.io/en/latest/outreach/gsoc.html",
+   "guide": "https://zulip.readthedocs.io/en/latest/outreach/apply.html",
+   "aiPolicy": null,
+   "tech": [
+    "python",
+    "django",
+    "flutter",
+    "css",
+    "typescript"
+   ],
+   "topics": [
+    "great developer tooling",
+    "visual design",
+    "teaching quality codebase",
+    "team chat",
+    "integrations"
+   ],
+   "categories": [
+    "End user applications",
+    "Social and communication"
+   ],
+   "source": "https://github.com/zulip/zulip",
+   "years": [
+    2017,
+    2018,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "measured": "2027-01-01T05:34:03.163Z",
+   "prs": {
+    "scope": "repo:zulip/zulip",
+    "total": 765,
+    "sampled": 300,
+    "outside": 133,
+    "people": 76,
+    "peopleMerged": 12,
+    "merged": 22,
+    "closed": 70,
+    "open": 41,
+    "silent": 16,
+    "medianDaysToMerge": 2.9
+   }
+  }
+ ]
+}

@@ -6,16 +6,25 @@ export const SETUP = { easy: "Easy: under an hour", medium: "Medium: an afternoo
 export const AI = { allowed: "Allowed", disclose: "Allowed if you say so", banned: "Not allowed", "no-rule": "No written rule found" };
 const KEYS = ["setup", "setupNote", "ai", "aiSource", "tip", "by", "proof", "checked"];
 
+function realDate(text) {
+  const d = new Date(`${text}T00:00:00Z`);
+  // One day of slack, because "today" starts earlier in some countries.
+  return !Number.isNaN(d.getTime()) && d.toISOString().startsWith(text) && d.getTime() < Date.now() + 86400000;
+}
+
 export function problems(slug, note, slugs) {
   const p = [];
+  if (!note || typeof note !== "object" || Array.isArray(note)) return ["the file must hold one { } object"];
+  for (const [k, v] of Object.entries(note)) if (typeof v !== "string") p.push(`${k} must be text in quotes`);
+  if (p.length) return p;
   if (!slugs.has(slug)) p.push(`"${slug}" is not an organisation in data/orgs.json`);
   for (const k of Object.keys(note)) if (!KEYS.includes(k)) p.push(`unknown field "${k}"`);
-  if (note.setup && !SETUP[note.setup]) p.push(`setup must be one of: ${Object.keys(SETUP).join(", ")}`);
-  if (note.ai && !AI[note.ai]) p.push(`ai must be one of: ${Object.keys(AI).join(", ")}`);
-  if (note.ai && note.ai !== "no-rule" && !/^https:\/\//.test(note.aiSource ?? "")) p.push("aiSource must be an https link to the written rule");
+  if (note.setup && !Object.hasOwn(SETUP, note.setup)) p.push(`setup must be one of: ${Object.keys(SETUP).join(", ")}`);
+  if (note.ai && !Object.hasOwn(AI, note.ai)) p.push(`ai must be one of: ${Object.keys(AI).join(", ")}`);
+  if (note.ai && note.ai !== "no-rule" && !/^https:\/\/[^\s"<>]+$/.test(note.aiSource ?? "")) p.push("aiSource must be an https link to the written rule");
   if (!/^[A-Za-z0-9-]{1,39}$/.test(note.by ?? "")) p.push("by must be your GitHub username");
   if (!/^https:\/\/[^\s"<>]+\/(pull|issues|merge_requests|-\/merge_requests|-\/issues)\/\d+/.test(note.proof ?? "")) p.push("proof must link to your own pull request or issue in that project");
-  if (!/^\d{4}-\d{2}-\d{2}$/.test(note.checked ?? "") || Number.isNaN(Date.parse(note.checked))) p.push("checked must be a date like 2027-01-15");
+  if (!realDate(note.checked)) p.push("checked must be a real date like 2027-01-15, not in the future");
   for (const k of ["setupNote", "tip"]) if ((note[k] ?? "").length > 300) p.push(`${k} must be 300 characters or less`);
   if (!note.setup && !note.ai && !note.tip) p.push("add at least one of: setup, ai, tip");
   return p;

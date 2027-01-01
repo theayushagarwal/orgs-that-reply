@@ -45,6 +45,12 @@ async function search(scope, from, to) {
   throw new Error(`GitHub kept refusing: ${q}`);
 }
 
+// Projects move. Search refuses an old address, so follow GitHub's redirect to the new one.
+async function resolve(gh) {
+  const r = await fetch(`https://github.com/${gh.owner}${gh.repo ? `/${gh.repo}` : ""}`).catch(() => null);
+  return (r?.ok && parseGitHub(r.url)) || gh;
+}
+
 // Pull requests opened 2 to 15 weeks ago: recent, but old enough to have had an answer.
 // Busy projects open 100 in a day or two, so those are sampled at three points instead of one.
 async function measure(scope) {
@@ -83,10 +89,11 @@ await save();
 
 let failed = 0;
 for (const [i, org] of orgs.entries()) {
-  if (org.measured && Date.now() - Date.parse(org.measured) < MAX_AGE_DAYS * 86400000) continue;
-  const gh = parseGitHub(overrides[org.slug]?.source ?? org.source);
-  if (!gh) { org.prs = null; continue; }
+  if (org.prs && Date.now() - Date.parse(org.measured) < MAX_AGE_DAYS * 86400000) continue;
+  const link = parseGitHub(overrides[org.slug]?.source ?? org.source);
+  if (!link) { org.prs = null; continue; }
   try {
+    const gh = await resolve(link);
     let prs = gh.repo ? await measure(`repo:${gh.owner}/${gh.repo}`) : null;
     // A link to a small "gsoc ideas" repo says little: look at the whole account.
     if (!prs || prs.people < 10) {
